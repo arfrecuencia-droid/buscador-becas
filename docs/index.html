@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buscador de becas e inscritos</title>
+  <style>
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, Segoe UI, Roboto, sans-serif; background: #f5f6f8; color: #1d1f24; }
+header { background: #1f3a5f; color: #fff; padding: 16px 24px; }
+header h1 { margin: 0 0 10px; font-size: 22px; }
+nav { display: flex; gap: 6px; flex-wrap: wrap; }
+nav button { background: transparent; color: #cfd9e8; border: 1px solid #3c5c86; }
+nav button.activo { background: #fff; color: #1f3a5f; border-color: #fff; }
+main { padding: 20px 24px; max-width: 1100px; margin: 0 auto; }
+h2 { font-size: 18px; margin: 18px 0 10px; }
+.ayuda, .resumen { color: #555; font-size: 14px; }
+.resumen { font-weight: 600; color: #1f3a5f; }
+button, .boton { font: inherit; padding: 7px 12px; border-radius: 6px; border: 1px solid #b8c0cc; background: #fff; cursor: pointer; display: inline-block; }
+button:hover, .boton:hover { background: #eef2f7; }
+button.primario { background: #1f3a5f; color: #fff; border-color: #1f3a5f; }
+button.peligro { color: #a12a2a; }
+input, select, textarea { font: inherit; padding: 7px 9px; border: 1px solid #b8c0cc; border-radius: 6px; background: #fff; width: 100%; }
+textarea { min-height: 70px; resize: vertical; }
+.barra { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 10px; }
+.barra input[type=search] { flex: 1 1 260px; width: auto; }
+.barra select { width: auto; }
+.check { display: inline-flex; align-items: center; gap: 4px; font-size: 14px; }
+.check input { width: auto; }
+.tarjeta { background: #fff; border: 1px solid #dde2ea; border-radius: 8px; padding: 12px 14px; margin-bottom: 10px; }
+.tarjeta h3 { margin: 0 0 4px; font-size: 16px; }
+.meta { font-size: 13px; color: #555; display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.acciones { margin-top: 10px; display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.acciones select { width: auto; }
+.badge { padding: 2px 8px; border-radius: 10px; font-size: 12px; background: #e4e9f1; }
+.badge.MUSICA { background: #e3f0ff; }
+.badge.PORTAL { background: #e6f7ea; }
+.badge.AMBAS { background: #fff1d6; }
+.cierre-pronto { color: #a12a2a; font-weight: 600; }
+.cerrada { opacity: 0.6; }
+.vacio { color: #777; font-style: italic; padding: 20px 0; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 14px; }
+.form-grid label { display: flex; flex-direction: column; gap: 4px; font-size: 14px; }
+.form-grid .ancho { grid-column: 1 / -1; }
+dialog { border: none; border-radius: 10px; padding: 20px; width: min(760px, 95vw); max-height: 90vh; }
+dialog::backdrop { background: rgba(0,0,0,0.4); }
+dialog h2 { margin-top: 0; }
+.botones-dialogo { display: flex; justify-content: flex-end; gap: 8px; margin-top: 14px; }
+.mail { white-space: pre-wrap; background: #f5f6f8; border: 1px solid #dde2ea; border-radius: 6px; padding: 12px; font-size: 14px; max-height: 45vh; overflow: auto; }
+.fuente { background: #fff; border: 1px solid #dde2ea; border-radius: 8px; padding: 10px 14px; margin-bottom: 8px; }
+.fuente a { color: #1f3a5f; }
+.fuente small { color: #555; display: block; }
+@media (max-width: 640px) { .form-grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Buscador de becas e inscritos</h1>
+    <nav>
+      <button data-vista="convocatorias" class="activo">Convocatorias</button>
+      <button data-vista="novedades">Novedades</button>
+      <button data-vista="inscritos">Inscritos</button>
+      <button data-vista="fuentes">Fuentes</button>
+      <button data-vista="datos">Mis datos</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="vista-convocatorias">
+      <div class="barra">
+        <input type="search" id="buscar" placeholder="¿Qué buscás? Ej: música, festival, danza, residencia, beca…">
+        <button id="buscar-online" class="primario">Buscar en portales</button>
+        <select id="filtro-linea">
+          <option value="">Todas las líneas</option>
+          <option value="MUSICA">Artística</option>
+          <option value="PORTAL">Proyecto</option>
+          <option value="AMBAS">Ambas</option>
+        </select>
+        <select id="filtro-estado">
+          <option value="">Todos los estados</option>
+          <option value="sin_postular">Sin postular</option>
+          <option value="borrador">Borrador</option>
+          <option value="enviada">Enviada</option>
+          <option value="aceptada">Aceptada</option>
+          <option value="rechazada">Rechazada</option>
+          <option value="descartada">Descartada</option>
+        </select>
+        <label class="check"><input type="checkbox" id="ver-cerradas"> Mostrar cerradas</label>
+        <button id="nueva" class="primario">+ Nueva convocatoria</button>
+      </div>
+      <div id="resultados-online"></div>
+      <p id="resumen" class="resumen"></p>
+      <div id="lista-convocatorias"></div>
+    </section>
+
+    <section id="vista-novedades" hidden>
+      <h2>Novedades de la búsqueda diaria</h2>
+      <div class="barra">
+        <input type="search" id="filtrar-novedades" placeholder="Filtrar por palabra del título">
+        <select id="disc-novedades"><option value="">Todas las disciplinas</option></select>
+        <select id="cat-novedades"><option value="">Todas las categorías</option></select>
+        <select id="fuente-novedades"><option value="">Todas las fuentes</option></select>
+      </div>
+      <p id="info-novedades" class="ayuda"></p>
+      <div id="lista-novedades"></div>
+    </section>
+
+    <section id="vista-inscritos" hidden>
+      <h2>Postulaciones</h2>
+      <div id="lista-inscritos"></div>
+    </section>
+
+    <section id="vista-fuentes" hidden>
+      <h2>Fuentes para buscar</h2>
+      <p class="ayuda">Son los sitios donde revisar convocatorias. Abrilos y cargá cada convocatoria encontrada con "+ Nueva convocatoria".</p>
+      <div id="lista-fuentes"></div>
+    </section>
+
+    <section id="vista-datos" hidden>
+      <h2>Mis datos</h2>
+      <p class="ayuda">Se usan para armar los mails de postulación. Se guardan solo en este navegador.</p>
+      <form id="form-datos" class="form-grid"></form>
+      <h2>Copia de seguridad</h2>
+      <div class="barra">
+        <button id="exportar">Exportar datos (JSON)</button>
+        <label class="boton">Importar datos<input type="file" id="importar" accept="application/json" hidden></label>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="dialogo-ficha">
+    <form id="form-ficha" method="dialog"></form>
+  </dialog>
+
+  <dialog id="dialogo-detalle">
+    <div id="detalle"></div>
+  </dialog>
+
+  <script>
+(function () {
+  'use strict';
+
+  const CLAVE = 'buscador-becas-v1';
+
+  // Claves internas conservadas por compatibilidad con datos guardados.
+  const LINEAS = { MUSICA: 'Artística', PORTAL: 'Proyecto', AMBAS: 'Ambas' };
+  const ESTADOS = {
+    sin_postular: 'Sin postular',
+    borrador: 'Borrador',
+    enviada: 'Enviada',
+    aceptada: 'Aceptada',
+    rechazada: 'Rechazada',
+    descartada: 'Descartada'
+  };
+
+  // Fuentes de la guía de trabajo (solo links oficiales, sin convocatorias inventadas).
+  const FUENTES = [
+    { grupo: 'Argentina', nombre: 'INAMU', nota: 'Fomento anual, fomento internacional, Música Argentina al Exterior. Registrarse antes de que abra.', url: 'https://www.inamu.gob.ar' },
+    { grupo: 'Argentina', nombre: 'Fondo Nacional de las Artes', nota: 'Becas de creación, movilidad, préstamos.', url: 'https://fnartes.gob.ar' },
+    { grupo: 'Argentina', nombre: 'Secretaría de Cultura de la Nación – convocatorias', nota: '', url: 'https://www.argentina.gob.ar/cultura/convocatorias' },
+    { grupo: 'Argentina', nombre: 'Río Negro Suena / Mecenazgo Cultural / Impulso Cultural RN', nota: 'Fondos provinciales de Río Negro.', url: 'https://www.rionegro.gov.ar' },
+    { grupo: 'Argentina', nombre: 'Recursos Culturales (agregador)', nota: '', url: 'https://recursosculturales.com' },
+    { grupo: 'Iberoamérica', nombre: 'Ibermúsicas', nota: 'Circulación, residencias, Ibermúsicas Global, premios. Suele cerrar el 1 de octubre.', url: 'https://www.ibermusicas.org' },
+    { grupo: 'Iberoamérica', nombre: 'OEI – transformación digital en cultura y educación', nota: '', url: 'https://oei.int' },
+    { grupo: 'Iberoamérica', nombre: 'UNESCO – Fondo Internacional para la Diversidad Cultural', nota: '', url: 'https://www.unesco.org/en/fund-international-diversity' },
+    { grupo: 'Internacional', nombre: 'On the Move – deadlines', nota: '', url: 'https://on-the-move.org/news/deadlines' },
+    { grupo: 'Internacional', nombre: 'Res Artis – open calls', nota: '', url: 'https://resartis.org/open-calls' },
+    { grupo: 'Internacional', nombre: 'Reviewed by Artists – open calls', nota: '', url: 'https://reviewedbyartists.com/open-calls' },
+    { grupo: 'Internacional', nombre: 'Artificial Nouveau', nota: 'Grants de audio y música.', url: 'https://artificialnouveau.com' },
+    { grupo: 'Proyectos educativos y digitales', nombre: 'Búsquedas sugeridas', nota: '"music education grant", "edtech cultural fund Latin America", "emprendimiento cultural digital Argentina", incubadoras y fondos de industrias creativas.', url: '' }
+  ];
+
+  // Campos de la ficha (guía, Paso 3).
+  const CAMPOS = [
+    { k: 'nombre', t: 'Nombre de la convocatoria', req: true, ancho: true },
+    { k: 'organismo', t: 'Organismo' },
+    { k: 'linea', t: 'Línea', tipo: 'select', opciones: LINEAS },
+    { k: 'tipo', t: 'Tipo (beca, fomento, residencia, festival, premio, mercado)' },
+    { k: 'modalidad', t: 'Modalidad', tipo: 'select', opciones: { online: 'Online', presencial: 'Presencial' } },
+    { k: 'lugar', t: 'Lugar (si es presencial)' },
+    { k: 'monto', t: 'Monto o beneficio' },
+    { k: 'cierre', t: 'Fecha de cierre', tipo: 'date' },
+    { k: 'forma', t: 'Cómo se postula', tipo: 'select', opciones: { FORMULARIO: 'Formulario', MAIL: 'Mail', BOOKING: 'Mail de booking (contacto directo para tocar)' } },
+    { k: 'contacto', t: 'Contacto (solo de la página oficial)' },
+    { k: 'link', t: 'Link a las bases / página oficial' },
+    { k: 'requisitos', t: 'Requisitos clave', tipo: 'textarea', ancho: true },
+    { k: 'material', t: 'Material que piden', tipo: 'textarea', ancho: true },
+    { k: 'textos', t: 'Textos para el formulario (presentación, descripción, bio)', tipo: 'textarea', ancho: true },
+    { k: 'notas', t: 'Notas', tipo: 'textarea', ancho: true }
+  ];
+
+  const CAMPOS_DATOS = [
+    { k: 'nombre', t: 'Tu nombre' },
+    { k: 'telefono', t: 'Teléfono' },
+    { k: 'mail', t: 'Mail' },
+    { k: 'web', t: 'Instagram o web' },
+    { k: 'linkMusica', t: 'Link de música' },
+    { k: 'linkVideos', t: 'Link de videos' },
+    { k: 'linkPresskit', t: 'Link de bio y fotos (press kit)' },
+    { k: 'linkPortal', t: 'Link del proyecto o portal' },
+    { k: 'linkDossier', t: 'Link de la presentación del proyecto' },
+    { k: 'disciplina', t: 'Tu instrumento o disciplina (ej. guitarra, danza contemporánea)' },
+    { k: 'presentacion', t: 'Presentación breve (quién sos, 2 o 3 líneas)', tipo: 'textarea' },
+    { k: 'descripcionProyecto', t: 'Tu proyecto o portal (descripción breve)', tipo: 'textarea' },
+    { k: 'propuestaShow', t: 'Booking: tu propuesta en vivo (estilo, qué vive el público)', tipo: 'textarea' },
+    { k: 'formatoShow', t: 'Booking: formato (solo o dúo, duración, horarios posibles)' },
+    { k: 'tecnica', t: 'Booking: necesidades técnicas (sonido, sillas, espacio)' }
+  ];
+
+  // ---------- Estado y persistencia ----------
+  let estado = cargar();
+  let filtros = { q: '', linea: '', estado: '', cerradas: false };
+  let editandoId = null;
+
+  function cargar() {
+    try {
+      const d = JSON.parse(localStorage.getItem(CLAVE));
+      if (d && Array.isArray(d.becas)) return { becas: d.becas, datos: d.datos || {} };
+    } catch (e) { /* ignorar */ }
+    return { becas: [], datos: {} };
+  }
+  function guardar() {
+    localStorage.setItem(CLAVE, JSON.stringify(estado));
+  }
+
+  // ---------- Utilidades ----------
+  const $ = (s) => document.querySelector(s);
+  const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const nuevoId = () => 'b' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+
+  function hoy() {
+    const d = new Date();
+    return new Date(d.getFullYear(), d.getMonth(), d.getDate());
+  }
+  function diasHasta(fecha) {
+    if (!fecha) return null;
+    const [y, m, d] = fecha.split('-').map(Number);
+    return Math.round((new Date(y, m - 1, d) - hoy()) / 86400000);
+  }
+  function fmtFecha(fecha) {
+    if (!fecha) return 'Sin fecha';
+    const [y, m, d] = fecha.split('-');
+    return `${d}/${m}/${y}`;
+  }
+  function textoCierre(fecha) {
+    const dias = diasHasta(fecha);
+    if (dias === null) return '<span>Sin fecha de cierre</span>';
+    if (dias < 0) return `<span>Cerró el ${fmtFecha(fecha)}</span>`;
+    if (dias === 0) return '<span class="cierre-pronto">Cierra hoy</span>';
+    const clase = dias <= 15 ? 'cierre-pronto' : '';
+    return `<span class="${clase}">Cierra el ${fmtFecha(fecha)} (en ${dias} días)</span>`;
+  }
+
+  // ---------- Vistas ----------
+  function mostrarVista(nombre) {
+    ['convocatorias', 'novedades', 'inscritos', 'fuentes', 'datos'].forEach((v) => {
+      $('#vista-' + v).hidden = v !== nombre;
+    });
+    document.querySelectorAll('nav button').forEach((b) => {
+      b.classList.toggle('activo', b.dataset.vista === nombre);
+    });
+    if (nombre === 'convocatorias') renderConvocatorias();
+    if (nombre === 'inscritos') renderInscritos();
+    if (nombre === 'fuentes') renderFuentes();
+    if (nombre === 'novedades') cargarNovedades();
+    if (nombre === 'datos') renderDatos();
+  }
+
+  // ---------- Convocatorias ----------
+  function filtradas() {
+    const q = filtros.q.trim().toLowerCase();
+    return estado.becas
+      .filter((b) => !q || (b.nombre + ' ' + (b.organismo || '')).toLowerCase().includes(q))
+      .filter((b) => !filtros.linea || b.linea === filtros.linea)
+      .filter((b) => !filtros.estado || (b.estadoPostulacion || 'sin_postular') === filtros.estado)
+      .filter((b) => filtros.cerradas || (diasHasta(b.cierre) === null || diasHasta(b.cierre) >= 0))
+      .sort((a, b) => {
+        const da = diasHasta(a.cierre), db = diasHasta(b.cierre);
+        if (da === null && db === null) return a.nombre.localeCompare(b.nombre);
+        if (da === null) return 1;
+        if (db === null) return -1;
+        return da - db;
+      });
+  }
+
+  function renderConvocatorias() {
+    const lista = filtradas();
+    const pronto = estado.becas.filter((b) => {
+      const d = diasHasta(b.cierre);
+      return d !== null && d >= 0 && d <= 15 && (b.estadoPostulacion || 'sin_postular') === 'sin_postular';
+    }).length;
+    $('#resumen').textContent = `${estado.becas.length} convocatorias cargadas · ${pronto} cierran en 15 días o menos sin postular`;
+
+    if (!lista.length) {
+      $('#lista-convocatorias').innerHTML = `<p class="vacio">${estado.becas.length ? 'No hay convocatorias con esos filtros.' : 'Todavía no hay convocatorias. Revisá las Fuentes y cargá la primera con "+ Nueva convocatoria".'}</p>`;
+      return;
+    }
+
+    $('#lista-convocatorias').innerHTML = lista.map((b) => {
+      const est = b.estadoPostulacion || 'sin_postular';
+      const cerrada = diasHasta(b.cierre) !== null && diasHasta(b.cierre) < 0;
+      return `
+      <article class="tarjeta ${cerrada ? 'cerrada' : ''}" data-id="${esc(b.id)}">
+        <h3>${esc(b.nombre)}</h3>
+        <div class="meta">
+          <span class="badge ${esc(b.linea)}">${LINEAS[b.linea] || ''}</span>
+          ${b.tipo ? `<span>${esc(b.tipo)}</span>` : ''}
+          ${b.organismo ? `<span>${esc(b.organismo)}</span>` : ''}
+          ${b.monto ? `<span>${esc(b.monto)}</span>` : ''}
+          ${textoCierre(b.cierre)}
+          <span>${b.forma === 'MAIL' ? 'Se postula por mail' : b.forma === 'BOOKING' ? 'Propuesta de booking por mail' : b.forma === 'FORMULARIO' ? 'Se postula por formulario' : 'Forma sin definir'}</span>
+        </div>
+        <div class="acciones">
+          <label class="check">Estado:
+            <select data-accion="estado">
+              ${Object.entries(ESTADOS).map(([k, v]) => `<option value="${k}" ${k === est ? 'selected' : ''}>${v}</option>`).join('')}
+            </select>
+          </label>
+          <button data-accion="detalle">Ver y preparar postulación</button>
+          <button data-accion="editar">Editar</button>
+          <button data-accion="borrar" class="peligro">Borrar</button>
+        </div>
+      </article>`;
+    }).join('');
+  }
+
+  // ---------- Inscritos (postulaciones) ----------
+  function renderInscritos() {
+    const postuladas = estado.becas.filter((b) => (b.estadoPostulacion || 'sin_postular') !== 'sin_postular');
+    if (!postuladas.length) {
+      $('#lista-inscritos').innerHTML = '<p class="vacio">Todavía no hay postulaciones. Cambiá el estado de una convocatoria a Borrador o Enviada.</p>';
+      return;
+    }
+    const orden = ['borrador', 'enviada', 'aceptada', 'rechazada', 'descartada'];
+    $('#lista-inscritos').innerHTML = orden.map((e) => {
+      const grupo = postuladas.filter((b) => b.estadoPostulacion === e);
+      if (!grupo.length) return '';
+      return `<h2>${ESTADOS[e]} (${grupo.length})</h2>` + grupo.map((b) => `
+        <article class="tarjeta" data-id="${esc(b.id)}">
+          <h3>${esc(b.nombre)}</h3>
+          <div class="meta">
+            <span class="badge ${esc(b.linea)}">${LINEAS[b.linea] || ''}</span>
+            ${textoCierre(b.cierre)}
+            <label class="check">Fecha de envío:
+              <input type="date" data-accion="fecha-envio" value="${esc(b.fechaEnvio || '')}" style="width:auto">
+            </label>
+          </div>
+          <div class="acciones">
+            <button data-accion="detalle">Ver</button>
+            ${b.link ? `<a href="${esc(b.link)}" target="_blank" rel="noopener">Abrir convocatoria</a>` : ''}
+          </div>
+        </article>`).join('');
+    }).join('');
+  }
+
+  // ---------- Fuentes ----------
+  function renderFuentes() {
+    let html = '';
+    let grupoActual = '';
+    FUENTES.forEach((f) => {
+      if (f.grupo !== grupoActual) {
+        grupoActual = f.grupo;
+        html += `<h2>${esc(grupoActual)}</h2>`;
+      }
+      html += `<div class="fuente"><strong>${esc(f.nombre)}</strong>
+        ${f.nota ? `<small>${esc(f.nota)}</small>` : ''}
+        ${f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.url)}</a>` : ''}</div>`;
+    });
+    $('#lista-fuentes').innerHTML = html;
+  }
+
+  // ---------- Mis datos ----------
+  function renderDatos() {
+    const form = $('#form-datos');
+    form.className = 'form-grid';
+    form.innerHTML = CAMPOS_DATOS.map((c) => `
+      <label>${esc(c.t)}
+        ${c.tipo === 'textarea'
+          ? `<textarea name="${c.k}" rows="3">${esc(estado.datos[c.k] || '')}</textarea>`
+          : `<input name="${c.k}" value="${esc(estado.datos[c.k] || '')}">`}
+      </label>`).join('') + `
+      <div class="ancho"><button type="submit" class="primario">Guardar datos</button>
+      <span id="datos-ok" class="ayuda"></span></div>`;
+  }
+
+  // ---------- Ficha (crear / editar) ----------
+  function abrirFicha(id, prefill) {
+    editandoId = id || null;
+    const b = id ? estado.becas.find((x) => x.id === id) : (prefill || {});
+    const form = $('#form-ficha');
+    form.innerHTML = `
+      <h2>${id ? 'Editar convocatoria' : 'Nueva convocatoria'}</h2>
+      <div class="form-grid">
+        ${CAMPOS.map((c) => campoHTML(c, b[c.k] ?? (c.k === 'linea' ? 'MUSICA' : c.k === 'forma' ? 'FORMULARIO' : c.k === 'modalidad' ? 'online' : ''))).join('')}
+      </div>
+      <div class="botones-dialogo">
+        <button type="button" data-accion="cancelar-ficha">Cancelar</button>
+        <button type="submit" class="primario">Guardar</button>
+      </div>`;
+    $('#dialogo-ficha').showModal();
+  }
+
+  function campoHTML(c, valor) {
+    const ancho = c.ancho ? ' class="ancho"' : '';
+    let control;
+    if (c.tipo === 'select') {
+      control = `<select name="${c.k}">${Object.entries(c.opciones).map(([k, v]) => `<option value="${k}" ${k === valor ? 'selected' : ''}>${v}</option>`).join('')}</select>`;
+    } else if (c.tipo === 'textarea') {
+      control = `<textarea name="${c.k}">${esc(valor)}</textarea>`;
+    } else {
+      control = `<input name="${c.k}" type="${c.tipo || 'text'}" value="${esc(valor)}" ${c.req ? 'required' : ''}>`;
+    }
+    return `<label${ancho}>${esc(c.t)}${control}</label>`;
+  }
+
+  // ---------- Mail de postulación ----------
+  // Pie común de los mails: despedida y datos de contacto.
+  function pieMail(partes, d, nombre) {
+    partes.push('Muchas gracias por su tiempo.');
+    partes.push('');
+    partes.push('Un saludo,');
+    partes.push(nombre);
+    const pie = [d.telefono, d.mail, d.web].filter(Boolean).join(' · ');
+    if (pie) partes.push(pie);
+  }
+
+  // ---------- Mail de propuesta de booking (contacto directo para tocar) ----------
+  function construirMailBooking(b) {
+    const d = estado.datos;
+    const nombre = d.nombre || '[tu nombre]';
+    const disciplina = d.disciplina || '[tu instrumento o disciplina]';
+    const partes = [];
+    partes.push(`Asunto: Propuesta de ${disciplina} en vivo para ${b.nombre} – ${nombre}`);
+    partes.push('');
+    partes.push(`Hola${b.organismo ? ', equipo de ' + b.organismo : ''}:`);
+    partes.push('');
+    partes.push(d.presentacion || `Mi nombre es ${nombre}. [Tu presentación breve: quién sos y qué hacés, en 2 o 3 líneas.]`);
+    partes.push('');
+    partes.push(`Les escribo para proponer una presentación de ${disciplina} en ${b.nombre}${b.lugar ? ' (' + b.lugar + ')' : ''}.`);
+    partes.push('');
+    partes.push(`La propuesta: ${d.propuestaShow || '[estilo de la música y qué vive el público]'}`);
+    partes.push(`Formato: ${d.formatoShow || '[solo o dúo, duración, horarios posibles]'}`);
+    partes.push(`Necesidades técnicas: ${d.tecnica || '[sonido, sillas, espacio]'}`);
+    partes.push('');
+    partes.push('Para que puedan conocer mi trabajo:');
+    partes.push(`- Música: ${d.linkMusica || '[link de música]'}`);
+    partes.push(`- Videos: ${d.linkVideos || '[link de videos]'}`);
+    partes.push(`- Bio y fotos: ${d.linkPresskit || '[link de bio y fotos]'}`);
+    partes.push('');
+    partes.push('Si la propuesta les interesa, con gusto coordinamos fechas y condiciones.');
+    partes.push('');
+    pieMail(partes, d, nombre);
+    return partes.join('\n');
+  }
+
+  function construirMail(b) {
+    if (b.forma === 'BOOKING') return construirMailBooking(b);
+    const d = estado.datos;
+    const nombre = d.nombre || '[tu nombre]';
+    const linea = b.linea;
+    const partes = [];
+
+    partes.push(`Asunto: Postulación a ${b.nombre} – ${nombre}${d.disciplina ? ', ' + d.disciplina : ''}`);
+    partes.push('');
+    partes.push(`Hola${b.organismo ? ', equipo de ' + b.organismo : ''}:`);
+    partes.push('');
+    partes.push(d.presentacion || `Mi nombre es ${nombre}. [Tu presentación breve: quién sos y qué hacés, en 2 o 3 líneas.]`);
+    partes.push('');
+
+    if (linea === 'MUSICA' || linea === 'AMBAS') {
+      partes.push(`Me interesa postularme a ${b.nombre} con mi trabajo como artista. Les comparto mi material para que puedan escucharlo:`);
+      partes.push(`- Música: ${d.linkMusica || '[link de música]'}`);
+      partes.push(`- Videos: ${d.linkVideos || '[link de videos]'}`);
+      partes.push(`- Bio y fotos: ${d.linkPresskit || '[link de bio y fotos]'}`);
+      partes.push('');
+    }
+    if (linea === 'PORTAL' || linea === 'AMBAS') {
+      partes.push(`${d.descripcionProyecto || '[Descripción breve de tu proyecto o portal]'} Me interesa presentarlo a ${b.nombre}. Pueden conocerlo acá:`);
+      partes.push(`- Proyecto: ${d.linkPortal || '[link del proyecto]'}`);
+      partes.push(`- Presentación del proyecto: ${d.linkDossier || '[link de la presentación]'}`);
+      partes.push('');
+    }
+
+    partes.push('Quedo a disposición para enviar cualquier información adicional.');
+    partes.push('');
+    pieMail(partes, d, nombre);
+    return partes.join('\n');
+  }
+
+  function abrirDetalle(id) {
+    const b = estado.becas.find((x) => x.id === id);
+    if (!b) return;
+    const est = b.estadoPostulacion || 'sin_postular';
+    let cuerpo = `
+      <h2>${esc(b.nombre)}</h2>
+      <div class="meta">
+        <span class="badge ${esc(b.linea)}">${LINEAS[b.linea] || ''}</span>
+        ${b.organismo ? `<span>${esc(b.organismo)}</span>` : ''}
+        ${b.tipo ? `<span>${esc(b.tipo)}</span>` : ''}
+        ${b.monto ? `<span>${esc(b.monto)}</span>` : ''}
+        ${textoCierre(b.cierre)}
+        <span>Estado: ${ESTADOS[est]}</span>
+      </div>
+      ${b.requisitos ? `<h3>Requisitos</h3><div class="mail">${esc(b.requisitos)}</div>` : ''}
+      ${b.material ? `<h3>Material que piden</h3><div class="mail">${esc(b.material)}</div>` : ''}
+      ${b.contacto ? `<p><strong>Contacto:</strong> ${esc(b.contacto)}</p>` : ''}
+      ${b.link ? `<p><a href="${esc(b.link)}" target="_blank" rel="noopener">Abrir página oficial</a></p>` : ''}`;
+
+    if (b.forma === 'MAIL' || b.forma === 'BOOKING') {
+      cuerpo += `<h3>${b.forma === 'BOOKING' ? 'Borrador de propuesta de booking' : 'Borrador de mail'} (lo revisás y lo enviás vos)</h3>
+        <div class="mail" id="texto-mail">${esc(construirMail(b))}</div>
+        <div class="botones-dialogo" style="justify-content:flex-start">
+          <button data-accion="copiar" data-copiar="texto-mail">Copiar mail</button>
+          <button data-accion="abrir-mail" class="primario">Abrir mail</button>
+        </div>`;
+    } else {
+      cuerpo += `<h3>Textos para el formulario</h3>
+        <div class="mail" id="texto-form">${esc(b.textos || '(Todavía no cargaste textos. Editá la convocatoria y completá "Textos para el formulario".)')}</div>
+        <div class="botones-dialogo" style="justify-content:flex-start">
+          ${b.textos ? '<button data-accion="copiar" data-copiar="texto-form">Copiar textos</button>' : ''}
+        </div>`;
+    }
+
+    cuerpo += `<div class="botones-dialogo">
+        <button data-accion="cerrar-detalle">Cerrar</button>
+      </div>`;
+
+    $('#detalle').innerHTML = cuerpo;
+    $('#dialogo-detalle').dataset.id = id;
+    $('#dialogo-detalle').showModal();
+  }
+
+  // ---------- Novedades (búsqueda diaria publicada) ----------
+  let novedadesDatos = null;
+  const sinAcentos = (s) => (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+
+  async function cargarNovedades() {
+    if (novedadesDatos) { renderNovedades(); return; }
+    try {
+      const r = await fetch('resultados.json', { cache: 'no-cache' });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      novedadesDatos = await r.json();
+    } catch (e) {
+      $('#info-novedades').textContent = 'Todavía no hay resultados publicados.';
+      $('#lista-novedades').innerHTML = '';
+      return;
+    }
+    const cats = [...new Set(novedadesDatos.resultados.flatMap((r) => r.categorias))].sort();
+    $('#cat-novedades').innerHTML = '<option value="">Todas las categorías</option>' +
+      cats.map((c) => `<option>${esc(c)}</option>`).join('');
+    const discs = [...new Set(novedadesDatos.resultados.flatMap((r) => r.disciplinas || []))].sort();
+    $('#disc-novedades').innerHTML = '<option value="">Todas las disciplinas</option>' +
+      discs.map((d) => `<option>${esc(d)}</option>`).join('');
+    const fuentes = [...new Set(novedadesDatos.resultados.map((r) => r.fuente))].sort();
+    $('#fuente-novedades').innerHTML = '<option value="">Todas las fuentes</option>' +
+      fuentes.map((f) => `<option>${esc(f)}</option>`).join('');
+    renderNovedades();
+  }
+
+  // Búsqueda con sinónimos: misma lógica que server.py (grupos publicados en resultados.json).
+  function raicesTexto(p) {
+    const v = new Set([p]);
+    if (p.length > 4) {
+      if (p.endsWith('es')) v.add(p.slice(0, -2));
+      if (p.endsWith('s')) v.add(p.slice(0, -1));
+    }
+    return v;
+  }
+  function alternativasDe(token, grupos) {
+    const base = raicesTexto(token);
+    const alts = new Set(base);
+    for (const g of grupos) {
+      const gn = g.map(sinAcentos);
+      if (gn.some((x) => base.has(x))) gn.forEach((x) => raicesTexto(x).forEach((y) => alts.add(y)));
+    }
+    return alts;
+  }
+  function coincideConSinonimos(texto, consulta, grupos) {
+    const blanco = sinAcentos(texto);
+    const crudos = sinAcentos(consulta).split(/\s+/).filter((t) => t.length > 1);
+    // Agrupa frases de los sinónimos (ej. "world music") como una sola unidad.
+    const frases = [...new Set(grupos.flat().map(sinAcentos).filter((p) => p.includes(' ')))]
+      .sort((a, b) => b.split(' ').length - a.split(' ').length);
+    const tokens = [];
+    for (let i = 0; i < crudos.length;) {
+      const f = frases.find((fr) => { const p = fr.split(' '); return p.every((x, k) => crudos[i + k] === x); });
+      if (f) { tokens.push(f); i += f.split(' ').length; } else { tokens.push(crudos[i]); i++; }
+    }
+    return tokens.every((t) => [...alternativasDe(t, grupos)].some((a) =>
+      new RegExp('\\b' + a.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).test(blanco)));
+  }
+
+  function renderNovedades() {
+    if (!novedadesDatos) return;
+    const d = novedadesDatos;
+    const q = sinAcentos($('#filtrar-novedades').value.trim());
+    const cat = $('#cat-novedades').value;
+    const disc = $('#disc-novedades').value;
+    const fuente = $('#fuente-novedades').value;
+    const lista = d.resultados.filter((r) =>
+      (!disc || (r.disciplinas || []).includes(disc)) &&
+      (!cat || r.categorias.includes(cat)) &&
+      (!fuente || r.fuente === fuente) &&
+      (!q || coincideConSinonimos(r.titulo + ' ' + r.url, q, d.sinonimos || [])));
+    const caidas = d.fuentes.filter((f) => !f.ok).map((f) => f.fuente);
+    $('#info-novedades').textContent = `Actualizado ${d.generado} · ${lista.length} de ${d.total} resultados` +
+      (caidas.length ? ` · sin respuesta: ${caidas.join(', ')}` : '');
+    $('#lista-novedades').innerHTML = lista.length ? lista.map((r) => `
+      <article class="tarjeta">
+        <h3>${esc(r.titulo)}</h3>
+        <div class="meta">
+          <span>${esc(r.fuente)}</span>
+          ${(r.disciplinas || []).map((d) => `<span class="badge">${esc(d)}</span>`).join('')}
+          ${r.categorias.map((c) => `<span class="badge">${esc(c)}</span>`).join('')}
+          ${r.afinidad ? `<span class="badge MUSICA">Afinidad ${r.afinidad}</span>` : ''}
+        </div>
+        <div class="acciones">
+          <a href="${esc(r.url)}" target="_blank" rel="noopener">Abrir</a>
+          <button data-accion="agregar-novedad" data-url="${esc(r.url)}">Agregar a mis convocatorias</button>
+        </div>
+      </article>`).join('') : '<p class="vacio">No hay resultados con esos filtros.</p>';
+  }
+
+  $('#filtrar-novedades').addEventListener('input', renderNovedades);
+  $('#cat-novedades').addEventListener('change', renderNovedades);
+  $('#disc-novedades').addEventListener('change', renderNovedades);
+  $('#fuente-novedades').addEventListener('change', renderNovedades);
+  $('#lista-novedades').addEventListener('click', (e) => {
+    const boton = e.target.closest('[data-accion="agregar-novedad"]');
+    if (!boton) return;
+    const r = novedadesDatos.resultados.find((x) => x.url === boton.dataset.url);
+    if (!r) return;
+    abrirFicha(null, {
+      nombre: r.titulo,
+      organismo: r.fuente,
+      link: r.url,
+      forma: 'FORMULARIO',
+      notas: 'Encontrado en la búsqueda diaria (' + r.fuente + ').'
+    });
+  });
+
+  // La búsqueda en vivo solo existe con server.py. Si no hay servidor, la oculto.
+  fetch('/api/fuentes').then((r) => { if (!r.ok) throw new Error(); })
+    .catch(() => {
+      $('#buscar-online').hidden = true;
+      $('#buscar').placeholder = 'Filtrar convocatorias guardadas';
+    });
+
+  // ---------- Búsqueda online ----------
+  let ultimosResultados = [];
+
+  async function buscarOnline() {
+    const q = $('#buscar').value.trim();
+    const cont = $('#resultados-online');
+    if (location.protocol === 'file:') {
+      cont.innerHTML = '<p class="vacio">La búsqueda online necesita el servidor local. Iniciá server.py y abrí http://127.0.0.1:8080</p>';
+      return;
+    }
+    if (q.length === 1) {
+      cont.innerHTML = '<p class="vacio">Escribí al menos 2 letras, o dejá el campo vacío para buscar según tu perfil.</p>';
+      return;
+    }
+    cont.innerHTML = '<p class="resumen">Buscando en los portales… puede tardar hasta 30 segundos.</p>';
+    $('#buscar-online').disabled = true;
+    try {
+      const r = await fetch('/api/buscar?q=' + encodeURIComponent(q));
+      const d = await r.json();
+      if (!r.ok) throw new Error(d.error || 'error del servidor');
+      ultimosResultados = d.resultados;
+      renderResultados(d);
+    } catch (e) {
+      cont.innerHTML = `<p class="vacio">No se pudo buscar: ${esc(e.message)}</p>`;
+    } finally {
+      $('#buscar-online').disabled = false;
+    }
+  }
+
+  function renderResultados(d) {
+    const caidas = d.fuentes.filter((f) => !f.ok);
+    const cabecera = `
+      <h2>Resultados online${d.consulta ? ' para “' + esc(d.consulta) + '”' : ' según tu perfil'} (${d.resultados.length})</h2>
+      <p class="ayuda">Consultado ${esc(d.consultado)}. Ordenado por afinidad con tu perfil. Revisá cada link antes de postularte: el buscador encuentra títulos en las páginas de listado, no las bases.</p>
+      ${caidas.length ? `<p class="ayuda">Fuentes que no respondieron: ${caidas.map((f) => esc(f.fuente)).join(', ')}</p>` : ''}`;
+    const cont = $('#resultados-online');
+    if (!d.resultados.length) {
+      cont.innerHTML = cabecera + '<p class="vacio">No se encontró nada en las fuentes activas. Probá con otra palabra.</p>';
+      return;
+    }
+    cont.innerHTML = cabecera + d.resultados.map((r, i) => `
+      <article class="tarjeta">
+        <h3>${esc(r.titulo)}</h3>
+        <div class="meta">
+          <span>${esc(r.fuente)}</span>
+          ${r.afinidad ? `<span class="badge MUSICA">Afinidad ${r.afinidad}</span>` : ''}
+        </div>
+        <div class="acciones">
+          <a href="${esc(r.url)}" target="_blank" rel="noopener">Abrir</a>
+          <button data-accion="agregar" data-idx="${i}">Agregar a mis convocatorias</button>
+        </div>
+      </article>`).join('');
+  }
+
+  // ---------- Eventos ----------
+  $('#buscar-online').addEventListener('click', buscarOnline);
+  $('#buscar').addEventListener('keydown', (e) => { if (e.key === 'Enter') buscarOnline(); });
+  $('#resultados-online').addEventListener('click', (e) => {
+    const boton = e.target.closest('[data-accion="agregar"]');
+    if (!boton) return;
+    const r = ultimosResultados[Number(boton.dataset.idx)];
+    abrirFicha(null, {
+      nombre: r.titulo,
+      organismo: r.fuente,
+      link: r.url,
+      forma: 'FORMULARIO',
+      notas: 'Encontrado en búsqueda online (' + r.fuente + ').'
+    });
+  });
+  document.querySelectorAll('nav button').forEach((b) => {
+    b.addEventListener('click', () => mostrarVista(b.dataset.vista));
+  });
+
+  $('#buscar').addEventListener('input', (e) => { filtros.q = e.target.value; renderConvocatorias(); });
+  $('#filtro-linea').addEventListener('change', (e) => { filtros.linea = e.target.value; renderConvocatorias(); });
+  $('#filtro-estado').addEventListener('change', (e) => { filtros.estado = e.target.value; renderConvocatorias(); });
+  $('#ver-cerradas').addEventListener('change', (e) => { filtros.cerradas = e.target.checked; renderConvocatorias(); });
+  $('#nueva').addEventListener('click', () => abrirFicha(null));
+
+  $('#lista-convocatorias').addEventListener('click', (e) => {
+    const boton = e.target.closest('[data-accion]');
+    if (!boton || boton.tagName === 'SELECT') return;
+    const id = boton.closest('[data-id]').dataset.id;
+    if (boton.dataset.accion === 'detalle') abrirDetalle(id);
+    if (boton.dataset.accion === 'editar') abrirFicha(id);
+    if (boton.dataset.accion === 'borrar') {
+      const b = estado.becas.find((x) => x.id === id);
+      if (confirm(`¿Borrar "${b.nombre}"? No se puede deshacer.`)) {
+        estado.becas = estado.becas.filter((x) => x.id !== id);
+        guardar(); renderConvocatorias();
+      }
+    }
+  });
+
+  $('#lista-convocatorias').addEventListener('change', (e) => {
+    if (e.target.dataset.accion !== 'estado') return;
+    const id = e.target.closest('[data-id]').dataset.id;
+    const b = estado.becas.find((x) => x.id === id);
+    b.estadoPostulacion = e.target.value;
+    if (e.target.value === 'enviada' && !b.fechaEnvio) {
+      b.fechaEnvio = new Date().toISOString().slice(0, 10);
+    }
+    guardar(); renderConvocatorias();
+  });
+
+  $('#lista-inscritos').addEventListener('click', (e) => {
+    const boton = e.target.closest('[data-accion="detalle"]');
+    if (boton) abrirDetalle(boton.closest('[data-id]').dataset.id);
+  });
+  $('#lista-inscritos').addEventListener('change', (e) => {
+    if (e.target.dataset.accion !== 'fecha-envio') return;
+    const id = e.target.closest('[data-id]').dataset.id;
+    estado.becas.find((x) => x.id === id).fechaEnvio = e.target.value;
+    guardar();
+  });
+
+  $('#form-ficha').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const fd = new FormData(e.target);
+    const datos = {};
+    CAMPOS.forEach((c) => { datos[c.k] = (fd.get(c.k) || '').toString().trim(); });
+    if (editandoId) {
+      const b = estado.becas.find((x) => x.id === editandoId);
+      Object.assign(b, datos);
+    } else {
+      estado.becas.push({ id: nuevoId(), estadoPostulacion: 'sin_postular', ...datos });
+    }
+    guardar();
+    $('#dialogo-ficha').close();
+    renderConvocatorias();
+  });
+
+  $('#dialogo-ficha').addEventListener('click', (e) => {
+    if (e.target.dataset.accion === 'cancelar-ficha') $('#dialogo-ficha').close();
+  });
+
+  $('#dialogo-detalle').addEventListener('click', (e) => {
+    const boton = e.target.closest('[data-accion]');
+    if (!boton) return;
+    if (boton.dataset.accion === 'cerrar-detalle') $('#dialogo-detalle').close();
+    if (boton.dataset.accion === 'abrir-mail') {
+      const b = estado.becas.find((x) => x.id === $('#dialogo-detalle').dataset.id);
+      if (!b) return;
+      const coincidencia = (b.contacto || '').match(/[^\s<>,;]+@[^\s<>,;]+/);
+      if (!coincidencia) {
+        alert('Esta convocatoria no tiene un mail de contacto. Completá el campo "Contacto" con el mail que figura en la página oficial y volvé a intentar.');
+        return;
+      }
+      const lineas = construirMail(b).split('\n');
+      const asunto = lineas[0].replace(/^Asunto:\s*/, '');
+      const cuerpoMail = lineas.slice(2).join('\n');
+      // Solo abre la aplicación de correo con todo cargado; el envío lo hace el usuario.
+      window.location.href = 'mailto:' + coincidencia[0] +
+        '?subject=' + encodeURIComponent(asunto) +
+        '&body=' + encodeURIComponent(cuerpoMail);
+    }
+    if (boton.dataset.accion === 'copiar') {
+      const texto = $('#' + boton.dataset.copiar).textContent;
+      navigator.clipboard.writeText(texto).then(
+        () => { boton.textContent = 'Copiado'; },
+        () => { alert('No se pudo copiar automáticamente. Seleccioná el texto y copiá a mano.'); }
+      );
+    }
+  });
+
+  $('#form-datos').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const fd = new FormData(e.target);
+    CAMPOS_DATOS.forEach((c) => { estado.datos[c.k] = (fd.get(c.k) || '').toString().trim(); });
+    guardar();
+    $('#datos-ok').textContent = 'Guardado.';
+  });
+
+  $('#exportar').addEventListener('click', () => {
+    const blob = new Blob([JSON.stringify(estado, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `buscador-becas-${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
+    URL.revokeObjectURL(a.href);
+  });
+
+  $('#importar').addEventListener('change', (e) => {
+    const archivo = e.target.files[0];
+    if (!archivo) return;
+    const lector = new FileReader();
+    lector.onload = () => {
+      try {
+        const d = JSON.parse(lector.result);
+        if (!Array.isArray(d.becas)) throw new Error('formato');
+        if (!confirm(`Reemplazar los datos actuales por ${d.becas.length} convocatorias del archivo?`)) return;
+        estado = { becas: d.becas, datos: d.datos || {} };
+        guardar();
+        mostrarVista('convocatorias');
+      } catch (err) {
+        alert('El archivo no es una copia válida del buscador.');
+      }
+    };
+    lector.readAsText(archivo);
+  });
+
+  mostrarVista('convocatorias');
+})();
+</script>
+</body>
+</html>
