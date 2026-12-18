@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17 17:10",
+ "generado": "2026-12-18 16:40",
  "fuentes": [
   {
    "fuente": "INAMU",
@@ -19,7 +19,7 @@
   {
    "fuente": "Gobierno de Río Negro",
    "ok": true,
-   "encontrados": 1
+   "encontrados": 0
   },
   {
    "fuente": "Recursos Culturales",
@@ -34,12 +34,12 @@
   {
    "fuente": "OEI",
    "ok": true,
-   "encontrados": 0
+   "encontrados": 1
   },
   {
    "fuente": "On the Move",
    "ok": true,
-   "encontrados": 31
+   "encontrados": 32
   },
   {
    "fuente": "Res Artis",
@@ -149,7 +149,7 @@
   {
    "fuente": "Ministerio de las Culturas (Chile) – convocatorias",
    "ok": true,
-   "encontrados": 5
+   "encontrados": 2
   },
   {
    "fuente": "Universidad de Chile – convocatorias",
@@ -439,7 +439,7 @@
   {
    "fuente": "Berlinale (festival de cine)",
    "ok": true,
-   "encontrados": 7
+   "encontrados": 6
   },
   {
    "fuente": "Ars Electronica (arte digital)",
@@ -449,7 +449,7 @@
   {
    "fuente": "Transmediale (arte digital, Berlín)",
    "ok": true,
-   "encontrados": 13
+   "encontrados": 11
   },
   {
    "fuente": "MUTEK (música electrónica y arte digital)",
@@ -479,7 +479,7 @@
   {
    "fuente": "Opportunity Desk (oportunidades para artistas)",
    "ok": true,
-   "encontrados": 18
+   "encontrados": 17
   },
   {
    "fuente": "FestHome (festivales y laboratorios de cine)",
@@ -547,7 +547,7 @@
    "encontrados": 2
   }
  ],
- "total": 704,
+ "total": 698,
  "resultados": [
   {
    "fuente": "Akademie der Künste – residencia de música electroacústica",
@@ -612,7 +612,7 @@
    "fuente": "Ars Electronica (arte digital)",
    "grupo": "Internacional",
    "titulo": "Commissioned Projects",
-   "url": "https://ars.electronica.art/festival/en/commissionedprojects/",
+   "url": "https://ars.electronica.art/festival/de/commissionedprojects/",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": []
@@ -620,8 +620,8 @@
   {
    "fuente": "Ars Electronica (arte digital)",
    "grupo": "Internacional",
-   "titulo": "Festival Archive",
-   "url": "https://ars.electronica.art/festival/en/archive/",
+   "titulo": "Festival-Archiv",
+   "url": "https://ars.electronica.art/festival/de/archive/",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": []
@@ -640,8 +640,8 @@
   {
    "fuente": "Artcena (Francia, artes escénicas)",
    "grupo": "Internacional",
-   "titulo": "FABLAB THEATRAL 2026 SOUTIENRéunion des membres du réseau FABLAB THEATRAL, dans le cadre du festival Impatience. Jeudi 17 décembre / CENTQUATRE-PARIS, dans le cadre du festival Impatience (PARIS)",
-   "url": "https://www.artcena.fr/agendas/evenements-professionnels/fablab-theatral-2026",
+   "titulo": "Festival Impatience 2026 : les lauréats PalmarèsJustices, de Clément Papachristou, a remporté le Prix du jury présidé cette année par la metteuse en scène brésilienne Christiane Jatahy. En savoir plus",
+   "url": "https://www.artcena.fr/fil-vie-pro/festival-impatience-2026-les-laureats",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": []
@@ -2279,17 +2279,6 @@
    "disciplinas": []
   },
   {
-   "fuente": "Berlinale (festival de cine)",
-   "grupo": "Internacional",
-   "titulo": "Current Funding Recommendations",
-   "url": "https://www.berlinale.de/en/2027/news-press-releases/279235.html",
-   "afinidad": 0,
-   "categorias": [
-    "Fomentos y mecenazgos"
-   ],
-   "disciplinas": []
-  },
-  {
    "fuente": "Biennial Foundation (bienales)",
    "grupo": "Internacional",
    "titulo": "11.06. – 20.06.2027 Festival of Regions",
@@ -2689,12 +2678,12 @@
    "fuente": "FestHome (festivales y laboratorios de cine)",
    "grupo": "Internacional",
    "titulo": "Go to festival page",
-   "url": "https://festhome.com/festival/concurso-de-cortometrajes-creat-rivas",
+   "url": "https://festhome.com/festival/hard-line-international-film-festival",
    "afinidad": 0,
-   "categorias": [
-    "Concursos"
-   ],
-   "disciplinas": []
+   "categorias": [],
+   "disciplinas": [
+    "Cine y audiovisual"
+   ]
   },
   {
    "fuente": "FestHome (festivales y laboratorios de cine)",
@@ -2934,17 +2923,6 @@
   {
    "fuente": "Fondos de Cultura (Chile)",
    "grupo": "Iberoamérica",
-   "titulo": "Línea de Apoyo a la Traducción 2027 Plazo de postulación: 04-12-2026 | 06-01-2027 Fondo del Libro y la Lectura",
-   "url": "https://www.fondosdecultura.cl/linea-de-apoyo-a-la-traduccion-2027/",
-   "afinidad": 0,
-   "categorias": [],
-   "disciplinas": [
-    "Literatura"
-   ]
-  },
-  {
-   "fuente": "Fondos de Cultura (Chile)",
-   "grupo": "Iberoamérica",
    "titulo": "Programa de Apoyo a Coros 2027 – Fondo de la Música Nacional Plazo de postulación: 04-12-2026 | 06-01-2027 Fondo de la Música",
    "url": "https://www.fondosdecultura.cl/programa-de-apoyo-a-coros-2027-fondo-de-la-musica-nacional/",
    "afinidad": 0,
@@ -2962,6 +2940,17 @@
    "categorias": [],
    "disciplinas": [
     "Música"
+   ]
+  },
+  {
+   "fuente": "Fondos de Cultura (Chile)",
+   "grupo": "Iberoamérica",
+   "titulo": "Línea de Apoyo a la Traducción 2027 Plazo de postulación: 04-12-2026 | 06-01-2027 Fondo del Libro y la Lectura",
+   "url": "https://www.fondosdecultura.cl/linea-de-apoyo-a-la-traduccion-2027/",
+   "afinidad": 0,
+   "categorias": [],
+   "disciplinas": [
+    "Literatura"
    ]
   },
   {
@@ -3133,17 +3122,6 @@
    "afinidad": 0,
    "categorias": [
     "Concursos"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Gobierno de Río Negro",
-   "grupo": "Argentina",
-   "titulo": "El plan de Weretilneck para respaldar $18.000 millones en financiamiento a pymes rionegrinas",
-   "url": "https://rionegro.gov.ar/articulo/63551/el-plan-de-weretilneck-para-respaldar-18000-millones-en-financiamiento-a-pymes-rionegrinas",
-   "afinidad": 0,
-   "categorias": [
-    "Fomentos y mecenazgos"
    ],
    "disciplinas": []
   },
@@ -3823,11 +3801,11 @@
   {
    "fuente": "Ministerio de Cultura de Panamá",
    "grupo": "Iberoamérica",
-   "titulo": "Panamá destaca con siete proyectos seleccionados en la convocatoria IBERESCENA 2026-2027",
-   "url": "https://micultura.gob.pa/2026/12/10/panama-destaca-con-siete-proyectos-seleccionados-en-la-convocatoria-iberescena-2026-2027/",
+   "titulo": "Panamá cuenta con mil becas de formación virtual en Industrias Culturales y Creativas a través de la plataforma ESCULT",
+   "url": "https://micultura.gob.pa/2026/12/18/panama-cuenta-con-mil-becas-de-formacion-virtual-en-industrias-culturales-y-creativas-a-traves-de-la-plataforma-escult/",
    "afinidad": 0,
    "categorias": [
-    "Convocatorias"
+    "Becas"
    ],
    "disciplinas": []
   },
@@ -4083,41 +4061,6 @@
    "afinidad": 0,
    "categorias": [
     "Convocatorias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Ministerio de las Culturas (Chile) – convocatorias",
-   "grupo": "Iberoamérica",
-   "titulo": "16.12.2026 / Arica y Parinacota Arica premia a ganadores del concurso literario «Hazla Cortita 2026»",
-   "url": "https://www.cultura.gob.cl/actualidad/arica-premia-a-ganadores-del-concurso-literario-hazla-cortita-2026/",
-   "afinidad": 0,
-   "categorias": [
-    "Concursos"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Ministerio de las Culturas (Chile) – convocatorias",
-   "grupo": "Iberoamérica",
-   "titulo": "16.12.2026 / Nacional Convocatoria para seleccionar consejeros regionales que formarán parte del Consejo del Arte y la Industria Audiovisual",
-   "url": "https://www.cultura.gob.cl/convocatorias/convocatoria-regional-caia/",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
-   ],
-   "disciplinas": [
-    "Cine y audiovisual"
-   ]
-  },
-  {
-   "fuente": "Ministerio de las Culturas (Chile) – convocatorias",
-   "grupo": "Iberoamérica",
-   "titulo": "15.12.2026 / Atacama Premios Regionales 2026 distinguen a nueve figuras del arte, la cultura y el patrimonio de Atacama",
-   "url": "https://www.cultura.gob.cl/programas/premios-regionales-2026-distinguen-a-nueve-figuras-del-arte-la-cultura-y-el-patrimonio-de-atacama/",
-   "afinidad": 0,
-   "categorias": [
-    "Concursos"
    ],
    "disciplinas": []
   },
@@ -4823,6 +4766,17 @@
    "disciplinas": []
   },
   {
+   "fuente": "OEI",
+   "grupo": "Iberoamérica",
+   "titulo": "CONTRATACIÓN DE TRES (3) CONSULTORES INDIVIDUALES PARA QUE FUNJAN COMO REVISORES PARA EL PROCESO DE ALINEACIÓN CURRICULAR DE PROGRAMAS Y DERECHOS FUNDAMENTALES DEL APRENDIZAJE DE LA ASIGNATURA DE MATE",
+   "url": "https://oei.int/oficinas/panama/contrataciones/oei-bidmecse-049-2021/",
+   "afinidad": 0,
+   "categorias": [
+    "Convocatorias"
+   ],
+   "disciplinas": []
+  },
+  {
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "G. & A. Mamidakis Foundation Art Prize 2027 (Greece)",
@@ -5071,6 +5025,19 @@
   {
    "fuente": "On the Move",
    "grupo": "Internacional",
+   "titulo": "British Council/Villa Karo: Design for Climate 2027 Residency for UK and West African-based Designers (Benin)",
+   "url": "https://on-the-move.org/news/british-councilvilla-karo-design-climate-2027-residency-uk-and-west-african-based-designers",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": [
+    "Diseño"
+   ]
+  },
+  {
+   "fuente": "On the Move",
+   "grupo": "Internacional",
    "titulo": "Shotput/Cove Park: Sidekick Residency 2027 for Duos (UK)",
    "url": "https://on-the-move.org/news/shotputcove-park-sidekick-residency-2027-duos-uk",
    "afinidad": 0,
@@ -5264,6 +5231,59 @@
   {
    "fuente": "Opportunity Desk (oportunidades para artistas)",
    "grupo": "Internacional",
+   "titulo": "Africa AiPreneur Prize 2027 ($200,000 grand prize)",
+   "url": "https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027/",
+   "afinidad": 0,
+   "categorias": [
+    "Concursos"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Opportunity Desk (oportunidades para artistas)",
+   "grupo": "Internacional",
+   "titulo": "WiDS Scholarship and CGAI Fellowship 2027",
+   "url": "https://opportunitydesk.org/2026/12/18/wids-scholarship-and-cgai-fellowship-2027/",
+   "afinidad": 0,
+   "categorias": [
+    "Becas"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Opportunity Desk (oportunidades para artistas)",
+   "grupo": "Internacional",
+   "titulo": "UNESCO-UNEVOC Global Awards for Innovation in TVET 2027",
+   "url": "https://opportunitydesk.org/2026/12/18/unesco-unevoc-global-awards-for-innovation-in-tvet-2027/",
+   "afinidad": 0,
+   "categorias": [],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Opportunity Desk (oportunidades para artistas)",
+   "grupo": "Internacional",
+   "titulo": "AILA International Fellowship 2027",
+   "url": "https://opportunitydesk.org/2026/12/18/aila-international-fellowship-2027/",
+   "afinidad": 0,
+   "categorias": [
+    "Becas"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Opportunity Desk (oportunidades para artistas)",
+   "grupo": "Internacional",
+   "titulo": "Coasted Code STEM Educators Fellowship 2027",
+   "url": "https://opportunitydesk.org/2026/12/18/coasted-code-stem-educators-fellowship-2027/",
+   "afinidad": 0,
+   "categorias": [
+    "Becas"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Opportunity Desk (oportunidades para artistas)",
+   "grupo": "Internacional",
    "titulo": "AIM Safety Fellowship 2027",
    "url": "https://opportunitydesk.org/2026/12/17/aim-safety-fellowship-2027/",
    "afinidad": 0,
@@ -5286,52 +5306,10 @@
   {
    "fuente": "Opportunity Desk (oportunidades para artistas)",
    "grupo": "Internacional",
-   "titulo": "Endowment Fellowship 2027 at the GIGA Institute for Latin American Studies",
-   "url": "https://opportunitydesk.org/2026/12/17/endowment-fellowship-2027/",
-   "afinidad": 0,
-   "categorias": [
-    "Becas"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Opportunity Desk (oportunidades para artistas)",
-   "grupo": "Internacional",
-   "titulo": "IRTS Summer Fellowship Program 2027 (Funded to NYC)",
-   "url": "https://opportunitydesk.org/2026/12/17/irts-summer-fellowship-program-2027/",
-   "afinidad": 0,
-   "categorias": [
-    "Becas"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Opportunity Desk (oportunidades para artistas)",
-   "grupo": "Internacional",
-   "titulo": "Richard C. Longworth Media Fellowships 2027 (up to $20,000)",
-   "url": "https://opportunitydesk.org/2026/12/16/richard-c-longworth-media-fellowships-2027/",
-   "afinidad": 0,
-   "categorias": [],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Opportunity Desk (oportunidades para artistas)",
-   "grupo": "Internacional",
    "titulo": "Just a Few Hours Left to Apply for the OD Impact Challenge 2026 for Young Changemakers!",
    "url": "https://opportunitydesk.org/2026/12/10/just-a-few-hours-left-to-apply-for-the-od-impact-challenge-2026-for-young-changemakers/",
    "afinidad": 0,
    "categorias": [],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Opportunity Desk (oportunidades para artistas)",
-   "grupo": "Internacional",
-   "titulo": "100 Global Scholarships, Grants, Fellowships, Travel & More Closing Soon – December 3, 2026",
-   "url": "https://opportunitydesk.org/2026/12/03/100-global-scholarships-grants-fellowships-travel-more-closing-soon-december-3-2026/",
-   "afinidad": 0,
-   "categorias": [
-    "Becas"
-   ],
    "disciplinas": []
   },
   {
@@ -5344,19 +5322,6 @@
     "Concursos"
    ],
    "disciplinas": []
-  },
-  {
-   "fuente": "Opportunity Desk (oportunidades para artistas)",
-   "grupo": "Internacional",
-   "titulo": "World Press Photo Contest 2027 (€10,000 prize)",
-   "url": "https://opportunitydesk.org/2026/12/10/world-press-photo-contest-2027/",
-   "afinidad": 0,
-   "categorias": [
-    "Concursos"
-   ],
-   "disciplinas": [
-    "Fotografía"
-   ]
   },
   {
    "fuente": "Opportunity Desk (oportunidades para artistas)",
@@ -5385,15 +5350,6 @@
    "grupo": "Internacional",
    "titulo": "Commonwealth Youth Awards for Excellence in Development Work 2027",
    "url": "https://opportunitydesk.org/2026/12/14/commonwealth-youth-awards-for-excellence-in-development-work-2027/",
-   "afinidad": 0,
-   "categorias": [],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Opportunity Desk (oportunidades para artistas)",
-   "grupo": "Internacional",
-   "titulo": "L’Oréal Paris Women for Worth Awards 2027",
-   "url": "https://opportunitydesk.org/2026/12/12/loreal-paris-women-for-worth-awards-2027/",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": []
@@ -5528,6 +5484,76 @@
   {
    "fuente": "Recursos Culturales",
    "grupo": "Argentina",
+   "titulo": "Rutas Dramaturgas abre convocatoria para impulsar la creación escénica entre España y Latinoamérica",
+   "url": "https://www.recursosculturales.com/rutas-dramaturgas/",
+   "afinidad": 0,
+   "categorias": [
+    "Convocatorias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Recursos Culturales",
+   "grupo": "Argentina",
+   "titulo": "Premio Internacional de Literatura Aura Estrada para autoras de 18 a 35 años",
+   "url": "https://www.recursosculturales.com/premio-de-literatura-aura-estrada/",
+   "afinidad": 0,
+   "categorias": [
+    "Concursos"
+   ],
+   "disciplinas": [
+    "Literatura"
+   ]
+  },
+  {
+   "fuente": "Recursos Culturales",
+   "grupo": "Argentina",
+   "titulo": "Istanbul Photo Awards 2027 para fotografía de prensa",
+   "url": "https://www.recursosculturales.com/istanbul-photo-awards/",
+   "afinidad": 0,
+   "categorias": [],
+   "disciplinas": [
+    "Fotografía"
+   ]
+  },
+  {
+   "fuente": "Recursos Culturales",
+   "grupo": "Argentina",
+   "titulo": "Premio Eurostars Hotels de Narrativa de Viajes",
+   "url": "https://www.recursosculturales.com/premio-eurostars-hotels-narrativa-de-viajes/",
+   "afinidad": 0,
+   "categorias": [
+    "Concursos"
+   ],
+   "disciplinas": [
+    "Literatura"
+   ]
+  },
+  {
+   "fuente": "Recursos Culturales",
+   "grupo": "Argentina",
+   "titulo": "Concurso de Ensayo Caminos de la Libertad",
+   "url": "https://www.recursosculturales.com/concurso-caminos-de-la-libertad/",
+   "afinidad": 0,
+   "categorias": [
+    "Concursos"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Recursos Culturales",
+   "grupo": "Argentina",
+   "titulo": "Concurso Internacional de Dibujo 2027 Fundació Ynglada-Guillot / Fundació Vila Casas",
+   "url": "https://www.recursosculturales.com/concurso-de-dibujo-fundacio-ynglada-guillot/",
+   "afinidad": 0,
+   "categorias": [
+    "Concursos"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Recursos Culturales",
+   "grupo": "Argentina",
    "titulo": "Convocatoria RARO Madrid – Residencias MACRO 2027",
    "url": "https://www.recursosculturales.com/raro-madrid-residencias/",
    "afinidad": 0,
@@ -5536,78 +5562,6 @@
     "Residencias"
    ],
    "disciplinas": []
-  },
-  {
-   "fuente": "Recursos Culturales",
-   "grupo": "Argentina",
-   "titulo": "Mercat de Música Viva de Vic abre su convocatoria artística",
-   "url": "https://www.recursosculturales.com/mercat-de-musica-viva-de-vic/",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
-   ],
-   "disciplinas": [
-    "Música"
-   ]
-  },
-  {
-   "fuente": "Recursos Culturales",
-   "grupo": "Argentina",
-   "titulo": "Festival de Artes Escénicas para la Primera Infancia Pies Inquietos 2027",
-   "url": "https://www.recursosculturales.com/festival-de-artes-escenicas-pies-inquietos/",
-   "afinidad": 0,
-   "categorias": [],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Recursos Culturales",
-   "grupo": "Argentina",
-   "titulo": "Premio Internacional de Artes Visuales IDEA – Vila d’Amer",
-   "url": "https://www.recursosculturales.com/premio-de-artes-visuales-idea-vila-damer/",
-   "afinidad": 0,
-   "categorias": [
-    "Concursos"
-   ],
-   "disciplinas": [
-    "Artes visuales"
-   ]
-  },
-  {
-   "fuente": "Recursos Culturales",
-   "grupo": "Argentina",
-   "titulo": "Premio SUR ArtexArte Fotolibro abre una nueva convocatoria",
-   "url": "https://www.recursosculturales.com/premio-sur-artexarte-fotolibro/",
-   "afinidad": 0,
-   "categorias": [
-    "Concursos",
-    "Convocatorias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Recursos Culturales",
-   "grupo": "Argentina",
-   "titulo": "Luis Ferreira Alves Photography Award 2026 | A Contemporary Look at Architecture",
-   "url": "https://www.recursosculturales.com/luis-ferreira-alves-photography-award/",
-   "afinidad": 0,
-   "categorias": [
-    "Concursos"
-   ],
-   "disciplinas": [
-    "Fotografía",
-    "Diseño"
-   ]
-  },
-  {
-   "fuente": "Recursos Culturales",
-   "grupo": "Argentina",
-   "titulo": "Kranj Foto Fest, festival internacional de fotografía contemporánea",
-   "url": "https://www.recursosculturales.com/kranj-foto-fest/",
-   "afinidad": 0,
-   "categorias": [],
-   "disciplinas": [
-    "Fotografía"
-   ]
   },
   {
    "fuente": "Recursos Culturales",
@@ -5798,6 +5752,28 @@
   {
    "fuente": "Recursos Culturales",
    "grupo": "Argentina",
+   "titulo": "Mercat de Música Viva de Vic abre su convocatoria artística",
+   "url": "https://www.recursosculturales.com/mercat-de-musica-viva-de-vic/",
+   "afinidad": 0,
+   "categorias": [
+    "Convocatorias"
+   ],
+   "disciplinas": [
+    "Música"
+   ]
+  },
+  {
+   "fuente": "Recursos Culturales",
+   "grupo": "Argentina",
+   "titulo": "Festival de Artes Escénicas para la Primera Infancia Pies Inquietos 2027",
+   "url": "https://www.recursosculturales.com/festival-de-artes-escenicas-pies-inquietos/",
+   "afinidad": 0,
+   "categorias": [],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Recursos Culturales",
+   "grupo": "Argentina",
    "titulo": "Convocatoria para artistas en vivo: actuaciones en las inauguraciones de Arrival Gallery (enero–abril de 2027)",
    "url": "https://www.recursosculturales.com/convocatoria-para-artistas-en-vivo-actuaciones-en-las-inauguraciones-de-arrival-gallery-enero-abril-de-2027/",
    "afinidad": 0,
@@ -5809,14 +5785,14 @@
   {
    "fuente": "Recursos Culturales",
    "grupo": "Argentina",
-   "titulo": "TE LEO · Convocatoria de dramaturgia breve (textos teatrales de 800 palabras)",
-   "url": "https://www.recursosculturales.com/te-leo-convocatoria-de-dramaturgia-breve/",
+   "titulo": "Premio Internacional de Artes Visuales IDEA – Vila d’Amer",
+   "url": "https://www.recursosculturales.com/premio-de-artes-visuales-idea-vila-damer/",
    "afinidad": 0,
    "categorias": [
-    "Convocatorias"
+    "Concursos"
    ],
    "disciplinas": [
-    "Teatro y performance"
+    "Artes visuales"
    ]
   },
   {
@@ -5833,51 +5809,14 @@
   {
    "fuente": "Recursos Culturales",
    "grupo": "Argentina",
-   "titulo": "Convocatoria para artistas visuales y fotógrafos de Awttar International",
-   "url": "https://www.recursosculturales.com/awttar-international-tunez/",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Recursos Culturales",
-   "grupo": "Argentina",
-   "titulo": "PASTIZAL Residencia de escritura en el campo",
-   "url": "https://www.recursosculturales.com/pastizal-residencia-de-escritura/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": [
-    "Literatura"
-   ]
-  },
-  {
-   "fuente": "Recursos Culturales",
-   "grupo": "Argentina",
-   "titulo": "Becas para la formación en el Museo Reina Sofía 2027",
-   "url": "https://www.recursosculturales.com/becas-para-la-formacion-en-el-museo-reina-sofia/",
-   "afinidad": 0,
-   "categorias": [
-    "Becas"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Recursos Culturales",
-   "grupo": "Argentina",
-   "titulo": "Premio Lumen de novela 2027 abre convocatoria para escritoras",
-   "url": "https://www.recursosculturales.com/premio-lumen-de-novela/",
+   "titulo": "Premio SUR ArtexArte Fotolibro abre una nueva convocatoria",
+   "url": "https://www.recursosculturales.com/premio-sur-artexarte-fotolibro/",
    "afinidad": 0,
    "categorias": [
     "Concursos",
     "Convocatorias"
    ],
-   "disciplinas": [
-    "Literatura"
-   ]
+   "disciplinas": []
   },
   {
    "fuente": "Recursos Culturales",
@@ -5918,13 +5857,24 @@
   {
    "fuente": "Recursos Culturales",
    "grupo": "Argentina",
-   "titulo": "Photo Journalism Prize abre su convocatoria",
-   "url": "https://www.recursosculturales.com/photo-journalism-prize-abre-su-convocatoria/",
+   "titulo": "Luis Ferreira Alves Photography Award 2026 | A Contemporary Look at Architecture",
+   "url": "https://www.recursosculturales.com/luis-ferreira-alves-photography-award/",
    "afinidad": 0,
    "categorias": [
-    "Concursos",
-    "Convocatorias"
+    "Concursos"
    ],
+   "disciplinas": [
+    "Fotografía",
+    "Diseño"
+   ]
+  },
+  {
+   "fuente": "Recursos Culturales",
+   "grupo": "Argentina",
+   "titulo": "Kranj Foto Fest, festival internacional de fotografía contemporánea",
+   "url": "https://www.recursosculturales.com/kranj-foto-fest/",
+   "afinidad": 0,
+   "categorias": [],
    "disciplinas": [
     "Fotografía"
    ]
@@ -5932,10 +5882,12 @@
   {
    "fuente": "Recursos Culturales",
    "grupo": "Argentina",
-   "titulo": "Gomma Black & White Awards 2027",
-   "url": "https://www.recursosculturales.com/gomma-black-and-white-awards/",
+   "titulo": "Convocatoria para artistas visuales y fotógrafos de Awttar International",
+   "url": "https://www.recursosculturales.com/awttar-international-tunez/",
    "afinidad": 0,
-   "categorias": [],
+   "categorias": [
+    "Convocatorias"
+   ],
    "disciplinas": []
   },
   {
@@ -5988,6 +5940,26 @@
   {
    "fuente": "Recursos Culturales",
    "grupo": "Argentina",
+   "titulo": "Becas para la formación en el Museo Reina Sofía 2027",
+   "url": "https://www.recursosculturales.com/becas-para-la-formacion-en-el-museo-reina-sofia/",
+   "afinidad": 0,
+   "categorias": [
+    "Becas"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Recursos Culturales",
+   "grupo": "Argentina",
+   "titulo": "Gomma Black & White Awards 2027",
+   "url": "https://www.recursosculturales.com/gomma-black-and-white-awards/",
+   "afinidad": 0,
+   "categorias": [],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Recursos Culturales",
+   "grupo": "Argentina",
    "titulo": "Residencia en Londres de Delfina Foundation para artistas latinoamericanos y caribeños",
    "url": "https://www.recursosculturales.com/fundacion-delfina-residencia/",
    "afinidad": 0,
@@ -5999,25 +5971,15 @@
   {
    "fuente": "Recursos Culturales",
    "grupo": "Argentina",
-   "titulo": "Arrival Grant – Beca artística rotativa gratuita de £100",
-   "url": "https://www.recursosculturales.com/arrival-grant-beca-artistica/",
+   "titulo": "PASTIZAL Residencia de escritura en el campo",
+   "url": "https://www.recursosculturales.com/pastizal-residencia-de-escritura/",
    "afinidad": 0,
    "categorias": [
-    "Becas"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Recursos Culturales",
-   "grupo": "Argentina",
-   "titulo": "Beca Internacional Planeta Libre para Residencia Creativa en Ecuador",
-   "url": "https://www.recursosculturales.com/beca-internacional-planeta-libre-para-residencia-creativa-en-ecuador/",
-   "afinidad": 0,
-   "categorias": [
-    "Becas",
     "Residencias"
    ],
-   "disciplinas": []
+   "disciplinas": [
+    "Literatura"
+   ]
   },
   {
    "fuente": "Recursos Culturales",
@@ -6049,17 +6011,6 @@
    "afinidad": 0,
    "categorias": [
     "Residencias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Recursos Culturales",
-   "grupo": "Argentina",
-   "titulo": "Convocatoria abierta Barcelona Artist Showcase – Arrival Gallery",
-   "url": "https://www.recursosculturales.com/arrival-gallery/",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
    ],
    "disciplinas": []
   },
@@ -6177,88 +6128,6 @@
    "url": "https://resartis.org/arts-residency-manager-exchange/",
    "afinidad": 0,
    "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "PigPrints: Printmaking Residency in Milan",
-   "url": "https://resartis.org/open-call/pigprints-printmaking-residency-in-milan-2/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": [
-    "Artes visuales"
-   ]
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "Palimpsest Project 2026 | Mural Painting Open Call",
-   "url": "https://resartis.org/open-call/palimpsest-project-2026-mural-painting-open-call/",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
-   ],
-   "disciplinas": [
-    "Artes visuales"
-   ]
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "micro-Residency 2026 | ´acePIRAR Artist-in-Residence International Program—Buenos Aires, ARGENTINA",
-   "url": "https://resartis.org/open-call/micro-residency-2026-acepirar-artist-in-residence-international-program-buenos-aires-argentina/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "Guatemalan Artist Residency | Surf, Yoga, Art",
-   "url": "https://resartis.org/open-call/guatemalan-artist-residency-on-the-pacific-coast/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "Last min. December – January New year special sponsored residency – a cool Apartment and Exhibition Space at the heart of Venice",
-   "url": "https://resartis.org/open-call/in-the-heart-of-venice-upstairs-a-cool-studio-apartment-downstairs-a-space-to-exhibit-and-sell-32/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "January Last min. Partially sponsored residency at La Storta housing and exhibition space in the heart of Venice",
-   "url": "https://resartis.org/open-call/open-call-2026-27-live-create-exhibit-in-venice-fully-partially-sponsored-residencies-special-program/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "ZK/U Berlin Residency Open Call – Deadline: Dec 18, 2026",
-   "url": "https://resartis.org/open-call/zk-u-berlin-residency-open-call-deadline-dec-18-2026/",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias",
     "Residencias"
    ],
    "disciplinas": []
@@ -6453,6 +6322,19 @@
    "afinidad": 0,
    "categorias": [],
    "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "Christmastime printing in Milan? Last minute residency opportunity -December 2026",
+   "url": "https://resartis.org/open-call/printmaking-in-milan-last-minute-residency-opportunity-in-july-2026/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": [
+    "Artes visuales"
+   ]
   },
   {
    "fuente": "Res Artis",
@@ -7115,6 +6997,17 @@
   {
    "fuente": "Res Artis",
    "grupo": "Internacional",
+   "titulo": "April Residency at Casa Figueira 2027",
+   "url": "https://resartis.org/open-call/april-residency-at-casa-figueira-2027/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
    "titulo": "La Baldi Residency",
    "url": "https://resartis.org/open-call/la-baldi-residency-4/",
    "afinidad": 0,
@@ -7240,6 +7133,18 @@
   {
    "fuente": "Res Artis",
    "grupo": "Internacional",
+   "titulo": "Open Call for participation our residency program on August and September",
+   "url": "https://resartis.org/open-call/open-call-for-participation-our-residency-program-on-summer-2027/",
+   "afinidad": 0,
+   "categorias": [
+    "Convocatorias",
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
    "titulo": "Aviário Studio Ceramics: Glaze Development Residency 2027",
    "url": "https://resartis.org/open-call/aviario-studio-ceramics-glaze-development-residency-2027/",
    "afinidad": 0,
@@ -7278,6 +7183,50 @@
    "afinidad": 0,
    "categorias": [
     "Convocatorias",
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "February Residency, Crete – Wilderness studio for creativity",
+   "url": "https://resartis.org/open-call/september-residency-crete-wilderness-studio-for-creativity/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "Belgrade Art Studio Residency",
+   "url": "https://resartis.org/open-call/belgrade-art-studio-residency-53/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "KuBa Residency – Season 2027",
+   "url": "https://resartis.org/open-call/kuba-residency-one-spot-in-july-2026/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "2027 StudioWorks Residency Program",
+   "url": "https://resartis.org/open-call/2025-studioworks-residency-program/",
+   "afinidad": 0,
+   "categorias": [
     "Residencias"
    ],
    "disciplinas": []
@@ -7601,6 +7550,19 @@
   {
    "fuente": "Teatro Nacional (INT)",
    "grupo": "Argentina",
+   "titulo": "INT El INT finaliza el 2026 con una inversión de $2.500 millones y más oportunidades en todo el país Con procesos más ágiles, nuevas convocatorias y una fuerte apuesta a la formación y la circulación,",
+   "url": "https://inteatro.ar/noticias/noticia.php?slug=el-int-finaliza-el-2026-con-una-inversion-de-2-500-millones-y-mas-oportunidades-en-todo-el-pais",
+   "afinidad": 0,
+   "categorias": [
+    "Convocatorias"
+   ],
+   "disciplinas": [
+    "Teatro y performance"
+   ]
+  },
+  {
+   "fuente": "Teatro Nacional (INT)",
+   "grupo": "Argentina",
    "titulo": "Formación y becas INT Recomienda se amplía con “Filmá tu obra”: un aporte para que puedas realizar el registro audiovisual completo de tu espectáculo Es un aporte exclusivo para los espectáculos selec",
    "url": "https://inteatro.ar/noticias/noticia.php?slug=int-recomienda-se-amplia-con-filma-tu-obra-un-aporte-para-que-puedas-realizar-el-registro-audiovisual-completo-de-tu-esp",
    "afinidad": 0,
@@ -7645,19 +7607,6 @@
     "Convocatorias"
    ],
    "disciplinas": []
-  },
-  {
-   "fuente": "Teatro Nacional (INT)",
-   "grupo": "Argentina",
-   "titulo": "INT “Verano Teatral”: el INT lanza una iniciativa para que las salas programen en la temporada estival La convocatoria está dirigida a salas y espacios de teatro independiente. Inscripción abierta del",
-   "url": "https://inteatro.ar/noticias/noticia.php?slug=verano-teatral-el-int-lanza-una-iniciativa-para-que-las-salas-programen-en-la-temporada-estival",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
-   ],
-   "disciplinas": [
-    "Teatro y performance"
-   ]
   },
   {
    "fuente": "Teatro Nacional (INT)",
@@ -7902,17 +7851,6 @@
   {
    "fuente": "Transmediale (arte digital, Berlín)",
    "grupo": "Internacional",
-   "titulo": "/open call 18.11.2026 Call for Volunteers We are looking for committed and motivated volunteers to help us run transmediale 2027! Application deadline: 15 December",
-   "url": "https://transmediale.de/en/news/call-for-volunteers-2027",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Transmediale (arte digital, Berlín)",
-   "grupo": "Internacional",
    "titulo": "/tm27 29.11.2026 Sunday festival programme First overview of the Sunday programme, last day of the festival ✦ 31 January 2027",
    "url": "https://transmediale.de/en/news/sunday-festival-programme",
    "afinidad": 0,
@@ -7965,15 +7903,6 @@
    "grupo": "Internacional",
    "titulo": "/studio 17.11.2026 RFC 40 prelude On the evening of 2 December, we are hosting a prelude to the festival with the curators of RFC 40. 2 Dec, 2026",
    "url": "https://transmediale.de/en/event/rfc-40-prelude",
-   "afinidad": 0,
-   "categorias": [],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Transmediale (arte digital, Berlín)",
-   "grupo": "Internacional",
-   "titulo": "apply for transmediale 2027",
-   "url": "https://transmediale.de/en/2027/professionals",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": []
