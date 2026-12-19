@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18 16:40",
+ "generado": "2026-12-19 15:46",
  "fuentes": [
   {
    "fuente": "INAMU",
@@ -9,7 +9,7 @@
   {
    "fuente": "Fondo Nacional de las Artes",
    "ok": true,
-   "encontrados": 4
+   "encontrados": 3
   },
   {
    "fuente": "Secretaría de Cultura de la Nación",
@@ -24,7 +24,7 @@
   {
    "fuente": "Recursos Culturales",
    "ok": true,
-   "encontrados": 52
+   "encontrados": 54
   },
   {
    "fuente": "Ibermúsicas",
@@ -34,7 +34,7 @@
   {
    "fuente": "OEI",
    "ok": true,
-   "encontrados": 1
+   "encontrados": 0
   },
   {
    "fuente": "On the Move",
@@ -54,7 +54,7 @@
   {
    "fuente": "Artificial Nouveau",
    "ok": true,
-   "encontrados": 4
+   "encontrados": 6
   },
   {
    "fuente": "Teatro Nacional (INT)",
@@ -109,7 +109,7 @@
   {
    "fuente": "Artrabbit – oportunidades para artistas",
    "ok": true,
-   "encontrados": 50
+   "encontrados": 48
   },
   {
    "fuente": "Hyperallergic – oportunidades",
@@ -133,8 +133,8 @@
   },
   {
    "fuente": "Villa Albertine – convocatorias",
-   "ok": true,
-   "encontrados": 1
+   "ok": false,
+   "error": "<urlopen error timed out>"
   },
   {
    "fuente": "Iberescena – convocatorias (teatro, danza, circo)",
@@ -144,12 +144,12 @@
   {
    "fuente": "Fondos de Cultura (Chile)",
    "ok": true,
-   "encontrados": 23
+   "encontrados": 22
   },
   {
    "fuente": "Ministerio de las Culturas (Chile) – convocatorias",
    "ok": true,
-   "encontrados": 2
+   "encontrados": 3
   },
   {
    "fuente": "Universidad de Chile – convocatorias",
@@ -219,7 +219,7 @@
   {
    "fuente": "ProImágenes Colombia (audiovisual)",
    "ok": true,
-   "encontrados": 4
+   "encontrados": 5
   },
   {
    "fuente": "Ministerio de Cultura de Perú",
@@ -254,7 +254,7 @@
   {
    "fuente": "Fundação Calouste Gulbenkian (Portugal)",
    "ok": true,
-   "encontrados": 12
+   "encontrados": 11
   },
   {
    "fuente": "Artcena (Francia, artes escénicas)",
@@ -273,8 +273,8 @@
   },
   {
    "fuente": "Institut français (cooperación cultural)",
-   "ok": true,
-   "encontrados": 0
+   "ok": false,
+   "error": "<urlopen error timed out>"
   },
   {
    "fuente": "Onda (Francia, audiovisual y danza)",
@@ -349,7 +349,7 @@
   {
    "fuente": "Arts Council Ireland",
    "ok": true,
-   "encontrados": 14
+   "encontrados": 13
   },
   {
    "fuente": "Screen Ireland (cine)",
@@ -547,7 +547,7 @@
    "encontrados": 2
   }
  ],
- "total": 698,
+ "total": 696,
  "resultados": [
   {
    "fuente": "Akademie der Künste – residencia de música electroacústica",
@@ -669,6 +669,17 @@
   {
    "fuente": "Artificial Nouveau",
    "grupo": "Internacional",
+   "titulo": "Public AI Creative Fellowship",
+   "url": "https://www.artificialnouveau.com/public-ai/",
+   "afinidad": 0,
+   "categorias": [
+    "Becas"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Artificial Nouveau",
+   "grupo": "Internacional",
    "titulo": "Fresh Perspective",
    "url": "https://www.stimuleringsfonds.nl/en/awarded-grants/fresh-perspectives-10-projects-selected-2",
    "afinidad": 0,
@@ -700,8 +711,19 @@
   {
    "fuente": "Artificial Nouveau",
    "grupo": "Internacional",
-   "titulo": "Mozilla Creative Media Awards",
+   "titulo": "Mozilla Creative Media Award",
    "url": "http://www.futurewake.com",
+   "afinidad": 0,
+   "categorias": [
+    "Concursos"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Artificial Nouveau",
+   "grupo": "Internacional",
+   "titulo": "VOICES at IMPAKT Festival",
+   "url": "https://www.artificialnouveau.com/gallery/voices-ars/",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": []
@@ -776,7 +798,7 @@
    "fuente": "Artist Communities – directorio de residencias",
    "grupo": "Internacional",
    "titulo": "Kala Yatra Artist Residency, Nepal, 2026-27",
-   "url": "https://artistcommunities.org/directory/residencies/kala-yatra-artist-residency-nepal-2026-27",
+   "url": "https://artistcommunities.org/index%2ephp/directory/residencies/kala-yatra-artist-residency-nepal-2026-27",
    "afinidad": 0,
    "categorias": [
     "Residencias"
@@ -787,7 +809,7 @@
    "fuente": "Artist Communities – directorio de residencias",
    "grupo": "Internacional",
    "titulo": "Kathmandu International Artist in Residency (KIAR 2027)",
-   "url": "https://artistcommunities.org/directory/residencies/kathmandu-international-artist-residency-kiar-2027",
+   "url": "https://artistcommunities.org/index%2ephp/directory/residencies/kathmandu-international-artist-residency-kiar-2027",
    "afinidad": 0,
    "categorias": [
     "Residencias"
@@ -912,7 +934,7 @@
    "fuente": "Artist Communities – directorio de residencias",
    "grupo": "Internacional",
    "titulo": "Eutopia Art Residency",
-   "url": "https://artistcommunities.org/directory/organizations/eutopia-art-residency",
+   "url": "https://artistcommunities.org/index%2ephp/directory/organizations/eutopia-art-residency",
    "afinidad": 0,
    "categorias": [
     "Residencias"
@@ -923,7 +945,7 @@
    "fuente": "Artist Communities – directorio de residencias",
    "grupo": "Internacional",
    "titulo": "Sea and Urbanism - Kavala Greece - Open Call 2027",
-   "url": "https://artistcommunities.org/directory/open-calls/sea-and-urbanism-kavala-greece-open-call-2027",
+   "url": "https://artistcommunities.org/index%2ephp/directory/open-calls/sea-and-urbanism-kavala-greece-open-call-2027",
    "afinidad": 0,
    "categorias": [
     "Convocatorias"
@@ -934,7 +956,7 @@
    "fuente": "Artist Communities – directorio de residencias",
    "grupo": "Internacional",
    "titulo": "Artist Residency Ceramic Symposium, Meteora 2027",
-   "url": "https://artistcommunities.org/directory/open-calls/artist-residency-ceramic-symposium-meteora-2027",
+   "url": "https://artistcommunities.org/index%2ephp/directory/open-calls/artist-residency-ceramic-symposium-meteora-2027",
    "afinidad": 0,
    "categorias": [
     "Residencias"
@@ -947,7 +969,7 @@
    "fuente": "Artist Communities – directorio de residencias",
    "grupo": "Internacional",
    "titulo": "6okken Residency",
-   "url": "https://artistcommunities.org/directory/residencies/6okken-residency",
+   "url": "https://artistcommunities.org/index%2ephp/directory/residencies/6okken-residency",
    "afinidad": 0,
    "categorias": [
     "Residencias"
@@ -958,7 +980,7 @@
    "fuente": "Artist Communities – directorio de residencias",
    "grupo": "Internacional",
    "titulo": "6okken Residency 2027 at the foot of Mt. Fuji, Japan (rolling applications)",
-   "url": "https://artistcommunities.org/directory/open-calls/6okken-residency-2027-foot-mt-fuji-japan-rolling-applications",
+   "url": "https://artistcommunities.org/index%2ephp/directory/open-calls/6okken-residency-2027-foot-mt-fuji-japan-rolling-applications",
    "afinidad": 0,
    "categorias": [
     "Residencias"
@@ -1013,7 +1035,7 @@
    "fuente": "Artist Communities – directorio de residencias",
    "grupo": "Internacional",
    "titulo": "Applications Open for Summer 2027 Residency Program",
-   "url": "https://artistcommunities.org/directory/open-calls/applications-open-summer-2027-residency-program",
+   "url": "https://artistcommunities.org/index%2ephp/directory/open-calls/applications-open-summer-2027-residency-program",
    "afinidad": 0,
    "categorias": [
     "Residencias"
@@ -1046,7 +1068,7 @@
    "fuente": "Artist Communities – directorio de residencias",
    "grupo": "Internacional",
    "titulo": "adriftproject Residency Inc.",
-   "url": "https://artistcommunities.org/directory/residencies/adriftproject-residency-inc",
+   "url": "https://artistcommunities.org/index%2ephp/directory/residencies/adriftproject-residency-inc",
    "afinidad": 0,
    "categorias": [
     "Residencias"
@@ -1068,7 +1090,7 @@
    "fuente": "Artist Communities – directorio de residencias",
    "grupo": "Internacional",
    "titulo": "Alaska - Chulitna Lodge Wilderness Retreat Creative Residency",
-   "url": "https://artistcommunities.org/directory/residencies/alaska-chulitna-lodge-wilderness-retreat-creative-residency",
+   "url": "https://artistcommunities.org/index%2ephp/directory/residencies/alaska-chulitna-lodge-wilderness-retreat-creative-residency",
    "afinidad": 0,
    "categorias": [
     "Residencias"
@@ -1079,7 +1101,7 @@
    "fuente": "Artist Communities – directorio de residencias",
    "grupo": "Internacional",
    "titulo": "Chulitna Lodge: Creative Residency in Alaska Summer 2026",
-   "url": "https://artistcommunities.org/directory/open-calls/chulitna-lodge-creative-residency-alaska-summer-2026",
+   "url": "https://artistcommunities.org/index%2ephp/directory/open-calls/chulitna-lodge-creative-residency-alaska-summer-2026",
    "afinidad": 0,
    "categorias": [
     "Residencias"
@@ -1104,6 +1126,15 @@
    "categorias": [
     "Fomentos y mecenazgos"
    ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Artist Communities – directorio de residencias",
+   "grupo": "Internacional",
+   "titulo": "Grantmaking at ACA",
+   "url": "https://artistcommunities.org/grantmaking",
+   "afinidad": 0,
+   "categorias": [],
    "disciplinas": []
   },
   {
@@ -1208,45 +1239,11 @@
   {
    "fuente": "Artist Communities – directorio de residencias",
    "grupo": "Internacional",
-   "titulo": "Starting a Residency",
-   "url": "https://artistcommunities.org/organization/starting-residency",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Artist Communities – directorio de residencias",
-   "grupo": "Internacional",
    "titulo": "Funding, Fees and Fellowships",
    "url": "https://artistcommunities.org/funding-fees-fellowships",
    "afinidad": 0,
    "categorias": [
     "Fomentos y mecenazgos"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Artrabbit – oportunidades para artistas",
-   "grupo": "Internacional",
-   "titulo": "ZK/U Berlin Open Call 2026: Artist Residency",
-   "url": "https://www.artrabbit.com/artist-opportunities/2026/december/zku-berlin-open-call-2026-artist-residency",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias",
-    "Residencias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Artrabbit – oportunidades para artistas",
-   "grupo": "Internacional",
-   "titulo": "The Other Art Fair March 2027: Call for Artists",
-   "url": "https://www.artrabbit.com/artist-opportunities/2026/december/the-other-art-fair-march-2027-call-for-artists",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
    ],
    "disciplinas": []
   },
@@ -1846,15 +1843,13 @@
   {
    "fuente": "Arts Council Ireland",
    "grupo": "Internacional",
-   "titulo": "Funding announcement Rhythm Walls Breaking Battle at Waterford Walls Street Party 2026. Photo: DGM Photographic Schedule of funding opportunities for 2027 We are pleased to share a schedule of funding",
+   "titulo": "Funding announcement Schedule of funding opportunities for 2027 We are pleased to share a schedule of funding opportunities for 2027. Read more",
    "url": "https://artscouncil.ie/news/2027-funding-opportunities/",
    "afinidad": 0,
    "categorias": [
     "Fomentos y mecenazgos"
    ],
-   "disciplinas": [
-    "Fotografía"
-   ]
+   "disciplinas": []
   },
   {
    "fuente": "Arts Council Ireland",
@@ -1867,22 +1862,6 @@
    ],
    "disciplinas": [
     "Cine y audiovisual"
-   ]
-  },
-  {
-   "fuente": "Arts Council Ireland",
-   "grupo": "Internacional",
-   "titulo": "Funding announcement ‘All At Once Collapsing’ by Caoimhín Gaffney at Butler Gallery, 2024. Photo: Ros Kavanagh. The Arts Council announces over €3m in funding to Bursary Award recipients From research",
-   "url": "https://artscouncil.ie/news/the-arts-council-announces-over-e3m-in-funding-to-bursary-award-recipients/",
-   "afinidad": 0,
-   "categorias": [
-    "Concursos",
-    "Fomentos y mecenazgos"
-   ],
-   "disciplinas": [
-    "Música",
-    "Artes visuales",
-    "Fotografía"
    ]
   },
   {
@@ -2678,12 +2657,12 @@
    "fuente": "FestHome (festivales y laboratorios de cine)",
    "grupo": "Internacional",
    "titulo": "Go to festival page",
-   "url": "https://festhome.com/festival/hard-line-international-film-festival",
+   "url": "https://festhome.com/festival/concurso-de-cortometrajes-creat-rivas",
    "afinidad": 0,
-   "categorias": [],
-   "disciplinas": [
-    "Cine y audiovisual"
-   ]
+   "categorias": [
+    "Concursos"
+   ],
+   "disciplinas": []
   },
   {
    "fuente": "FestHome (festivales y laboratorios de cine)",
@@ -2713,20 +2692,6 @@
     "Concursos"
    ],
    "disciplinas": []
-  },
-  {
-   "fuente": "Fondo Nacional de las Artes",
-   "grupo": "Argentina",
-   "titulo": "Se anunciaron los ganadores del Concurso de Puesta en Escena de Obras de Teatro y Danza 2026",
-   "url": "https://www.argentina.gob.ar/noticias/se-anunciaron-los-ganadores-del-concurso-de-puesta-en-escena-de-obras-de-teatro-y-danza",
-   "afinidad": 0,
-   "categorias": [
-    "Concursos"
-   ],
-   "disciplinas": [
-    "Danza",
-    "Teatro y performance"
-   ]
   },
   {
    "fuente": "Fondo Nacional de las Artes",
@@ -2903,17 +2868,6 @@
   {
    "fuente": "Fondos de Cultura (Chile)",
    "grupo": "Iberoamérica",
-   "titulo": "Programa de Apoyo para la Asistencia a Mercados Internacionales 2027 – European Film Market del Festival de Cine de Berlín Plazo de postulación: 19-11-2026 | 18-12-2026 Fondo Audiovisual",
-   "url": "https://www.fondosdecultura.cl/apoyo-mercados-internacionales-2027-european-film-market/",
-   "afinidad": 0,
-   "categorias": [],
-   "disciplinas": [
-    "Cine y audiovisual"
-   ]
-  },
-  {
-   "fuente": "Fondos de Cultura (Chile)",
-   "grupo": "Iberoamérica",
    "titulo": "Línea de Apoyo a Teatros Universitarios 2027 Plazo de postulación: 20-11-2026 | 29-12-2026 Fondo de Artes Escénicas",
    "url": "https://www.fondosdecultura.cl/linea-de-apoyo-a-teatros-universitarios-2027/",
    "afinidad": 0,
@@ -3044,15 +2998,6 @@
    "disciplinas": [
     "Danza"
    ]
-  },
-  {
-   "fuente": "Fundação Calouste Gulbenkian (Portugal)",
-   "grupo": "Iberoamérica",
-   "titulo": "Conferência Assembleia de Cidadãos Migrantes 18 dez 2026 / 16:00",
-   "url": "https://gulbenkian.pt/agenda/assembleia-de-cidadaos-migrantes/",
-   "afinidad": 0,
-   "categorias": [],
-   "disciplinas": []
   },
   {
    "fuente": "Fundação Calouste Gulbenkian (Portugal)",
@@ -4056,6 +4001,15 @@
   {
    "fuente": "Ministerio de las Culturas (Chile) – convocatorias",
    "grupo": "Iberoamérica",
+   "titulo": "18.12.2026 / Metropolitana Consejo de Monumentos Nacionales aprueba proyecto para el edificio de La Bolsa de Comercio",
+   "url": "https://www.cultura.gob.cl/actualidad/consejo-de-monumentos-nacionales-aprueba-proyecto-para-el-edificio-de-la-bolsa-de-comercio/",
+   "afinidad": 0,
+   "categorias": [],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Ministerio de las Culturas (Chile) – convocatorias",
+   "grupo": "Iberoamérica",
    "titulo": "17.12.2026 / O'Higgins Lanzan Día del Patrimonio en verano 2027 con llamado a espacios culturales de O’Higgins",
    "url": "https://www.cultura.gob.cl/eventos-actividades/lanzan-dia-del-patrimonio-en-verano-2027-con-llamado-a-espacios-culturales-de-ohiggins/",
    "afinidad": 0,
@@ -4766,17 +4720,6 @@
    "disciplinas": []
   },
   {
-   "fuente": "OEI",
-   "grupo": "Iberoamérica",
-   "titulo": "CONTRATACIÓN DE TRES (3) CONSULTORES INDIVIDUALES PARA QUE FUNJAN COMO REVISORES PARA EL PROCESO DE ALINEACIÓN CURRICULAR DE PROGRAMAS Y DERECHOS FUNDAMENTALES DEL APRENDIZAJE DE LA ASIGNATURA DE MATE",
-   "url": "https://oei.int/oficinas/panama/contrataciones/oei-bidmecse-049-2021/",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
-   ],
-   "disciplinas": []
-  },
-  {
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "G. & A. Mamidakis Foundation Art Prize 2027 (Greece)",
@@ -5482,6 +5425,39 @@
    "disciplinas": []
   },
   {
+   "fuente": "ProImágenes Colombia (audiovisual)",
+   "grupo": "Iberoamérica",
+   "titulo": "Decaer gana el Premio Especial del Jurado en Animación en La Habana",
+   "url": "https://www.proimagenescolombia.com//secciones/pantalla_colombia/pantalla_colombia_plantilla.php",
+   "afinidad": 0,
+   "categorias": [
+    "Concursos"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Recursos Culturales",
+   "grupo": "Argentina",
+   "titulo": "Premios AutoríaIA a la Excelencia Humana en la Era de la Inteligencia Artificial 2027",
+   "url": "https://www.recursosculturales.com/premios-autoriaia/",
+   "afinidad": 0,
+   "categorias": [
+    "Concursos"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Recursos Culturales",
+   "grupo": "Argentina",
+   "titulo": "22° Festival Internacional de Cine de Derechos Humanos – FICDH 2027",
+   "url": "https://www.recursosculturales.com/festival-cine-derechos-humanos/",
+   "afinidad": 0,
+   "categorias": [],
+   "disciplinas": [
+    "Cine y audiovisual"
+   ]
+  },
+  {
    "fuente": "Recursos Culturales",
    "grupo": "Argentina",
    "titulo": "Rutas Dramaturgas abre convocatoria para impulsar la creación escénica entre España y Latinoamérica",
@@ -5548,18 +5524,6 @@
    "afinidad": 0,
    "categorias": [
     "Concursos"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Recursos Culturales",
-   "grupo": "Argentina",
-   "titulo": "Convocatoria RARO Madrid – Residencias MACRO 2027",
-   "url": "https://www.recursosculturales.com/raro-madrid-residencias/",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias",
-    "Residencias"
    ],
    "disciplinas": []
   },
@@ -5730,17 +5694,6 @@
   {
    "fuente": "Recursos Culturales",
    "grupo": "Argentina",
-   "titulo": "Festival de Cine Latinoamericano de Vancouver VLAFF",
-   "url": "https://www.recursosculturales.com/vlaff-festival-de-cine-latinoamericano-de-vancouver/",
-   "afinidad": 0,
-   "categorias": [],
-   "disciplinas": [
-    "Cine y audiovisual"
-   ]
-  },
-  {
-   "fuente": "Recursos Culturales",
-   "grupo": "Argentina",
    "titulo": "ULTIMAS PUBLICACIONES",
    "url": "https://www.recursosculturales.com/convocatorias-y-oportunidades/ultimas-convocatorias-publicadas/",
    "afinidad": 0,
@@ -5779,6 +5732,18 @@
    "afinidad": 0,
    "categorias": [
     "Convocatorias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Recursos Culturales",
+   "grupo": "Argentina",
+   "titulo": "Convocatoria RARO Madrid – Residencias MACRO 2027",
+   "url": "https://www.recursosculturales.com/raro-madrid-residencias/",
+   "afinidad": 0,
+   "categorias": [
+    "Convocatorias",
+    "Residencias"
    ],
    "disciplinas": []
   },
@@ -5853,6 +5818,17 @@
     "Residencias"
    ],
    "disciplinas": []
+  },
+  {
+   "fuente": "Recursos Culturales",
+   "grupo": "Argentina",
+   "titulo": "Festival de Cine Latinoamericano de Vancouver VLAFF",
+   "url": "https://www.recursosculturales.com/vlaff-festival-de-cine-latinoamericano-de-vancouver/",
+   "afinidad": 0,
+   "categorias": [],
+   "disciplinas": [
+    "Cine y audiovisual"
+   ]
   },
   {
    "fuente": "Recursos Culturales",
@@ -6131,96 +6107,6 @@
     "Residencias"
    ],
    "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "Belgrade Art Studio Residency",
-   "url": "https://resartis.org/open-call/belgrade-art-studio-residency-49/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "PIGPRINTS: Printmaking Residency in Milan",
-   "url": "https://resartis.org/open-call/pigprints-printmaking-residency-in-milan/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": [
-    "Artes visuales"
-   ]
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "FotoComBA 2027 International Program in Expanded Photography (Asynchronous Format)",
-   "url": "https://resartis.org/open-call/online-residency-expanded-photography/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": [
-    "Fotografía"
-   ]
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "Collective Micro-Residency for Expanded Photography",
-   "url": "https://resartis.org/open-call/collective-micro-residency-for-expanded-photography/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": [
-    "Fotografía"
-   ]
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "EXPANDED PHOTOGRAPHY RESEARCH RESIDENCY Japan | 2027–2028",
-   "url": "https://resartis.org/open-call/expanded-photography-research-residency-japan-2027-2028/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": [
-    "Fotografía"
-   ]
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "INTERNATIONAL PROGRAM IN EXPANDED PHOTOGRAPHY (online) + ART RESIDENCY IN CHINA (on-site)",
-   "url": "https://resartis.org/open-call/international-residency-program-in-expanded-photography/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": [
-    "Fotografía"
-   ]
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "Ninth Open Call: Two Individual Scholarships for 2027 For Fine Arts and Printmaking graduates under the age of 30",
-   "url": "https://resartis.org/open-call/novena-convocatoria-abierta-para-dos-becas-individuales-en-2027-para-posgraduados-en-bellas-artes-y-grabado-menores-de-treinta-anos/",
-   "afinidad": 0,
-   "categorias": [
-    "Becas",
-    "Convocatorias"
-   ],
-   "disciplinas": [
-    "Artes visuales"
-   ]
   },
   {
    "fuente": "Res Artis",
@@ -7232,6 +7118,82 @@
    "disciplinas": []
   },
   {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "Summer 2027 Residency – EARLY ACCEPTANCE",
+   "url": "https://resartis.org/open-call/summer-2027-residency-early-acceptance/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "Ucross Fall 2027 Native American Fellowships",
+   "url": "https://resartis.org/open-call/ucross-fall-2027-native-american-fellowships/",
+   "afinidad": 0,
+   "categorias": [],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "Ucross Fall 2027 Artist Residency",
+   "url": "https://resartis.org/open-call/ucross-fall-2027-artist-residency/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "Open Call for first half of 2027",
+   "url": "https://resartis.org/open-call/open-call-for-first-half-of-2027-2/",
+   "afinidad": 0,
+   "categorias": [
+    "Convocatorias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "Belgrade Art Studio Residency",
+   "url": "https://resartis.org/open-call/belgrade-art-studio-residency-15/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "Open Call-February 2026_Writing Residency Program_ Andalusian Ecovillage",
+   "url": "https://resartis.org/open-call/last-call_august-2026_writing-residency-program_-andalusian-ecovillage_/",
+   "afinidad": 0,
+   "categorias": [
+    "Convocatorias",
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "Open Residency Program 2027",
+   "url": "https://resartis.org/open-call/open-residency-program-2027/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
    "fuente": "Screen Ireland (cine)",
    "grupo": "Internacional",
    "titulo": "Festivals & Markets",
@@ -8017,18 +7979,6 @@
   {
    "fuente": "Universidad de Chile – convocatorias",
    "grupo": "Iberoamérica",
-   "titulo": "Beca de Apoyo Laboral",
-   "url": "https://uchile.cl/convocatorias/141019/beca-de-apoyo-laboral",
-   "afinidad": 0,
-   "categorias": [
-    "Becas",
-    "Convocatorias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Universidad de Chile – convocatorias",
-   "grupo": "Iberoamérica",
    "titulo": "Beca de Apoyo Parental del P.C.P",
    "url": "https://uchile.cl/convocatorias/148089/beca-de-apoyo-parental-del-pcp",
    "afinidad": 0,
@@ -8043,6 +7993,18 @@
    "grupo": "Iberoamérica",
    "titulo": "Beca Apoyo Preescolar del P.C.P.",
    "url": "https://uchile.cl/convocatorias/7743/beca-apoyo-preescolar-del-pcp",
+   "afinidad": 0,
+   "categorias": [
+    "Becas",
+    "Convocatorias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Universidad de Chile – convocatorias",
+   "grupo": "Iberoamérica",
+   "titulo": "Beca de Apoyo Laboral",
+   "url": "https://uchile.cl/convocatorias/141019/beca-de-apoyo-laboral",
    "afinidad": 0,
    "categorias": [
     "Becas",
@@ -8157,10 +8119,11 @@
   {
    "fuente": "Universidad de Chile – convocatorias",
    "grupo": "Iberoamérica",
-   "titulo": "Programa de Emergencia para la Retención",
-   "url": "https://uchile.cl/convocatorias/148620/programa-de-emergencia-para-la-retencion",
+   "titulo": "Beca de Emergencia",
+   "url": "https://uchile.cl/convocatorias/112604/beca-de-emergencia",
    "afinidad": 0,
    "categorias": [
+    "Becas",
     "Convocatorias"
    ],
    "disciplinas": []
@@ -8168,11 +8131,10 @@
   {
    "fuente": "Universidad de Chile – convocatorias",
    "grupo": "Iberoamérica",
-   "titulo": "Beca de Emergencia",
-   "url": "https://uchile.cl/convocatorias/112604/beca-de-emergencia",
+   "titulo": "Programa de Emergencia para la Retención",
+   "url": "https://uchile.cl/convocatorias/148620/programa-de-emergencia-para-la-retencion",
    "afinidad": 0,
    "categorias": [
-    "Becas",
     "Convocatorias"
    ],
    "disciplinas": []
@@ -8233,15 +8195,6 @@
    "categorias": [
     "Becas"
    ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Villa Albertine – convocatorias",
-   "grupo": "Internacional",
-   "titulo": "Become a Resident",
-   "url": "https://villa-albertine.org/va/news/2024-2025-calls-for-applications/",
-   "afinidad": 0,
-   "categorias": [],
    "disciplinas": []
   },
   {
