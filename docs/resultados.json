@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22 17:55",
+ "generado": "2026-12-23 17:48",
  "fuentes": [
   {
    "fuente": "INAMU",
@@ -14,12 +14,12 @@
   {
    "fuente": "Secretaría de Cultura de la Nación",
    "ok": true,
-   "encontrados": 9
+   "encontrados": 8
   },
   {
    "fuente": "Gobierno de Río Negro",
    "ok": true,
-   "encontrados": 0
+   "encontrados": 1
   },
   {
    "fuente": "Recursos Culturales",
@@ -39,7 +39,7 @@
   {
    "fuente": "On the Move",
    "ok": true,
-   "encontrados": 31
+   "encontrados": 32
   },
   {
    "fuente": "Res Artis",
@@ -109,7 +109,7 @@
   {
    "fuente": "Artrabbit – oportunidades para artistas",
    "ok": true,
-   "encontrados": 46
+   "encontrados": 45
   },
   {
    "fuente": "Hyperallergic – oportunidades",
@@ -258,8 +258,8 @@
   },
   {
    "fuente": "Artcena (Francia, artes escénicas)",
-   "ok": true,
-   "encontrados": 3
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "fuente": "CNL (Francia, libro y literatura)",
@@ -444,7 +444,7 @@
   {
    "fuente": "Ars Electronica (arte digital)",
    "ok": true,
-   "encontrados": 2
+   "encontrados": 3
   },
   {
    "fuente": "Transmediale (arte digital, Berlín)",
@@ -547,7 +547,7 @@
    "encontrados": 2
   }
  ],
- "total": 699,
+ "total": 697,
  "resultados": [
   {
    "fuente": "Akademie der Künste – residencia de música electroacústica",
@@ -612,7 +612,7 @@
    "fuente": "Ars Electronica (arte digital)",
    "grupo": "Internacional",
    "titulo": "Commissioned Projects",
-   "url": "https://ars.electronica.art/festival/en/commissionedprojects/",
+   "url": "https://ars.electronica.art/festival/de/commissionedprojects/",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": []
@@ -620,42 +620,20 @@
   {
    "fuente": "Ars Electronica (arte digital)",
    "grupo": "Internacional",
-   "titulo": "Festival Archive",
-   "url": "https://ars.electronica.art/festival/en/archive/",
+   "titulo": "Festival-Archiv",
+   "url": "https://ars.electronica.art/festival/de/archive/",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": []
   },
   {
-   "fuente": "Artcena (Francia, artes escénicas)",
+   "fuente": "Ars Electronica (arte digital)",
    "grupo": "Internacional",
-   "titulo": "Auteurs en tandem cirque et théâtre : lancement de la 7e édition ! SOUTIENARTCENA, le CDN de Normandie-Rouen, La Chartreuse - Centre national des écritures du spectacle, l’Espace Périphérique (Ville d",
-   "url": "https://www.artcena.fr/fil-vie-pro/auteurs-en-tandem-cirque-et-theatre-lancement-de-la-7e-edition",
-   "afinidad": 0,
-   "categorias": [],
-   "disciplinas": [
-    "Teatro y performance"
-   ]
-  },
-  {
-   "fuente": "Artcena (Francia, artes escénicas)",
-   "grupo": "Internacional",
-   "titulo": "3 La démocratie en actes, portrait du collectif flamand tg STAN PortraitDepuis leurs spectacles de fin d'étude au Conservatoire d'Anvers en 1989 - des adaptations d'Yvonne, Princesse de Bourgogne et d",
-   "url": "https://www.artcena.fr/magazine/portraits/la-democratie-en-actes-portrait-du-collectif-flamand-tg-stan",
+   "titulo": "8. Sep. 2026 Konferenzen beim Ars Electronica Festival 2026: Wer gestaltet die Zukunft?",
+   "url": "https://ars.electronica.art/aeblog/de/2026/09/08/konferenzen-beim-ars-electronica-festival-2026-wer-gestaltet-die-zukunft/",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": []
-  },
-  {
-   "fuente": "Artcena (Francia, artes escénicas)",
-   "grupo": "Internacional",
-   "titulo": "Audio LECTURE00:37:03 - 2026Lecture de « Dessin d'un renard blessé » de Oriol Puig Grau au festival FAUVES",
-   "url": "https://www.artcena.fr/artcena-replay/lecture-de-dessin-dun-renard-blesse-de-oriol-puig-grau-au-festival-fauves",
-   "afinidad": 0,
-   "categorias": [],
-   "disciplinas": [
-    "Música"
-   ]
   },
   {
    "fuente": "Artificial Nouveau",
@@ -1235,17 +1213,6 @@
    "afinidad": 0,
    "categorias": [
     "Fomentos y mecenazgos"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Artrabbit – oportunidades para artistas",
-   "grupo": "Internacional",
-   "titulo": "Call for Graphic Designer",
-   "url": "https://www.artrabbit.com/artist-opportunities/2026/december/call-for-graphic-designer",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
    ],
    "disciplinas": []
   },
@@ -2613,7 +2580,7 @@
    "fuente": "FestHome (festivales y laboratorios de cine)",
    "grupo": "Internacional",
    "titulo": "Go to festival page",
-   "url": "https://festhome.com/festival/manhattan-short-film-festival",
+   "url": "https://festhome.com/festival/the-dallas-international-film-festival",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": [
@@ -3061,6 +3028,15 @@
    "disciplinas": []
   },
   {
+   "fuente": "Gobierno de Río Negro",
+   "grupo": "Argentina",
+   "titulo": "Empleo Joven: más de 900 jóvenes participaron de las jornadas de inscripción en Río Negro",
+   "url": "https://rionegro.gov.ar/articulo/63683/empleo-joven-mas-de-900-jovenes-participaron-de-las-jornadas-de-inscripcion-en-rio-negro",
+   "afinidad": 0,
+   "categorias": [],
+   "disciplinas": []
+  },
+  {
    "fuente": "Hyperallergic – oportunidades",
    "grupo": "Internacional",
    "titulo": "Residencies, fellowships, grants, and open calls from the Vilcek Foundation, Ucross, the University of Michigan and more in our monthly list of opportunities for artists, writers, and art workers.",
@@ -3342,6 +3318,20 @@
   {
    "fuente": "INCAA",
    "grupo": "Argentina",
+   "titulo": "Abrimos el Concurso de Desarrollo de Proyecto para Largometrajes y Series 2026",
+   "url": "https://www.incaa.gob.ar/convocatorias/abrimos-el-concurso-de-desarrollo-de-proyecto-para-largometrajes-y-series-2026/",
+   "afinidad": 0,
+   "categorias": [
+    "Concursos",
+    "Convocatorias"
+   ],
+   "disciplinas": [
+    "Cine y audiovisual"
+   ]
+  },
+  {
+   "fuente": "INCAA",
+   "grupo": "Argentina",
    "titulo": "Abrimos el Concurso de Desarrollo de Proyectos de Videojuegos 2026",
    "url": "https://www.incaa.gob.ar/convocatorias/abrimos-el-concurso-de-desarrollo-de-proyectos-de-videojuegos-2026/",
    "afinidad": 0,
@@ -3388,20 +3378,6 @@
     "Convocatorias"
    ],
    "disciplinas": []
-  },
-  {
-   "fuente": "INCAA",
-   "grupo": "Argentina",
-   "titulo": "Abrimos el Concurso de Desarrollo de Proyecto para Largometrajes y Series 2026",
-   "url": "https://www.incaa.gob.ar/convocatorias/abrimos-el-concurso-de-desarrollo-de-proyecto-para-largometrajes-y-series-2026/",
-   "afinidad": 0,
-   "categorias": [
-    "Concursos",
-    "Convocatorias"
-   ],
-   "disciplinas": [
-    "Cine y audiovisual"
-   ]
   },
   {
    "fuente": "INCAA",
@@ -4702,7 +4678,7 @@
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "G. & A. Mamidakis Foundation Art Prize 2027 (Greece)",
-   "url": "https://on-the-move.org/index%2ephp/news/g-mamidakis-foundation-art-prize-2027-greece",
+   "url": "https://on-the-move.org/news/g-mamidakis-foundation-art-prize-2027-greece",
    "afinidad": 0,
    "categorias": [
     "Concursos"
@@ -4713,7 +4689,7 @@
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "EU-COM-E: Call for Participatory Art Projects (Germany, France, Italy)",
-   "url": "https://on-the-move.org/index%2ephp/news/eu-com-e-call-participatory-art-projects-germany-france-italy",
+   "url": "https://on-the-move.org/news/eu-com-e-call-participatory-art-projects-germany-france-italy",
    "afinidad": 0,
    "categorias": [
     "Convocatorias"
@@ -4724,7 +4700,7 @@
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "EIT Culture & Creativity: Resilience Roadmaps Funding for Pilot Projects with Communities",
-   "url": "https://on-the-move.org/index%2ephp/news/eit-culture-creativity-resilience-roadmaps-funding-pilot-projects-communities",
+   "url": "https://on-the-move.org/news/eit-culture-creativity-resilience-roadmaps-funding-pilot-projects-communities",
    "afinidad": 0,
    "categorias": [
     "Fomentos y mecenazgos"
@@ -4735,7 +4711,7 @@
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "CultureAndHealth Platform: European Call for Projects in Culture and Health 2026-2027 (Remote)",
-   "url": "https://on-the-move.org/index%2ephp/news/cultureandhealth-platform-european-call-projects-culture-and-health-2026-2027-remote",
+   "url": "https://on-the-move.org/news/cultureandhealth-platform-european-call-projects-culture-and-health-2026-2027-remote",
    "afinidad": 0,
    "categorias": [
     "Convocatorias"
@@ -4746,7 +4722,7 @@
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "GreenBeat Nexus: Supporting the Green Transition of the European Music Sector Open Call #1",
-   "url": "https://on-the-move.org/index%2ephp/news/greenbeat-nexus-supporting-green-transition-european-music-sector-open-call-1",
+   "url": "https://on-the-move.org/news/greenbeat-nexus-supporting-green-transition-european-music-sector-open-call-1",
    "afinidad": 0,
    "categorias": [
     "Convocatorias"
@@ -4758,17 +4734,22 @@
   {
    "fuente": "On the Move",
    "grupo": "Internacional",
-   "titulo": "Sado Island Galaxy Art Festival 2027 (Japan)",
-   "url": "https://on-the-move.org/index%2ephp/news/sado-island-galaxy-art-festival-2027-japan",
+   "titulo": "Gnration/Teatro das Figuras: Performance Work in Media Art Residency and Presentation 2027 (Portugal)",
+   "url": "https://on-the-move.org/news/gnrationteatro-das-figuras-performance-work-media-art-residency-and-presentation-2027-portugal",
    "afinidad": 0,
-   "categorias": [],
-   "disciplinas": []
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": [
+    "Teatro y performance",
+    "Arte digital y multimedia"
+   ]
   },
   {
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "5th Dancing Routes Komotini Festival (Greece)",
-   "url": "https://on-the-move.org/index%2ephp/news/5th-dancing-routes-komotini-festival-greece",
+   "url": "https://on-the-move.org/news/5th-dancing-routes-komotini-festival-greece",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": []
@@ -4777,7 +4758,7 @@
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "George Town Festival: 2027 International Open Call (Malaysia)",
-   "url": "https://on-the-move.org/index%2ephp/news/george-town-festival-2027-international-open-call-malaysia",
+   "url": "https://on-the-move.org/news/george-town-festival-2027-international-open-call-malaysia",
    "afinidad": 0,
    "categorias": [
     "Convocatorias"
@@ -4788,7 +4769,7 @@
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "Rencontres Audiovisuelles: Video Mapping Awards 2027 (France)",
-   "url": "https://on-the-move.org/index%2ephp/news/rencontres-audiovisuelles-video-mapping-awards-2027-france",
+   "url": "https://on-the-move.org/news/rencontres-audiovisuelles-video-mapping-awards-2027-france",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": [
@@ -4799,7 +4780,7 @@
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "Mophradat: Residency at BUDA with a Premiere at NEXT Festival 2027 (Belgium)",
-   "url": "https://on-the-move.org/index%2ephp/news/mophradat-residency-buda-premiere-next-festival-2027-belgium",
+   "url": "https://on-the-move.org/news/mophradat-residency-buda-premiere-next-festival-2027-belgium",
    "afinidad": 0,
    "categorias": [
     "Residencias"
@@ -4810,7 +4791,7 @@
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "Arab Arts Focus: 2027 Call for Arab Performances (Egypt)",
-   "url": "https://on-the-move.org/index%2ephp/news/arab-arts-focus-2027-call-arab-performances-egypt",
+   "url": "https://on-the-move.org/news/arab-arts-focus-2027-call-arab-performances-egypt",
    "afinidad": 0,
    "categorias": [
     "Convocatorias"
@@ -4821,7 +4802,7 @@
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "Kuopio Dance Festival: International Performance Proposals for 2027 Gala (Finland)",
-   "url": "https://on-the-move.org/index%2ephp/news/kuopio-dance-festival-international-performance-proposals-2027-gala-finland",
+   "url": "https://on-the-move.org/news/kuopio-dance-festival-international-performance-proposals-2027-gala-finland",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": [
@@ -4833,7 +4814,7 @@
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "International Mute Photo Festival: 2027 Call for Photography (Greece)",
-   "url": "https://on-the-move.org/index%2ephp/news/international-mute-photo-festival-2027-call-photography-greece",
+   "url": "https://on-the-move.org/news/international-mute-photo-festival-2027-call-photography-greece",
    "afinidad": 0,
    "categorias": [
     "Convocatorias"
@@ -4846,7 +4827,7 @@
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "Schwabach: Ortung 15 Competition for the Schwabach Art Prize (Germany)",
-   "url": "https://on-the-move.org/index%2ephp/news/schwabach-ortung-15-competition-schwabach-art-prize-germany",
+   "url": "https://on-the-move.org/news/schwabach-ortung-15-competition-schwabach-art-prize-germany",
    "afinidad": 0,
    "categorias": [
     "Concursos"
@@ -4857,7 +4838,7 @@
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "Prince Claus Seed Awards for Emerging Artists and Cultural Practitioners 2027",
-   "url": "https://on-the-move.org/index%2ephp/news/prince-claus-seed-awards-emerging-artists-and-cultural-practitioners-2027",
+   "url": "https://on-the-move.org/news/prince-claus-seed-awards-emerging-artists-and-cultural-practitioners-2027",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": []
@@ -4866,7 +4847,7 @@
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "Narva Art Residency: Artistic Research Fellowship 2027 on ‘Commoning Securities, Green Practices and Livelihoods’ (Estonia)",
-   "url": "https://on-the-move.org/index%2ephp/news/narva-art-residency-artistic-research-fellowship-2027-commoning-securities-green-practices-and",
+   "url": "https://on-the-move.org/news/narva-art-residency-artistic-research-fellowship-2027-commoning-securities-green-practices-and",
    "afinidad": 0,
    "categorias": [
     "Becas",
@@ -4878,7 +4859,7 @@
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "Espacio MNWAL: Residency for Palestinian Artists Living in Palestine (Chile)",
-   "url": "https://on-the-move.org/index%2ephp/news/espacio-mnwal-residency-palestinian-artists-living-palestine-chile",
+   "url": "https://on-the-move.org/news/espacio-mnwal-residency-palestinian-artists-living-palestine-chile",
    "afinidad": 0,
    "categorias": [
     "Residencias"
@@ -4889,7 +4870,7 @@
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "ΚΟΙΝΩΝΩ: Residency Responding to Traditional Dovecotes (Greece)",
-   "url": "https://on-the-move.org/index%2ephp/news/koinono-residency-responding-traditional-dovecotes-greece",
+   "url": "https://on-the-move.org/news/koinono-residency-responding-traditional-dovecotes-greece",
    "afinidad": 0,
    "categorias": [
     "Residencias"
@@ -4900,7 +4881,7 @@
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "AIR InSILo: 2027 Residency ‘When the Hourless Seeps’ (Austria)",
-   "url": "https://on-the-move.org/index%2ephp/news/air-insilo-2027-residency-when-hourless-seeps-austria",
+   "url": "https://on-the-move.org/news/air-insilo-2027-residency-when-hourless-seeps-austria",
    "afinidad": 0,
    "categorias": [
     "Residencias"
@@ -4911,7 +4892,7 @@
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "Ren AiR 2027 Digital Residency (Online)",
-   "url": "https://on-the-move.org/index%2ephp/news/ren-air-2027-digital-residency-online",
+   "url": "https://on-the-move.org/news/ren-air-2027-digital-residency-online",
    "afinidad": 0,
    "categorias": [
     "Residencias"
@@ -4922,7 +4903,7 @@
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "Maja Arte Contemporanea Photography Residency 2027 for Women Artists (Italy)",
-   "url": "https://on-the-move.org/index%2ephp/news/maja-arte-contemporanea-photography-residency-2027-women-artists-italy",
+   "url": "https://on-the-move.org/news/maja-arte-contemporanea-photography-residency-2027-women-artists-italy",
    "afinidad": 0,
    "categorias": [
     "Residencias"
@@ -4935,7 +4916,7 @@
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "A4 Residency Art Center International Residency 2027 (China)",
-   "url": "https://on-the-move.org/index%2ephp/news/a4-residency-art-center-international-residency-2027-china",
+   "url": "https://on-the-move.org/news/a4-residency-art-center-international-residency-2027-china",
    "afinidad": 0,
    "categorias": [
     "Residencias"
@@ -4946,7 +4927,7 @@
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "British Council/Villa Karo: Design for Climate 2027 Residency for UK and West African-based Designers (Benin)",
-   "url": "https://on-the-move.org/index%2ephp/news/british-councilvilla-karo-design-climate-2027-residency-uk-and-west-african-based-designers",
+   "url": "https://on-the-move.org/news/british-councilvilla-karo-design-climate-2027-residency-uk-and-west-african-based-designers",
    "afinidad": 0,
    "categorias": [
     "Residencias"
@@ -4959,7 +4940,7 @@
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "Shotput/Cove Park: Sidekick Residency 2027 for Duos (UK)",
-   "url": "https://on-the-move.org/index%2ephp/news/shotputcove-park-sidekick-residency-2027-duos-uk",
+   "url": "https://on-the-move.org/news/shotputcove-park-sidekick-residency-2027-duos-uk",
    "afinidad": 0,
    "categorias": [
     "Residencias"
@@ -4970,7 +4951,7 @@
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "Culture Moves Europe: Call for Residency Hosts 2026–2027",
-   "url": "https://on-the-move.org/index%2ephp/news/culture-moves-europe-call-residency-hosts-2026-2027",
+   "url": "https://on-the-move.org/news/culture-moves-europe-call-residency-hosts-2026-2027",
    "afinidad": 0,
    "categorias": [
     "Convocatorias",
@@ -4982,7 +4963,7 @@
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "Culture Moves Europe: Call for Individual Mobility 2026–2027",
-   "url": "https://on-the-move.org/index%2ephp/news/culture-moves-europe-call-individual-mobility-2026-2027",
+   "url": "https://on-the-move.org/news/culture-moves-europe-call-individual-mobility-2026-2027",
    "afinidad": 0,
    "categorias": [
     "Convocatorias"
@@ -4993,7 +4974,7 @@
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "Invisible Cartographies: 2027 Residency on Neurodivergence and the Sensory Experience of Space (Serbia)",
-   "url": "https://on-the-move.org/index%2ephp/news/invisible-cartographies-2027-residency-neurodivergence-and-sensory-experience-space-serbia",
+   "url": "https://on-the-move.org/news/invisible-cartographies-2027-residency-neurodivergence-and-sensory-experience-space-serbia",
    "afinidad": 0,
    "categorias": [
     "Residencias"
@@ -5004,7 +4985,7 @@
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "2200: 2027 Residency for Emerging Artists (Switzerland)",
-   "url": "https://on-the-move.org/index%2ephp/news/2200-2027-residency-emerging-artists-switzerland",
+   "url": "https://on-the-move.org/news/2200-2027-residency-emerging-artists-switzerland",
    "afinidad": 0,
    "categorias": [
     "Residencias"
@@ -5015,7 +4996,7 @@
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "Harvard University: Loeb Fellowship at the Graduate School of Design 2027–2028 (USA)",
-   "url": "https://on-the-move.org/index%2ephp/news/harvard-university-loeb-fellowship-graduate-school-design-2027-2028-usa",
+   "url": "https://on-the-move.org/news/harvard-university-loeb-fellowship-graduate-school-design-2027-2028-usa",
    "afinidad": 0,
    "categorias": [
     "Becas"
@@ -5027,8 +5008,17 @@
   {
    "fuente": "On the Move",
    "grupo": "Internacional",
+   "titulo": "MECAM: Residential Fellowships for Postdoctoral and Advanced Scholars (Tunisia)",
+   "url": "https://on-the-move.org/news/mecam-residential-fellowships-postdoctoral-and-advanced-scholars-tunisia",
+   "afinidad": 0,
+   "categorias": [],
+   "disciplinas": []
+  },
+  {
+   "fuente": "On the Move",
+   "grupo": "Internacional",
    "titulo": "POLARIS Call for Evaluators (Remote)",
-   "url": "https://on-the-move.org/index%2ephp/news/polaris-call-evaluators-remote",
+   "url": "https://on-the-move.org/news/polaris-call-evaluators-remote",
    "afinidad": 0,
    "categorias": [
     "Convocatorias"
@@ -5459,6 +5449,17 @@
   {
    "fuente": "Recursos Culturales",
    "grupo": "Argentina",
+   "titulo": "Festival de Teatro Callejero “Corriendo la Coneja” 2027",
+   "url": "https://www.recursosculturales.com/teatro-callejero-corriendo-la-coneja/",
+   "afinidad": 0,
+   "categorias": [],
+   "disciplinas": [
+    "Teatro y performance"
+   ]
+  },
+  {
+   "fuente": "Recursos Culturales",
+   "grupo": "Argentina",
    "titulo": "Residencia Corazón para artistas y escritores en Argentina",
    "url": "https://www.recursosculturales.com/residencia-corazon/",
    "afinidad": 0,
@@ -5466,6 +5467,19 @@
     "Residencias"
    ],
    "disciplinas": []
+  },
+  {
+   "fuente": "Recursos Culturales",
+   "grupo": "Argentina",
+   "titulo": "Concurso Internacional de Música Electrónica Iannis Xenakis",
+   "url": "https://www.recursosculturales.com/concurso-iannis-xenakis/",
+   "afinidad": 0,
+   "categorias": [
+    "Concursos"
+   ],
+   "disciplinas": [
+    "Música"
+   ]
   },
   {
    "fuente": "Recursos Culturales",
@@ -5502,28 +5516,6 @@
     "Convocatorias"
    ],
    "disciplinas": []
-  },
-  {
-   "fuente": "Recursos Culturales",
-   "grupo": "Argentina",
-   "titulo": "Premios AutoríaIA a la Excelencia Humana en la Era de la Inteligencia Artificial 2027",
-   "url": "https://www.recursosculturales.com/premios-autoriaia/",
-   "afinidad": 0,
-   "categorias": [
-    "Concursos"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Recursos Culturales",
-   "grupo": "Argentina",
-   "titulo": "22° Festival Internacional de Cine de Derechos Humanos – FICDH 2027",
-   "url": "https://www.recursosculturales.com/festival-cine-derechos-humanos/",
-   "afinidad": 0,
-   "categorias": [],
-   "disciplinas": [
-    "Cine y audiovisual"
-   ]
   },
   {
    "fuente": "Recursos Culturales",
@@ -5627,6 +5619,17 @@
   {
    "fuente": "Recursos Culturales",
    "grupo": "Argentina",
+   "titulo": "22° Festival Internacional de Cine de Derechos Humanos – FICDH 2027",
+   "url": "https://www.recursosculturales.com/festival-cine-derechos-humanos/",
+   "afinidad": 0,
+   "categorias": [],
+   "disciplinas": [
+    "Cine y audiovisual"
+   ]
+  },
+  {
+   "fuente": "Recursos Culturales",
+   "grupo": "Argentina",
    "titulo": "Convocatoria de residencias artísticas en Casa Garcés marzo 2027",
    "url": "https://www.recursosculturales.com/residencia-arte-literatura-casa-garces/",
    "afinidad": 0,
@@ -5723,26 +5726,6 @@
    "disciplinas": [
     "Música"
    ]
-  },
-  {
-   "fuente": "Recursos Culturales",
-   "grupo": "Argentina",
-   "titulo": "Festival de Artes Escénicas para la Primera Infancia Pies Inquietos 2027",
-   "url": "https://www.recursosculturales.com/festival-de-artes-escenicas-pies-inquietos/",
-   "afinidad": 0,
-   "categorias": [],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Recursos Culturales",
-   "grupo": "Argentina",
-   "titulo": "Convocatoria para artistas en vivo: actuaciones en las inauguraciones de Arrival Gallery (enero–abril de 2027)",
-   "url": "https://www.recursosculturales.com/convocatoria-para-artistas-en-vivo-actuaciones-en-las-inauguraciones-de-arrival-gallery-enero-abril-de-2027/",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
-   ],
-   "disciplinas": []
   },
   {
    "fuente": "Recursos Culturales",
@@ -5916,17 +5899,6 @@
   {
    "fuente": "Recursos Culturales",
    "grupo": "Argentina",
-   "titulo": "Becas para la formación en el Museo Reina Sofía 2027",
-   "url": "https://www.recursosculturales.com/becas-para-la-formacion-en-el-museo-reina-sofia/",
-   "afinidad": 0,
-   "categorias": [
-    "Becas"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Recursos Culturales",
-   "grupo": "Argentina",
    "titulo": "Gomma Black & White Awards 2027",
    "url": "https://www.recursosculturales.com/gomma-black-and-white-awards/",
    "afinidad": 0,
@@ -5952,6 +5924,18 @@
    "afinidad": 0,
    "categorias": [
     "Becas"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Recursos Culturales",
+   "grupo": "Argentina",
+   "titulo": "Beca Internacional Planeta Libre para Residencia Creativa en Ecuador",
+   "url": "https://www.recursosculturales.com/beca-internacional-planeta-libre-para-residencia-creativa-en-ecuador/",
+   "afinidad": 0,
+   "categorias": [
+    "Becas",
+    "Residencias"
    ],
    "disciplinas": []
   },
@@ -6068,6 +6052,17 @@
    "grupo": "Argentina",
    "titulo": "Concurso de Ensayo Caminos de la Libertad",
    "url": "https://www.recursosculturales.com/concurso-caminos-de-la-libertad/",
+   "afinidad": 0,
+   "categorias": [
+    "Concursos"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Recursos Culturales",
+   "grupo": "Argentina",
+   "titulo": "Premios AutoríaIA a la Excelencia Humana en la Era de la Inteligencia Artificial 2027",
+   "url": "https://www.recursosculturales.com/premios-autoriaia/",
    "afinidad": 0,
    "categorias": [
     "Concursos"
@@ -6400,6 +6395,17 @@
   {
    "fuente": "Res Artis",
    "grupo": "Internacional",
+   "titulo": "Nature art residency Thassos island, Greece",
+   "url": "https://resartis.org/open-call/nature-art-residency-thassos-island-greece-4/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
    "titulo": "Arteventura I ecologic artist’s residence in the Spanish inland I open call 2027",
    "url": "https://resartis.org/open-call/arteventura-i-ecologic-artists-residence-in-the-spanish-inland-i-open-call-2027/",
    "afinidad": 0,
@@ -6597,6 +6603,20 @@
   {
    "fuente": "Res Artis",
    "grupo": "Internacional",
+   "titulo": "2027 Zea Mays Printmaking Residency Fellowship",
+   "url": "https://resartis.org/open-call/2026-zea-mays-printmaking-residency-fellowship/",
+   "afinidad": 0,
+   "categorias": [
+    "Becas",
+    "Residencias"
+   ],
+   "disciplinas": [
+    "Artes visuales"
+   ]
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
    "titulo": "ARTIST IN RESIDENCE OPEN CALL 2026 Prisma Estúdio",
    "url": "https://resartis.org/open-call/artist-in-residence-open-call-2026-prisma-estudio/",
    "afinidad": 0,
@@ -6632,6 +6652,28 @@
    "grupo": "Internacional",
    "titulo": "2026 ARTIST RESIDENCY & STUDIO PROGRAMS",
    "url": "https://resartis.org/open-call/2026-artist-residency-studio-programs-2/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "4-DAY INTENSIVE EMBROIDERY RESIDENCY & WORKSHOP IN ATHENS",
+   "url": "https://resartis.org/open-call/4-day-intensive-embroidery-residency-workshop-in-athens-2/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "THE ROAD TO ELEFSINA – 4-day artist residency on the Mysteries of art in Athens & Elefsina",
+   "url": "https://resartis.org/open-call/the-road-to-elefsina-8-day-intensive-artist-residency-on-the-mysteries-of-art-in-athens-elefsina-2/",
    "afinidad": 0,
    "categorias": [
     "Residencias"
@@ -6893,6 +6935,15 @@
   {
    "fuente": "Res Artis",
    "grupo": "Internacional",
+   "titulo": "Rural Creative Coliving in Northern Portugal in 2027 (year-round application)",
+   "url": "https://resartis.org/open-call/rural-creative-coliving-in-northern-portugal-year-round-application/",
+   "afinidad": 0,
+   "categorias": [],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
    "titulo": "Call for Summer Retreat 2027 – ARiR Guiniguada, Gran Canaria",
    "url": "https://resartis.org/open-call/early-bird-call-for-summer-retreat-2027-arir-guiniguada-gran-canaria/",
    "afinidad": 0,
@@ -6919,6 +6970,17 @@
    "grupo": "Internacional",
    "titulo": "Fall 2027 Residency on Hornby Island, Canada!",
    "url": "https://resartis.org/open-call/fall-2027-residency-opportunity-on-hornby-island-canada/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "Nature art residency Thassos island, Greece",
+   "url": "https://resartis.org/open-call/nature-art-residency-thassos-island-greece-3/",
    "afinidad": 0,
    "categorias": [
     "Residencias"
@@ -7052,6 +7114,17 @@
   {
    "fuente": "Res Artis",
    "grupo": "Internacional",
+   "titulo": "Nature art residency Thassos island, Greece",
+   "url": "https://resartis.org/open-call/nature-art-residency-thassos-island-greece-2/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
    "titulo": "KuBa Residency – Season 2027",
    "url": "https://resartis.org/open-call/kuba-residency-one-spot-in-july-2026/",
    "afinidad": 0,
@@ -7146,86 +7219,6 @@
     "Residencias"
    ],
    "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "Belgrade Art Studio Residency",
-   "url": "https://resartis.org/open-call/belgrade-art-studio-residency-15/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "Open Call-February 2026_Writing Residency Program_ Andalusian Ecovillage",
-   "url": "https://resartis.org/open-call/last-call_august-2026_writing-residency-program_-andalusian-ecovillage_/",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias",
-    "Residencias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "Open Residency Program 2027",
-   "url": "https://resartis.org/open-call/open-residency-program-2027/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "Artist in Residence Fellowship Program 2027",
-   "url": "https://resartis.org/open-call/artist-in-residence-fellowship-program-2027/",
-   "afinidad": 0,
-   "categorias": [
-    "Becas"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "Belgrade PETIT Studio Residency WRITERS, CURATORS, THINKER, PHOTOGRAPHERS, ARTISTS/DESIGNERS",
-   "url": "https://resartis.org/open-call/belgrade-petit-studio-residency-writers-curators-thinker-photographers-artists-designers-37/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "Argo Self-Directed Residency: 19 April – 1 May 2027",
-   "url": "https://resartis.org/open-call/argo-self-directed-residency-19-april-1-may-2027/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "Aviário Studio Printmaking Residency – Summer and Fall 2027",
-   "url": "https://resartis.org/open-call/aviario-studio-printmaking-residency-summer-and-fall-2027/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": [
-    "Artes visuales"
-   ]
   },
   {
    "fuente": "Screen Ireland (cine)",
@@ -7332,17 +7325,6 @@
   {
    "fuente": "Secretaría de Cultura de la Nación",
    "grupo": "Argentina",
-   "titulo": "abierta Programa de Formación Artística: Práctica y desarrollo artístico en Danzas Convocatoria nacional, destinada a niños y adolescentes de entre 6 y 17 años con o sin conocimientos previos. Tenés t",
-   "url": "https://www.argentina.gob.ar/cultura/convocatorias/17644",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Secretaría de Cultura de la Nación",
-   "grupo": "Argentina",
    "titulo": "abierta Programa de Formación Artística: Práctica y desarrollo artístico en Canto Coral Convocatoria nacional, destinada a niños y adolescentes de entre 6 y 17 años con o sin conocimientos previos. Te",
    "url": "https://www.argentina.gob.ar/cultura/convocatorias/17645",
    "afinidad": 0,
@@ -7352,6 +7334,17 @@
    "disciplinas": [
     "Música"
    ]
+  },
+  {
+   "fuente": "Secretaría de Cultura de la Nación",
+   "grupo": "Argentina",
+   "titulo": "abierta Programa de Formación Artística: Práctica y desarrollo artístico en Danzas Convocatoria nacional, destinada a niños y adolescentes de entre 6 y 17 años con o sin conocimientos previos. Tenés t",
+   "url": "https://www.argentina.gob.ar/cultura/convocatorias/17644",
+   "afinidad": 0,
+   "categorias": [
+    "Convocatorias"
+   ],
+   "disciplinas": []
   },
   {
    "fuente": "Secretaría de Cultura de la Nación",
@@ -7385,18 +7378,6 @@
    "afinidad": 0,
    "categorias": [
     "Convocatorias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Secretaría de Cultura de la Nación",
-   "grupo": "Argentina",
-   "titulo": "abierta Gestión de las bibliotecas populares 2026 Está disponible el trámite para solicitar los recursos para la gestión de las bibliotecas populares registradas en la CONABIP. La línea de financiamie",
-   "url": "https://www.argentina.gob.ar/cultura/convocatorias/16684",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias",
-    "Fomentos y mecenazgos"
    ],
    "disciplinas": []
   },
@@ -7944,17 +7925,6 @@
   {
    "fuente": "Universidad de Chile – convocatorias",
    "grupo": "Iberoamérica",
-   "titulo": "Convocatoria Artes Escénicas 2027: Salas Agustín Siré y Sergio Aguirre",
-   "url": "https://uchile.cl/convocatorias/247309/convocatoria-artes-escenicas-detuch-2027",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Universidad de Chile – convocatorias",
-   "grupo": "Iberoamérica",
    "titulo": "III Escuela de Verano para Estudiantes de Postgrado 2027",
    "url": "https://uchile.cl/convocatorias/246876/ii-escuela-de-verano-para-estudiantes-de-psotgrado",
    "afinidad": 0,
@@ -8171,6 +8141,17 @@
    "afinidad": 0,
    "categorias": [
     "Becas",
+    "Convocatorias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Universidad de Chile – convocatorias",
+   "grupo": "Iberoamérica",
+   "titulo": "Programa de Emergencia para la Retención",
+   "url": "https://uchile.cl/convocatorias/148620/programa-de-emergencia-para-la-retencion",
+   "afinidad": 0,
+   "categorias": [
     "Convocatorias"
    ],
    "disciplinas": []
