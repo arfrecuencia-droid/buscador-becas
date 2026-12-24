@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23 17:48",
+ "generado": "2026-12-24 17:38",
  "fuentes": [
   {
    "fuente": "INAMU",
@@ -14,12 +14,12 @@
   {
    "fuente": "Secretaría de Cultura de la Nación",
    "ok": true,
-   "encontrados": 8
+   "encontrados": 7
   },
   {
    "fuente": "Gobierno de Río Negro",
    "ok": true,
-   "encontrados": 1
+   "encontrados": 0
   },
   {
    "fuente": "Recursos Culturales",
@@ -39,7 +39,7 @@
   {
    "fuente": "On the Move",
    "ok": true,
-   "encontrados": 32
+   "encontrados": 33
   },
   {
    "fuente": "Res Artis",
@@ -149,7 +149,7 @@
   {
    "fuente": "Ministerio de las Culturas (Chile) – convocatorias",
    "ok": true,
-   "encontrados": 3
+   "encontrados": 2
   },
   {
    "fuente": "Universidad de Chile – convocatorias",
@@ -273,8 +273,8 @@
   },
   {
    "fuente": "Institut français (cooperación cultural)",
-   "ok": true,
-   "encontrados": 0
+   "ok": false,
+   "error": "<urlopen error timed out>"
   },
   {
    "fuente": "Onda (Francia, audiovisual y danza)",
@@ -479,7 +479,7 @@
   {
    "fuente": "Opportunity Desk (oportunidades para artistas)",
    "ok": true,
-   "encontrados": 22
+   "encontrados": 20
   },
   {
    "fuente": "FestHome (festivales y laboratorios de cine)",
@@ -547,7 +547,7 @@
    "encontrados": 2
   }
  ],
- "total": 697,
+ "total": 693,
  "resultados": [
   {
    "fuente": "Akademie der Künste – residencia de música electroacústica",
@@ -612,7 +612,7 @@
    "fuente": "Ars Electronica (arte digital)",
    "grupo": "Internacional",
    "titulo": "Commissioned Projects",
-   "url": "https://ars.electronica.art/festival/de/commissionedprojects/",
+   "url": "https://ars.electronica.art/festival/en/commissionedprojects/",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": []
@@ -620,8 +620,8 @@
   {
    "fuente": "Ars Electronica (arte digital)",
    "grupo": "Internacional",
-   "titulo": "Festival-Archiv",
-   "url": "https://ars.electronica.art/festival/de/archive/",
+   "titulo": "Festival Archive",
+   "url": "https://ars.electronica.art/festival/en/archive/",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": []
@@ -629,8 +629,8 @@
   {
    "fuente": "Ars Electronica (arte digital)",
    "grupo": "Internacional",
-   "titulo": "8. Sep. 2026 Konferenzen beim Ars Electronica Festival 2026: Wer gestaltet die Zukunft?",
-   "url": "https://ars.electronica.art/aeblog/de/2026/09/08/konferenzen-beim-ars-electronica-festival-2026-wer-gestaltet-die-zukunft/",
+   "titulo": "8. Sep 2026 Conferences at the Ars Electronica Festival 2026: Who Will Shape the Future?",
+   "url": "https://ars.electronica.art/aeblog/en/2026/09/08/conferences-at-the-ars-electronica-festival-2026-who-will-shape-the-future/",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": []
@@ -2580,7 +2580,7 @@
    "fuente": "FestHome (festivales y laboratorios de cine)",
    "grupo": "Internacional",
    "titulo": "Go to festival page",
-   "url": "https://festhome.com/festival/the-dallas-international-film-festival",
+   "url": "https://festhome.com/festival/interseccion-contemporary-audiovisual-art-festival",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": [
@@ -3025,15 +3025,6 @@
    "categorias": [
     "Concursos"
    ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Gobierno de Río Negro",
-   "grupo": "Argentina",
-   "titulo": "Empleo Joven: más de 900 jóvenes participaron de las jornadas de inscripción en Río Negro",
-   "url": "https://rionegro.gov.ar/articulo/63683/empleo-joven-mas-de-900-jovenes-participaron-de-las-jornadas-de-inscripcion-en-rio-negro",
-   "afinidad": 0,
-   "categorias": [],
    "disciplinas": []
   },
   {
@@ -3992,15 +3983,6 @@
    "grupo": "Iberoamérica",
    "titulo": "22.12.2026 / Aysén Más de 3.700 personas participaron en los Festivales de una Tarde 2026 de Culturas Aysén",
    "url": "https://www.cultura.gob.cl/programas/mas-de-3-700-personas-participaron-en-los-festivales-de-una-tarde-2026-de-culturas-aysen/",
-   "afinidad": 0,
-   "categorias": [],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Ministerio de las Culturas (Chile) – convocatorias",
-   "grupo": "Iberoamérica",
-   "titulo": "18.12.2026 / Metropolitana Consejo de Monumentos Nacionales aprueba proyecto para el edificio de La Bolsa de Comercio",
-   "url": "https://www.cultura.gob.cl/actualidad/consejo-de-monumentos-nacionales-aprueba-proyecto-para-el-edificio-de-la-bolsa-de-comercio/",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": []
@@ -5017,6 +4999,19 @@
   {
    "fuente": "On the Move",
    "grupo": "Internacional",
+   "titulo": "IMMA: Creative Europe Grant Writer (Remote)",
+   "url": "https://on-the-move.org/news/imma-creative-europe-grant-writer-remote",
+   "afinidad": 0,
+   "categorias": [
+    "Becas"
+   ],
+   "disciplinas": [
+    "Literatura"
+   ]
+  },
+  {
+   "fuente": "On the Move",
+   "grupo": "Internacional",
    "titulo": "POLARIS Call for Evaluators (Remote)",
    "url": "https://on-the-move.org/news/polaris-call-evaluators-remote",
    "afinidad": 0,
@@ -5132,6 +5127,50 @@
   {
    "fuente": "Opportunity Desk (oportunidades para artistas)",
    "grupo": "Internacional",
+   "titulo": "QS ImpACT Awards 2027 (£5,000 Prize Pool)",
+   "url": "https://opportunitydesk.org/2026/12/24/qs-impact-awards-2027/",
+   "afinidad": 0,
+   "categorias": [
+    "Concursos"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Opportunity Desk (oportunidades para artistas)",
+   "grupo": "Internacional",
+   "titulo": "UNESCO Kalinga Prize for the Popularization of Science 2027 ($40,000 prize)",
+   "url": "https://opportunitydesk.org/2026/12/24/unesco-kalinga-prize-for-the-popularization-of-science-2027/",
+   "afinidad": 0,
+   "categorias": [
+    "Concursos"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Opportunity Desk (oportunidades para artistas)",
+   "grupo": "Internacional",
+   "titulo": "UNESCO Prize for Global Citizenship Education 2027 (up to $50,000)",
+   "url": "https://opportunitydesk.org/2026/12/24/unesco-prize-for-global-citizenship-education-2027/",
+   "afinidad": 0,
+   "categorias": [
+    "Concursos"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Opportunity Desk (oportunidades para artistas)",
+   "grupo": "Internacional",
+   "titulo": "PIN@20 Essay Competition 2027 ($1,500 prize)",
+   "url": "https://opportunitydesk.org/2026/12/24/pin20-essay-competition-2027/",
+   "afinidad": 0,
+   "categorias": [
+    "Concursos"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Opportunity Desk (oportunidades para artistas)",
+   "grupo": "Internacional",
    "titulo": "Thriving Girls Fellowship Program 2027 ($5,000 grant)",
    "url": "https://opportunitydesk.org/2026/12/21/thriving-girls-fellowship-program-2027/",
    "afinidad": 0,
@@ -5165,21 +5204,21 @@
   {
    "fuente": "Opportunity Desk (oportunidades para artistas)",
    "grupo": "Internacional",
-   "titulo": "Rosalynn Carter Fellowships for Mental Health Journalism 2027-2028 ($10,000 stipend)",
-   "url": "https://opportunitydesk.org/2026/12/21/rosalynn-carter-fellowships-for-mental-health-journalism-2027-2028/",
-   "afinidad": 0,
-   "categorias": [],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Opportunity Desk (oportunidades para artistas)",
-   "grupo": "Internacional",
    "titulo": "Columbia SPS CUNY Fellowship 2027 (Funded)",
    "url": "https://opportunitydesk.org/2026/12/21/columbia-sps-cuny-fellowship-2027/",
    "afinidad": 0,
    "categorias": [
     "Becas"
    ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Opportunity Desk (oportunidades para artistas)",
+   "grupo": "Internacional",
+   "titulo": "Rosalynn Carter Fellowships for Mental Health Journalism 2027-2028 ($10,000 stipend)",
+   "url": "https://opportunitydesk.org/2026/12/21/rosalynn-carter-fellowships-for-mental-health-journalism-2027-2028/",
+   "afinidad": 0,
+   "categorias": [],
    "disciplinas": []
   },
   {
@@ -5196,52 +5235,8 @@
   {
    "fuente": "Opportunity Desk (oportunidades para artistas)",
    "grupo": "Internacional",
-   "titulo": "Africa AiPreneur Prize 2027 ($200,000 grand prize)",
-   "url": "https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027/",
-   "afinidad": 0,
-   "categorias": [
-    "Concursos"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Opportunity Desk (oportunidades para artistas)",
-   "grupo": "Internacional",
    "titulo": "WiDS Scholarship and CGAI Fellowship 2027",
    "url": "https://opportunitydesk.org/2026/12/18/wids-scholarship-and-cgai-fellowship-2027/",
-   "afinidad": 0,
-   "categorias": [
-    "Becas"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Opportunity Desk (oportunidades para artistas)",
-   "grupo": "Internacional",
-   "titulo": "AILA International Fellowship 2027",
-   "url": "https://opportunitydesk.org/2026/12/18/aila-international-fellowship-2027/",
-   "afinidad": 0,
-   "categorias": [
-    "Becas"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Opportunity Desk (oportunidades para artistas)",
-   "grupo": "Internacional",
-   "titulo": "Coasted Code STEM Educators Fellowship 2027",
-   "url": "https://opportunitydesk.org/2026/12/18/coasted-code-stem-educators-fellowship-2027/",
-   "afinidad": 0,
-   "categorias": [
-    "Becas"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Opportunity Desk (oportunidades para artistas)",
-   "grupo": "Internacional",
-   "titulo": "AIM Safety Fellowship 2027",
-   "url": "https://opportunitydesk.org/2026/12/17/aim-safety-fellowship-2027/",
    "afinidad": 0,
    "categorias": [
     "Becas"
@@ -5260,6 +5255,17 @@
   {
    "fuente": "Opportunity Desk (oportunidades para artistas)",
    "grupo": "Internacional",
+   "titulo": "Africa AiPreneur Prize 2027 ($200,000 grand prize)",
+   "url": "https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027/",
+   "afinidad": 0,
+   "categorias": [
+    "Concursos"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Opportunity Desk (oportunidades para artistas)",
+   "grupo": "Internacional",
    "titulo": "MIT Climate & Energy Prize 2027 ($100,000+ in prize money)",
    "url": "https://opportunitydesk.org/2026/12/15/mit-climate-energy-prize-2027/",
    "afinidad": 0,
@@ -5273,37 +5279,6 @@
    "grupo": "Internacional",
    "titulo": "UNESCO-UNEVOC Global Awards for Innovation in TVET 2027",
    "url": "https://opportunitydesk.org/2026/12/18/unesco-unevoc-global-awards-for-innovation-in-tvet-2027/",
-   "afinidad": 0,
-   "categorias": [],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Opportunity Desk (oportunidades para artistas)",
-   "grupo": "Internacional",
-   "titulo": "GCSP Prize for Transformative Futures in Peace and Security 2027",
-   "url": "https://opportunitydesk.org/2026/12/16/gcsp-prize-for-transformative-futures-in-peace-and-security-2027/",
-   "afinidad": 0,
-   "categorias": [
-    "Concursos"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Opportunity Desk (oportunidades para artistas)",
-   "grupo": "Internacional",
-   "titulo": "Prince Claus Fund Seed Award 2027 (€5,000 prize)",
-   "url": "https://opportunitydesk.org/2026/12/14/prince-claus-fund-seed-award-2027/",
-   "afinidad": 0,
-   "categorias": [
-    "Concursos"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Opportunity Desk (oportunidades para artistas)",
-   "grupo": "Internacional",
-   "titulo": "Commonwealth Youth Awards for Excellence in Development Work 2027",
-   "url": "https://opportunitydesk.org/2026/12/14/commonwealth-youth-awards-for-excellence-in-development-work-2027/",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": []
@@ -5449,6 +5424,17 @@
   {
    "fuente": "Recursos Culturales",
    "grupo": "Argentina",
+   "titulo": "Residencia gratuita Monte Bravo",
+   "url": "https://www.recursosculturales.com/residencia-gratuita-monte-bravo/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Recursos Culturales",
+   "grupo": "Argentina",
    "titulo": "Festival de Teatro Callejero “Corriendo la Coneja” 2027",
    "url": "https://www.recursosculturales.com/teatro-callejero-corriendo-la-coneja/",
    "afinidad": 0,
@@ -5505,17 +5491,6 @@
    "disciplinas": [
     "Cine y audiovisual"
    ]
-  },
-  {
-   "fuente": "Recursos Culturales",
-   "grupo": "Argentina",
-   "titulo": "Super Grand Prix 2027 en España abre su convocatoria a solistas y grupos",
-   "url": "https://www.recursosculturales.com/super-grand-prix/",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
-   ],
-   "disciplinas": []
   },
   {
    "fuente": "Recursos Culturales",
@@ -5717,19 +5692,6 @@
   {
    "fuente": "Recursos Culturales",
    "grupo": "Argentina",
-   "titulo": "Mercat de Música Viva de Vic abre su convocatoria artística",
-   "url": "https://www.recursosculturales.com/mercat-de-musica-viva-de-vic/",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
-   ],
-   "disciplinas": [
-    "Música"
-   ]
-  },
-  {
-   "fuente": "Recursos Culturales",
-   "grupo": "Argentina",
    "titulo": "Concurso Internacional de Dibujo 2027 Fundació Ynglada-Guillot / Fundació Vila Casas",
    "url": "https://www.recursosculturales.com/concurso-de-dibujo-fundacio-ynglada-guillot/",
    "afinidad": 0,
@@ -5864,6 +5826,19 @@
   {
    "fuente": "Recursos Culturales",
    "grupo": "Argentina",
+   "titulo": "Mercat de Música Viva de Vic abre su convocatoria artística",
+   "url": "https://www.recursosculturales.com/mercat-de-musica-viva-de-vic/",
+   "afinidad": 0,
+   "categorias": [
+    "Convocatorias"
+   ],
+   "disciplinas": [
+    "Música"
+   ]
+  },
+  {
+   "fuente": "Recursos Culturales",
+   "grupo": "Argentina",
    "titulo": "Audición internacional de HIW1 para el primer World Audition & Entertainment Festival",
    "url": "https://www.recursosculturales.com/world-audition-entertainment-festival/",
    "afinidad": 0,
@@ -5883,18 +5858,6 @@
    "disciplinas": [
     "Arte digital y multimedia"
    ]
-  },
-  {
-   "fuente": "Recursos Culturales",
-   "grupo": "Argentina",
-   "titulo": "Convocatoria | Residencia-Micro R.A.R.O. Buenos Aires 2026",
-   "url": "https://www.recursosculturales.com/residencia-micro-raro/",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias",
-    "Residencias"
-   ],
-   "disciplinas": []
   },
   {
    "fuente": "Recursos Culturales",
@@ -6061,6 +6024,17 @@
   {
    "fuente": "Recursos Culturales",
    "grupo": "Argentina",
+   "titulo": "Super Grand Prix 2027 en España abre su convocatoria a solistas y grupos",
+   "url": "https://www.recursosculturales.com/super-grand-prix/",
+   "afinidad": 0,
+   "categorias": [
+    "Convocatorias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Recursos Culturales",
+   "grupo": "Argentina",
    "titulo": "Premios AutoríaIA a la Excelencia Humana en la Era de la Inteligencia Artificial 2027",
    "url": "https://www.recursosculturales.com/premios-autoriaia/",
    "afinidad": 0,
@@ -6125,19 +6099,6 @@
     "Residencias"
    ],
    "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "PIGPRINTS: Printmaking Residency in Milan",
-   "url": "https://resartis.org/open-call/pigprints-printmaking-residency-in-milan/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": [
-    "Artes visuales"
-   ]
   },
   {
    "fuente": "Res Artis",
@@ -6277,18 +6238,6 @@
    "url": "https://resartis.org/open-call/aegean-futures-2027-art-residency-in-greece/",
    "afinidad": 0,
    "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "OPEN CALL I MÉXICO CITY Art Week Season Residency l March-April 2027",
-   "url": "https://resartis.org/open-call/open-call-winter-season-2027-mexico-city/",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias",
     "Residencias"
    ],
    "disciplinas": []
@@ -6855,6 +6804,18 @@
   {
    "fuente": "Res Artis",
    "grupo": "Internacional",
+   "titulo": "OPEN CALL I MÉXICO CITY Art Week Season Residency l March-April 2027",
+   "url": "https://resartis.org/open-call/open-call-winter-season-2027-mexico-city/",
+   "afinidad": 0,
+   "categorias": [
+    "Convocatorias",
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
    "titulo": "April Residency at Casa Figueira 2027",
    "url": "https://resartis.org/open-call/april-residency-at-casa-figueira-2027/",
    "afinidad": 0,
@@ -7221,6 +7182,17 @@
    "disciplinas": []
   },
   {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "Belgrade Art Studio Residency",
+   "url": "https://resartis.org/open-call/belgrade-art-studio-residency-15/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
    "fuente": "Screen Ireland (cine)",
    "grupo": "Internacional",
    "titulo": "Festivals & Markets",
@@ -7392,20 +7364,6 @@
    ],
    "disciplinas": [
     "Teatro y performance"
-   ]
-  },
-  {
-   "fuente": "Secretaría de Cultura de la Nación",
-   "grupo": "Argentina",
-   "titulo": "abierta INCAA: Concurso de desarrollo de proyecto para largometrajes y series 2026 Toda película empieza por un proyecto. Con esta convocatoria se busca potenciar los proyectos con originalidad y proy",
-   "url": "https://www.argentina.gob.ar/cultura/convocatorias/17781",
-   "afinidad": 0,
-   "categorias": [
-    "Concursos",
-    "Convocatorias"
-   ],
-   "disciplinas": [
-    "Cine y audiovisual"
    ]
   },
   {
@@ -7925,28 +7883,6 @@
   {
    "fuente": "Universidad de Chile – convocatorias",
    "grupo": "Iberoamérica",
-   "titulo": "III Escuela de Verano para Estudiantes de Postgrado 2027",
-   "url": "https://uchile.cl/convocatorias/246876/ii-escuela-de-verano-para-estudiantes-de-psotgrado",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Universidad de Chile – convocatorias",
-   "grupo": "Iberoamérica",
-   "titulo": "IV Ciclo de Fortalecimiento e Innovación Docente en Postgrado 2027",
-   "url": "https://uchile.cl/convocatorias/246879/iv-ciclo-de-innovacion-docente",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Universidad de Chile – convocatorias",
-   "grupo": "Iberoamérica",
    "titulo": "Convocatoria 2027 al Programa de Exploración Vocacional (PEV)",
    "url": "https://uchile.cl/convocatorias/248214/convocatoria-pev-2027",
    "afinidad": 0,
@@ -7983,8 +7919,8 @@
   {
    "fuente": "Universidad de Chile – convocatorias",
    "grupo": "Iberoamérica",
-   "titulo": "Beca Apoyo Preescolar del P.C.P.",
-   "url": "https://uchile.cl/convocatorias/7743/beca-apoyo-preescolar-del-pcp",
+   "titulo": "Beca de Apoyo Laboral",
+   "url": "https://uchile.cl/convocatorias/141019/beca-de-apoyo-laboral",
    "afinidad": 0,
    "categorias": [
     "Becas",
@@ -8007,8 +7943,8 @@
   {
    "fuente": "Universidad de Chile – convocatorias",
    "grupo": "Iberoamérica",
-   "titulo": "Beca de Apoyo Laboral",
-   "url": "https://uchile.cl/convocatorias/141019/beca-de-apoyo-laboral",
+   "titulo": "Beca Apoyo Preescolar del P.C.P.",
+   "url": "https://uchile.cl/convocatorias/7743/beca-apoyo-preescolar-del-pcp",
    "afinidad": 0,
    "categorias": [
     "Becas",
@@ -8043,8 +7979,8 @@
   {
    "fuente": "Universidad de Chile – convocatorias",
    "grupo": "Iberoamérica",
-   "titulo": "Convocatoria Ayudas para estadías cortas de investigación 2026",
-   "url": "https://uchile.cl/convocatorias/204782/Programa-Estadias-Cortas-2023",
+   "titulo": "Programa Cono Sur 2026",
+   "url": "https://uchile.cl/convocatorias/247552/programa-cono-sur-2026",
    "afinidad": 0,
    "categorias": [
     "Convocatorias"
@@ -8054,8 +7990,8 @@
   {
    "fuente": "Universidad de Chile – convocatorias",
    "grupo": "Iberoamérica",
-   "titulo": "Programa Cono Sur 2026",
-   "url": "https://uchile.cl/convocatorias/247552/programa-cono-sur-2026",
+   "titulo": "Convocatoria Ayudas para estadías cortas de investigación 2026",
+   "url": "https://uchile.cl/convocatorias/204782/Programa-Estadias-Cortas-2023",
    "afinidad": 0,
    "categorias": [
     "Convocatorias"
@@ -8136,6 +8072,17 @@
   {
    "fuente": "Universidad de Chile – convocatorias",
    "grupo": "Iberoamérica",
+   "titulo": "Programa de Emergencia para la Retención",
+   "url": "https://uchile.cl/convocatorias/148620/programa-de-emergencia-para-la-retencion",
+   "afinidad": 0,
+   "categorias": [
+    "Convocatorias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Universidad de Chile – convocatorias",
+   "grupo": "Iberoamérica",
    "titulo": "Beca de Emergencia",
    "url": "https://uchile.cl/convocatorias/112604/beca-de-emergencia",
    "afinidad": 0,
@@ -8148,8 +8095,20 @@
   {
    "fuente": "Universidad de Chile – convocatorias",
    "grupo": "Iberoamérica",
-   "titulo": "Programa de Emergencia para la Retención",
-   "url": "https://uchile.cl/convocatorias/148620/programa-de-emergencia-para-la-retencion",
+   "titulo": "Programa de Residencias Universitarias",
+   "url": "https://uchile.cl/convocatorias/7741/programa-de-residencias-universitarias",
+   "afinidad": 0,
+   "categorias": [
+    "Convocatorias",
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Universidad de Chile – convocatorias",
+   "grupo": "Iberoamérica",
+   "titulo": "IV Ciclo de Fortalecimiento e Innovación Docente en Postgrado 2027",
+   "url": "https://uchile.cl/convocatorias/246879/iv-ciclo-de-innovacion-docente",
    "afinidad": 0,
    "categorias": [
     "Convocatorias"
