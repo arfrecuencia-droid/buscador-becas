@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24 17:38",
+ "generado": "2026-12-25 17:34",
  "fuentes": [
   {
    "fuente": "INAMU",
@@ -39,7 +39,7 @@
   {
    "fuente": "On the Move",
    "ok": true,
-   "encontrados": 33
+   "encontrados": 34
   },
   {
    "fuente": "Res Artis",
@@ -133,8 +133,8 @@
   },
   {
    "fuente": "Villa Albertine – convocatorias",
-   "ok": true,
-   "encontrados": 1
+   "ok": false,
+   "error": "<urlopen error timed out>"
   },
   {
    "fuente": "Iberescena – convocatorias (teatro, danza, circo)",
@@ -219,12 +219,12 @@
   {
    "fuente": "ProImágenes Colombia (audiovisual)",
    "ok": true,
-   "encontrados": 5
+   "encontrados": 6
   },
   {
    "fuente": "Ministerio de Cultura de Perú",
    "ok": true,
-   "encontrados": 7
+   "encontrados": 6
   },
   {
    "fuente": "Ministerio de Cultura de Panamá",
@@ -612,7 +612,7 @@
    "fuente": "Ars Electronica (arte digital)",
    "grupo": "Internacional",
    "titulo": "Commissioned Projects",
-   "url": "https://ars.electronica.art/festival/en/commissionedprojects/",
+   "url": "https://ars.electronica.art/festival/de/commissionedprojects/",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": []
@@ -620,8 +620,8 @@
   {
    "fuente": "Ars Electronica (arte digital)",
    "grupo": "Internacional",
-   "titulo": "Festival Archive",
-   "url": "https://ars.electronica.art/festival/en/archive/",
+   "titulo": "Festival-Archiv",
+   "url": "https://ars.electronica.art/festival/de/archive/",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": []
@@ -629,8 +629,8 @@
   {
    "fuente": "Ars Electronica (arte digital)",
    "grupo": "Internacional",
-   "titulo": "8. Sep 2026 Conferences at the Ars Electronica Festival 2026: Who Will Shape the Future?",
-   "url": "https://ars.electronica.art/aeblog/en/2026/09/08/conferences-at-the-ars-electronica-festival-2026-who-will-shape-the-future/",
+   "titulo": "8. Sep. 2026 Konferenzen beim Ars Electronica Festival 2026: Wer gestaltet die Zukunft?",
+   "url": "https://ars.electronica.art/aeblog/de/2026/09/08/konferenzen-beim-ars-electronica-festival-2026-wer-gestaltet-die-zukunft/",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": []
@@ -2580,12 +2580,10 @@
    "fuente": "FestHome (festivales y laboratorios de cine)",
    "grupo": "Internacional",
    "titulo": "Go to festival page",
-   "url": "https://festhome.com/festival/interseccion-contemporary-audiovisual-art-festival",
+   "url": "https://festhome.com/festival/internationales-filmfest-oldenburg",
    "afinidad": 0,
    "categorias": [],
-   "disciplinas": [
-    "Cine y audiovisual"
-   ]
+   "disciplinas": []
   },
   {
    "fuente": "FestHome (festivales y laboratorios de cine)",
@@ -2834,6 +2832,17 @@
   {
    "fuente": "Fondos de Cultura (Chile)",
    "grupo": "Iberoamérica",
+   "titulo": "Línea de Apoyo a la Traducción 2027 Plazo de postulación: 04-12-2026 | 06-01-2027 Fondo del Libro y la Lectura",
+   "url": "https://www.fondosdecultura.cl/linea-de-apoyo-a-la-traduccion-2027/",
+   "afinidad": 0,
+   "categorias": [],
+   "disciplinas": [
+    "Literatura"
+   ]
+  },
+  {
+   "fuente": "Fondos de Cultura (Chile)",
+   "grupo": "Iberoamérica",
    "titulo": "Programa de Apoyo a Coros 2027 – Fondo de la Música Nacional Plazo de postulación: 04-12-2026 | 06-01-2027 Fondo de la Música",
    "url": "https://www.fondosdecultura.cl/programa-de-apoyo-a-coros-2027-fondo-de-la-musica-nacional/",
    "afinidad": 0,
@@ -2851,17 +2860,6 @@
    "categorias": [],
    "disciplinas": [
     "Música"
-   ]
-  },
-  {
-   "fuente": "Fondos de Cultura (Chile)",
-   "grupo": "Iberoamérica",
-   "titulo": "Línea de Apoyo a la Traducción 2027 Plazo de postulación: 04-12-2026 | 06-01-2027 Fondo del Libro y la Lectura",
-   "url": "https://www.fondosdecultura.cl/linea-de-apoyo-a-la-traduccion-2027/",
-   "afinidad": 0,
-   "categorias": [],
-   "disciplinas": [
-    "Literatura"
    ]
   },
   {
@@ -3739,17 +3737,6 @@
    "grupo": "Iberoamérica",
    "titulo": "Trabaja con nosotros",
    "url": "https://convocatorias.cultura.gob.pe/",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Ministerio de Cultura de Perú",
-   "grupo": "Iberoamérica",
-   "titulo": "Comunicado N°001-2026 Segunda Invitación para participar del procedimiento de donación por...",
-   "url": "https://www.gob.pe/institucion/cultura/informes-publicaciones/8908068-comunicado-n-001-2026-segunda-invitacion-para-participar-del-procedimiento-de-donacion-por-convocatoria-de-bienes-muebles-dados-de-baja-por-la-causal-residuos-de-aparatos-electricos-y-electronicos-raee",
    "afinidad": 0,
    "categorias": [
     "Convocatorias"
@@ -4908,6 +4895,17 @@
   {
    "fuente": "On the Move",
    "grupo": "Internacional",
+   "titulo": "421: Residency for Artists in West Asia, North Africa and South Asia 2027 (UAE)",
+   "url": "https://on-the-move.org/news/421-residency-artists-west-asia-north-africa-and-south-asia-2027-uae",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "On the Move",
+   "grupo": "Internacional",
    "titulo": "British Council/Villa Karo: Design for Climate 2027 Residency for UK and West African-based Designers (Benin)",
    "url": "https://on-the-move.org/news/british-councilvilla-karo-design-climate-2027-residency-uk-and-west-african-based-designers",
    "afinidad": 0,
@@ -5127,52 +5125,19 @@
   {
    "fuente": "Opportunity Desk (oportunidades para artistas)",
    "grupo": "Internacional",
-   "titulo": "QS ImpACT Awards 2027 (£5,000 Prize Pool)",
-   "url": "https://opportunitydesk.org/2026/12/24/qs-impact-awards-2027/",
+   "titulo": "Hospital Partnerships Alliance Global Innovation Challenge 2027 (up to €1.5 million in seed funding)",
+   "url": "https://opportunitydesk.org/2026/12/25/hospital-partnerships-alliance-global-innovation-challenge-2027/",
    "afinidad": 0,
    "categorias": [
-    "Concursos"
+    "Fomentos y mecenazgos"
    ],
    "disciplinas": []
   },
   {
    "fuente": "Opportunity Desk (oportunidades para artistas)",
    "grupo": "Internacional",
-   "titulo": "UNESCO Kalinga Prize for the Popularization of Science 2027 ($40,000 prize)",
-   "url": "https://opportunitydesk.org/2026/12/24/unesco-kalinga-prize-for-the-popularization-of-science-2027/",
-   "afinidad": 0,
-   "categorias": [
-    "Concursos"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Opportunity Desk (oportunidades para artistas)",
-   "grupo": "Internacional",
-   "titulo": "UNESCO Prize for Global Citizenship Education 2027 (up to $50,000)",
-   "url": "https://opportunitydesk.org/2026/12/24/unesco-prize-for-global-citizenship-education-2027/",
-   "afinidad": 0,
-   "categorias": [
-    "Concursos"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Opportunity Desk (oportunidades para artistas)",
-   "grupo": "Internacional",
-   "titulo": "PIN@20 Essay Competition 2027 ($1,500 prize)",
-   "url": "https://opportunitydesk.org/2026/12/24/pin20-essay-competition-2027/",
-   "afinidad": 0,
-   "categorias": [
-    "Concursos"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Opportunity Desk (oportunidades para artistas)",
-   "grupo": "Internacional",
-   "titulo": "Thriving Girls Fellowship Program 2027 ($5,000 grant)",
-   "url": "https://opportunitydesk.org/2026/12/21/thriving-girls-fellowship-program-2027/",
+   "titulo": "Elevate Africa Fellowship 2027 for African Professionals",
+   "url": "https://opportunitydesk.org/2026/12/25/elevate-africa-fellowship-2027/",
    "afinidad": 0,
    "categorias": [
     "Becas"
@@ -5182,19 +5147,8 @@
   {
    "fuente": "Opportunity Desk (oportunidades para artistas)",
    "grupo": "Internacional",
-   "titulo": "Alliance for Medical Access 2027 Call for Proposals",
-   "url": "https://opportunitydesk.org/2026/12/21/alliance-for-medical-access-2027-call-for-proposals/",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Opportunity Desk (oportunidades para artistas)",
-   "grupo": "Internacional",
-   "titulo": "Public AI Policy Fellowship 2027 (up to $1,000)",
-   "url": "https://opportunitydesk.org/2026/12/21/public-ai-policy-fellowship-2027/",
+   "titulo": "Physical AI Fellowship 2027 for Startups",
+   "url": "https://opportunitydesk.org/2026/12/25/physical-ai-fellowship-2027/",
    "afinidad": 0,
    "categorias": [
     "Becas"
@@ -5204,8 +5158,8 @@
   {
    "fuente": "Opportunity Desk (oportunidades para artistas)",
    "grupo": "Internacional",
-   "titulo": "Columbia SPS CUNY Fellowship 2027 (Funded)",
-   "url": "https://opportunitydesk.org/2026/12/21/columbia-sps-cuny-fellowship-2027/",
+   "titulo": "Constellations Fellowship Spring 2027 ($1,000 stipend)",
+   "url": "https://opportunitydesk.org/2026/12/25/constellations-fellowship-spring-2027/",
    "afinidad": 0,
    "categorias": [
     "Becas"
@@ -5215,10 +5169,23 @@
   {
    "fuente": "Opportunity Desk (oportunidades para artistas)",
    "grupo": "Internacional",
-   "titulo": "Rosalynn Carter Fellowships for Mental Health Journalism 2027-2028 ($10,000 stipend)",
-   "url": "https://opportunitydesk.org/2026/12/21/rosalynn-carter-fellowships-for-mental-health-journalism-2027-2028/",
+   "titulo": "AIJN Investigative Story Grants & Mentorship Programme 2027 (up to $10,000)",
+   "url": "https://opportunitydesk.org/2026/12/25/aijn-investigative-story-grants-mentorship-programme-2027/",
    "afinidad": 0,
-   "categorias": [],
+   "categorias": [
+    "Becas"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Opportunity Desk (oportunidades para artistas)",
+   "grupo": "Internacional",
+   "titulo": "BlueDot Impact Deep Field Fellowship 2027 (Funded trip to San Francisco + $10,000 stipend)",
+   "url": "https://opportunitydesk.org/2026/12/25/bluedot-impact-deep-field-fellowship-2027/",
+   "afinidad": 0,
+   "categorias": [
+    "Becas"
+   ],
    "disciplinas": []
   },
   {
@@ -5255,6 +5222,17 @@
   {
    "fuente": "Opportunity Desk (oportunidades para artistas)",
    "grupo": "Internacional",
+   "titulo": "PIN@20 Essay Competition 2027 ($1,500 prize)",
+   "url": "https://opportunitydesk.org/2026/12/24/pin20-essay-competition-2027/",
+   "afinidad": 0,
+   "categorias": [
+    "Concursos"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Opportunity Desk (oportunidades para artistas)",
+   "grupo": "Internacional",
    "titulo": "Africa AiPreneur Prize 2027 ($200,000 grand prize)",
    "url": "https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027/",
    "afinidad": 0,
@@ -5266,8 +5244,30 @@
   {
    "fuente": "Opportunity Desk (oportunidades para artistas)",
    "grupo": "Internacional",
-   "titulo": "MIT Climate & Energy Prize 2027 ($100,000+ in prize money)",
-   "url": "https://opportunitydesk.org/2026/12/15/mit-climate-energy-prize-2027/",
+   "titulo": "QS ImpACT Awards 2027 (£5,000 Prize Pool)",
+   "url": "https://opportunitydesk.org/2026/12/24/qs-impact-awards-2027/",
+   "afinidad": 0,
+   "categorias": [
+    "Concursos"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Opportunity Desk (oportunidades para artistas)",
+   "grupo": "Internacional",
+   "titulo": "UNESCO Kalinga Prize for the Popularization of Science 2027 ($40,000 prize)",
+   "url": "https://opportunitydesk.org/2026/12/24/unesco-kalinga-prize-for-the-popularization-of-science-2027/",
+   "afinidad": 0,
+   "categorias": [
+    "Concursos"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Opportunity Desk (oportunidades para artistas)",
+   "grupo": "Internacional",
+   "titulo": "UNESCO Prize for Global Citizenship Education 2027 (up to $50,000)",
+   "url": "https://opportunitydesk.org/2026/12/24/unesco-prize-for-global-citizenship-education-2027/",
    "afinidad": 0,
    "categorias": [
     "Concursos"
@@ -5415,6 +5415,17 @@
    "grupo": "Iberoamérica",
    "titulo": "Decaer gana el Premio Especial del Jurado en Animación en La Habana",
    "url": "https://www.proimagenescolombia.com//secciones/pantalla_colombia/pantalla_colombia_plantilla.php",
+   "afinidad": 0,
+   "categorias": [
+    "Concursos"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "ProImágenes Colombia (audiovisual)",
+   "grupo": "Iberoamérica",
+   "titulo": "Decaer gana el Premio Especial del Jurado en Animación en La Habana",
+   "url": "https://www.proimagenescolombia.com//secciones/pantalla_colombia/breves_plantilla.php?id_noticia=16683",
    "afinidad": 0,
    "categorias": [
     "Concursos"
@@ -6103,28 +6114,6 @@
   {
    "fuente": "Res Artis",
    "grupo": "Internacional",
-   "titulo": "AIR_MCUBE International Artists Residency 2027 Nepal",
-   "url": "https://resartis.org/open-call/air_mcube-international-artists-residency-2027-nepal/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "AIR_MCUBE International Artists Residency 2027 Nepal",
-   "url": "https://resartis.org/open-call/air_mcube-international-artists-residency-2027-nepal-2/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
    "titulo": "Belgrade PETIT Studio Residency WRITERS, CURATORS, THINKER, PHOTOGRAPHERS, ARTISTS/DESIGNERS",
    "url": "https://resartis.org/open-call/belgrade-petit-studio-residency-writers-curators-thinker-photographers-artists-designers-35/",
    "afinidad": 0,
@@ -6223,17 +6212,6 @@
   {
    "fuente": "Res Artis",
    "grupo": "Internacional",
-   "titulo": "Last min. New Year partially sponsored residency in the heart of Venice no deadline",
-   "url": "https://resartis.org/open-call/site-specific-sponsored-residencies-in-venice-for-artists-writers-and-researchers-create-and-present-in-the-heart-of-the-venetian-ghetto/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
    "titulo": "AEGEAN FUTURES – 2027 Art Residency in Greece",
    "url": "https://resartis.org/open-call/aegean-futures-2027-art-residency-in-greece/",
    "afinidad": 0,
@@ -6302,17 +6280,6 @@
    "grupo": "Internacional",
    "titulo": "Hub Feenix Residency 2027",
    "url": "https://resartis.org/open-call/hub-feenix-artist-residency-2026-27/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "January Last min. Partially sponsored residency in the heart of Venice",
-   "url": "https://resartis.org/open-call/january-last-min-partially-sponsored-residency-in-the-heart-of-venice/",
    "afinidad": 0,
    "categorias": [
     "Residencias"
@@ -6665,6 +6632,28 @@
   {
    "fuente": "Res Artis",
    "grupo": "Internacional",
+   "titulo": "Partially sponsored residency at La Storta housing and exhibition space in the heart of Venice",
+   "url": "https://resartis.org/open-call/open-call-2026-27-live-create-exhibit-in-venice-fully-partially-sponsored-residencies-special-program/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "Last min. New Year partially sponsored residency in the heart of Venice no deadline!",
+   "url": "https://resartis.org/open-call/site-specific-sponsored-residencies-in-venice-for-artists-writers-and-researchers-create-and-present-in-the-heart-of-the-venetian-ghetto/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
    "titulo": "Your Writing & Research Residency in Argentina",
    "url": "https://resartis.org/open-call/your-writing-research-residency-in-argentina-2/",
    "afinidad": 0,
@@ -6985,6 +6974,17 @@
   {
    "fuente": "Res Artis",
    "grupo": "Internacional",
+   "titulo": "Unique textile residency",
+   "url": "https://resartis.org/open-call/unique-textile-residency/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
    "titulo": "Call for artists Winter + Spring 2027 open!",
    "url": "https://resartis.org/open-call/call-for-artists-2027-open/",
    "afinidad": 0,
@@ -7188,6 +7188,18 @@
    "url": "https://resartis.org/open-call/belgrade-art-studio-residency-15/",
    "afinidad": 0,
    "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "Open Call-February 2026_Writing Residency Program_ Andalusian Ecovillage",
+   "url": "https://resartis.org/open-call/last-call_august-2026_writing-residency-program_-andalusian-ecovillage_/",
+   "afinidad": 0,
+   "categorias": [
+    "Convocatorias",
     "Residencias"
    ],
    "disciplinas": []
@@ -8107,8 +8119,8 @@
   {
    "fuente": "Universidad de Chile – convocatorias",
    "grupo": "Iberoamérica",
-   "titulo": "IV Ciclo de Fortalecimiento e Innovación Docente en Postgrado 2027",
-   "url": "https://uchile.cl/convocatorias/246879/iv-ciclo-de-innovacion-docente",
+   "titulo": "III Escuela de Verano para Estudiantes de Postgrado 2027",
+   "url": "https://uchile.cl/convocatorias/246876/ii-escuela-de-verano-para-estudiantes-de-psotgrado",
    "afinidad": 0,
    "categorias": [
     "Convocatorias"
@@ -8171,15 +8183,6 @@
    "categorias": [
     "Becas"
    ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Villa Albertine – convocatorias",
-   "grupo": "Internacional",
-   "titulo": "Become a Resident",
-   "url": "https://villa-albertine.org/va/news/2024-2025-calls-for-applications/",
-   "afinidad": 0,
-   "categorias": [],
    "disciplinas": []
   },
   {
