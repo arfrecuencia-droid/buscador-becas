@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25 17:34",
+ "generado": "2026-12-26 16:49",
  "fuentes": [
   {
    "fuente": "INAMU",
@@ -19,12 +19,12 @@
   {
    "fuente": "Gobierno de Río Negro",
    "ok": true,
-   "encontrados": 0
+   "encontrados": 1
   },
   {
    "fuente": "Recursos Culturales",
    "ok": true,
-   "encontrados": 54
+   "encontrados": 52
   },
   {
    "fuente": "Ibermúsicas",
@@ -34,7 +34,7 @@
   {
    "fuente": "OEI",
    "ok": true,
-   "encontrados": 0
+   "encontrados": 1
   },
   {
    "fuente": "On the Move",
@@ -2580,10 +2580,12 @@
    "fuente": "FestHome (festivales y laboratorios de cine)",
    "grupo": "Internacional",
    "titulo": "Go to festival page",
-   "url": "https://festhome.com/festival/internationales-filmfest-oldenburg",
+   "url": "https://festhome.com/festival/manhattan-short-film-festival",
    "afinidad": 0,
    "categorias": [],
-   "disciplinas": []
+   "disciplinas": [
+    "Cine y audiovisual"
+   ]
   },
   {
    "fuente": "FestHome (festivales y laboratorios de cine)",
@@ -2832,17 +2834,6 @@
   {
    "fuente": "Fondos de Cultura (Chile)",
    "grupo": "Iberoamérica",
-   "titulo": "Línea de Apoyo a la Traducción 2027 Plazo de postulación: 04-12-2026 | 06-01-2027 Fondo del Libro y la Lectura",
-   "url": "https://www.fondosdecultura.cl/linea-de-apoyo-a-la-traduccion-2027/",
-   "afinidad": 0,
-   "categorias": [],
-   "disciplinas": [
-    "Literatura"
-   ]
-  },
-  {
-   "fuente": "Fondos de Cultura (Chile)",
-   "grupo": "Iberoamérica",
    "titulo": "Programa de Apoyo a Coros 2027 – Fondo de la Música Nacional Plazo de postulación: 04-12-2026 | 06-01-2027 Fondo de la Música",
    "url": "https://www.fondosdecultura.cl/programa-de-apoyo-a-coros-2027-fondo-de-la-musica-nacional/",
    "afinidad": 0,
@@ -2860,6 +2851,17 @@
    "categorias": [],
    "disciplinas": [
     "Música"
+   ]
+  },
+  {
+   "fuente": "Fondos de Cultura (Chile)",
+   "grupo": "Iberoamérica",
+   "titulo": "Línea de Apoyo a la Traducción 2027 Plazo de postulación: 04-12-2026 | 06-01-2027 Fondo del Libro y la Lectura",
+   "url": "https://www.fondosdecultura.cl/linea-de-apoyo-a-la-traduccion-2027/",
+   "afinidad": 0,
+   "categorias": [],
+   "disciplinas": [
+    "Literatura"
    ]
   },
   {
@@ -3022,6 +3024,17 @@
    "afinidad": 0,
    "categorias": [
     "Concursos"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Gobierno de Río Negro",
+   "grupo": "Argentina",
+   "titulo": "La herramienta de Weretilneck que acercó financiamiento a pymes de 18 localidades rionegrinas",
+   "url": "https://rionegro.gov.ar/articulo/63677/la-herramienta-de-weretilneck-que-acerco-financiamiento-a-pymes-de-18-localidades-rionegrinas",
+   "afinidad": 0,
+   "categorias": [
+    "Fomentos y mecenazgos"
    ],
    "disciplinas": []
   },
@@ -4644,6 +4657,17 @@
    "disciplinas": []
   },
   {
+   "fuente": "OEI",
+   "grupo": "Iberoamérica",
+   "titulo": "Un proyecto paraguayo y uno boliviano se galardonan con el Premio Iberoamericano ‘Bartomeu Melià’ en sus dos categorías Nota de prensa | 11 Dic. 2023",
+   "url": "https://oei.int/oficinas/paraguay/notas-de-prensa/un-proyecto-paraguayo-y-uno-boliviano-se-galardonan-con-el-premio-iberoamericano-bartomeu-melia-en-sus-dos-categorias/",
+   "afinidad": 0,
+   "categorias": [
+    "Concursos"
+   ],
+   "disciplinas": []
+  },
+  {
    "fuente": "On the Move",
    "grupo": "Internacional",
    "titulo": "G. & A. Mamidakis Foundation Art Prize 2027 (Greece)",
@@ -5435,6 +5459,28 @@
   {
    "fuente": "Recursos Culturales",
    "grupo": "Argentina",
+   "titulo": "Videojam Fest 2027 abre convocatoria para cortometrajes, videoclips y videodanza",
+   "url": "https://www.recursosculturales.com/videojam/",
+   "afinidad": 0,
+   "categorias": [
+    "Convocatorias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Recursos Culturales",
+   "grupo": "Argentina",
+   "titulo": "ArtFundMe Invierno 2027: beca de $1,000 para artistas",
+   "url": "https://www.recursosculturales.com/artfundme/",
+   "afinidad": 0,
+   "categorias": [
+    "Becas"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Recursos Culturales",
+   "grupo": "Argentina",
    "titulo": "Residencia gratuita Monte Bravo",
    "url": "https://www.recursosculturales.com/residencia-gratuita-monte-bravo/",
    "afinidad": 0,
@@ -5776,19 +5822,6 @@
   {
    "fuente": "Recursos Culturales",
    "grupo": "Argentina",
-   "titulo": "Convocatoria al Festival de Cine Africano de Tarifa-Tánger FCAT",
-   "url": "https://www.recursosculturales.com/festival-de-cine-africano-fcat/",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
-   ],
-   "disciplinas": [
-    "Cine y audiovisual"
-   ]
-  },
-  {
-   "fuente": "Recursos Culturales",
-   "grupo": "Argentina",
    "titulo": "Istanbul Photo Awards 2027 para fotografía de prensa",
    "url": "https://www.recursosculturales.com/istanbul-photo-awards/",
    "afinidad": 0,
@@ -5898,18 +5931,6 @@
    "afinidad": 0,
    "categorias": [
     "Becas"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Recursos Culturales",
-   "grupo": "Argentina",
-   "titulo": "Beca Internacional Planeta Libre para Residencia Creativa en Ecuador",
-   "url": "https://www.recursosculturales.com/beca-internacional-planeta-libre-para-residencia-creativa-en-ecuador/",
-   "afinidad": 0,
-   "categorias": [
-    "Becas",
-    "Residencias"
    ],
    "disciplinas": []
   },
@@ -6035,28 +6056,6 @@
   {
    "fuente": "Recursos Culturales",
    "grupo": "Argentina",
-   "titulo": "Super Grand Prix 2027 en España abre su convocatoria a solistas y grupos",
-   "url": "https://www.recursosculturales.com/super-grand-prix/",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Recursos Culturales",
-   "grupo": "Argentina",
-   "titulo": "Premios AutoríaIA a la Excelencia Humana en la Era de la Inteligencia Artificial 2027",
-   "url": "https://www.recursosculturales.com/premios-autoriaia/",
-   "afinidad": 0,
-   "categorias": [
-    "Concursos"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Recursos Culturales",
-   "grupo": "Argentina",
    "titulo": "Hacé click aquí para suscribirte y recibir información de convocatorias",
    "url": "https://www.recursosculturales.com/suscripcion-newsletter-recursos-culturales/",
    "afinidad": 0,
@@ -6110,80 +6109,6 @@
     "Residencias"
    ],
    "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "Belgrade PETIT Studio Residency WRITERS, CURATORS, THINKER, PHOTOGRAPHERS, ARTISTS/DESIGNERS",
-   "url": "https://resartis.org/open-call/belgrade-petit-studio-residency-writers-curators-thinker-photographers-artists-designers-35/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "Textile Art Residency, Arraiolos Portugal, 2027",
-   "url": "https://resartis.org/open-call/textile-art-arraiolos-portugal-2026/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "FotoComBA 2027 International Program in Expanded Photography (Asynchronous Format)",
-   "url": "https://resartis.org/open-call/online-residency-expanded-photography/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": [
-    "Fotografía"
-   ]
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "Collective Micro-Residency for Expanded Photography",
-   "url": "https://resartis.org/open-call/collective-micro-residency-for-expanded-photography/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": [
-    "Fotografía"
-   ]
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "EXPANDED PHOTOGRAPHY RESEARCH RESIDENCY Japan | 2027–2028",
-   "url": "https://resartis.org/open-call/expanded-photography-research-residency-japan-2027-2028/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": [
-    "Fotografía"
-   ]
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "INTERNATIONAL PROGRAM IN EXPANDED PHOTOGRAPHY (online) + ART RESIDENCY IN CHINA (on-site)",
-   "url": "https://resartis.org/open-call/international-residency-program-in-expanded-photography/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": [
-    "Fotografía"
-   ]
   },
   {
    "fuente": "Res Artis",
@@ -7205,6 +7130,74 @@
    "disciplinas": []
   },
   {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "Open Residency Program 2027",
+   "url": "https://resartis.org/open-call/open-residency-program-2027/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "Artist in Residence Fellowship Program 2027",
+   "url": "https://resartis.org/open-call/artist-in-residence-fellowship-program-2027/",
+   "afinidad": 0,
+   "categorias": [
+    "Becas"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "Belgrade PETIT Studio Residency WRITERS, CURATORS, THINKER, PHOTOGRAPHERS, ARTISTS/DESIGNERS",
+   "url": "https://resartis.org/open-call/belgrade-petit-studio-residency-writers-curators-thinker-photographers-artists-designers-37/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "Argo Self-Directed Residency: 19 April – 1 May 2027",
+   "url": "https://resartis.org/open-call/argo-self-directed-residency-19-april-1-may-2027/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "Aviário Studio Printmaking Residency – Summer and Fall 2027",
+   "url": "https://resartis.org/open-call/aviario-studio-printmaking-residency-summer-and-fall-2027/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": [
+    "Artes visuales"
+   ]
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "Woven Letter Online Residency",
+   "url": "https://resartis.org/open-call/woven-letter-online-residency/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
    "fuente": "Screen Ireland (cine)",
    "grupo": "Internacional",
    "titulo": "Festivals & Markets",
@@ -7895,17 +7888,6 @@
   {
    "fuente": "Universidad de Chile – convocatorias",
    "grupo": "Iberoamérica",
-   "titulo": "Convocatoria 2027 al Programa de Exploración Vocacional (PEV)",
-   "url": "https://uchile.cl/convocatorias/248214/convocatoria-pev-2027",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Universidad de Chile – convocatorias",
-   "grupo": "Iberoamérica",
    "titulo": "Convocatoria tercera versión Premio de Pintura Herminia Arrate",
    "url": "https://uchile.cl/convocatorias/246701/tercera-convocatoria-premio-de-pintura-herminia-arrate",
    "afinidad": 0,
@@ -8119,8 +8101,19 @@
   {
    "fuente": "Universidad de Chile – convocatorias",
    "grupo": "Iberoamérica",
-   "titulo": "III Escuela de Verano para Estudiantes de Postgrado 2027",
-   "url": "https://uchile.cl/convocatorias/246876/ii-escuela-de-verano-para-estudiantes-de-psotgrado",
+   "titulo": "Convocatoria 2027 al Programa de Exploración Vocacional (PEV)",
+   "url": "https://uchile.cl/convocatorias/248214/convocatoria-pev-2027",
+   "afinidad": 0,
+   "categorias": [
+    "Convocatorias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Universidad de Chile – convocatorias",
+   "grupo": "Iberoamérica",
+   "titulo": "IV Ciclo de Fortalecimiento e Innovación Docente en Postgrado 2027",
+   "url": "https://uchile.cl/convocatorias/246879/iv-ciclo-de-innovacion-docente",
    "afinidad": 0,
    "categorias": [
     "Convocatorias"
