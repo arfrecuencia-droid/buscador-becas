@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26 16:49",
+ "generado": "2026-12-27 17:19",
  "fuentes": [
   {
    "fuente": "INAMU",
@@ -213,8 +213,8 @@
   },
   {
    "fuente": "Idartes (Bogotá, artes)",
-   "ok": true,
-   "encontrados": 10
+   "ok": false,
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "fuente": "ProImágenes Colombia (audiovisual)",
@@ -273,8 +273,8 @@
   },
   {
    "fuente": "Institut français (cooperación cultural)",
-   "ok": false,
-   "error": "<urlopen error timed out>"
+   "ok": true,
+   "encontrados": 0
   },
   {
    "fuente": "Onda (Francia, audiovisual y danza)",
@@ -434,7 +434,7 @@
   {
    "fuente": "Cinéfondation (Cannes, guion y cine)",
    "ok": false,
-   "error": "<urlopen error [Errno -5] No address associated with hostname>"
+   "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   {
    "fuente": "Berlinale (festival de cine)",
@@ -533,8 +533,8 @@
   },
   {
    "fuente": "Akademie der Künste – residencia de música electroacústica",
-   "ok": true,
-   "encontrados": 2
+   "ok": false,
+   "error": "The read operation timed out"
   },
   {
    "fuente": "jazzahead! (feria y showcases de jazz, Bremen)",
@@ -547,34 +547,8 @@
    "encontrados": 2
   }
  ],
- "total": 693,
+ "total": 681,
  "resultados": [
-  {
-   "fuente": "Akademie der Künste – residencia de música electroacústica",
-   "grupo": "Internacional",
-   "titulo": "Skip to main content (press Enter)",
-   "url": "https://adk.de/en/academy/studio-for-electroacoustic-music/residency.htm#primary-content",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": [
-    "Música"
-   ]
-  },
-  {
-   "fuente": "Akademie der Künste – residencia de música electroacústica",
-   "grupo": "Internacional",
-   "titulo": "Skip to footer (press Enter)",
-   "url": "https://adk.de/en/academy/studio-for-electroacoustic-music/residency.htm#footer",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": [
-    "Música"
-   ]
-  },
   {
    "fuente": "American Composers Forum",
    "grupo": "Internacional",
@@ -2580,7 +2554,7 @@
    "fuente": "FestHome (festivales y laboratorios de cine)",
    "grupo": "Internacional",
    "titulo": "Go to festival page",
-   "url": "https://festhome.com/festival/manhattan-short-film-festival",
+   "url": "https://festhome.com/festival/festival-internacional-de-cine-de-almagro",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": [
@@ -3030,11 +3004,11 @@
   {
    "fuente": "Gobierno de Río Negro",
    "grupo": "Argentina",
-   "titulo": "La herramienta de Weretilneck que acercó financiamiento a pymes de 18 localidades rionegrinas",
-   "url": "https://rionegro.gov.ar/articulo/63677/la-herramienta-de-weretilneck-que-acerco-financiamiento-a-pymes-de-18-localidades-rionegrinas",
+   "titulo": "Alto Valle: la Policía intervino ante hechos gracias a la tecnología y un llamado al 911",
+   "url": "https://rionegro.gov.ar/articulo/63706/alto-valle-la-policia-intervino-ante-hechos-gracias-a-la-tecnologia-y-un-llamado-al-911",
    "afinidad": 0,
    "categorias": [
-    "Fomentos y mecenazgos"
+    "Convocatorias"
    ],
    "disciplinas": []
   },
@@ -3484,112 +3458,6 @@
    "afinidad": 0,
    "categorias": [
     "Convocatorias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Idartes (Bogotá, artes)",
-   "grupo": "Iberoamérica",
-   "titulo": "Festivales al Parque",
-   "url": "https://www.idartes.gov.co/areas-artisticas/musica/programa-festivales-al-parque",
-   "afinidad": 0,
-   "categorias": [],
-   "disciplinas": [
-    "Música"
-   ]
-  },
-  {
-   "fuente": "Idartes (Bogotá, artes)",
-   "grupo": "Iberoamérica",
-   "titulo": "Festival África en Bogotá",
-   "url": "https://www.idartes.gov.co/es/africa-en-bogota",
-   "afinidad": 0,
-   "categorias": [],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Idartes (Bogotá, artes)",
-   "grupo": "Iberoamérica",
-   "titulo": "Festival Orígenes",
-   "url": "https://www.idartes.gov.co/festival-origenes",
-   "afinidad": 0,
-   "categorias": [],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Idartes (Bogotá, artes)",
-   "grupo": "Iberoamérica",
-   "titulo": "Sobre las convocatorias",
-   "url": "https://www.idartes.gov.co/es/convocatorias",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Idartes (Bogotá, artes)",
-   "grupo": "Iberoamérica",
-   "titulo": "Programa Distrital de Estímulos (PDE)",
-   "url": "https://www.idartes.gov.co/es/convocatorias/estimulos",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Idartes (Bogotá, artes)",
-   "grupo": "Iberoamérica",
-   "titulo": "Invitaciones Culturales",
-   "url": "https://www.idartes.gov.co/es/convocatorias/invitaciones-publica",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Idartes (Bogotá, artes)",
-   "grupo": "Iberoamérica",
-   "titulo": "Banco de Personas Expertas",
-   "url": "https://www.idartes.gov.co/es/convocatorias/banco-expertos",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Idartes (Bogotá, artes)",
-   "grupo": "Iberoamérica",
-   "titulo": "Programa Distrital de Salas Concertadas (PDSC)",
-   "url": "https://www.idartes.gov.co/es/convocatorias/salas-concertadas",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Idartes (Bogotá, artes)",
-   "grupo": "Iberoamérica",
-   "titulo": "Programa Distrital de Apoyos Concertados (PDAC)",
-   "url": "https://www.idartes.gov.co/es/convocatorias/apoyos",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Idartes (Bogotá, artes)",
-   "grupo": "Iberoamérica",
-   "titulo": "La Federación Internacional de Archivos Fílmicos -FIAF anunció que la cineasta colombiana, Marta Rodríguez será galardonada con el FIAF Award 2027",
-   "url": "https://www.idartes.gov.co/es/noticias/la-federacion-internacional-de-archivos-filmicos-fiaf-anuncio-que-la-cineasta-colombiana",
-   "afinidad": 0,
-   "categorias": [
-    "Concursos"
    ],
    "disciplinas": []
   },
@@ -4659,11 +4527,12 @@
   {
    "fuente": "OEI",
    "grupo": "Iberoamérica",
-   "titulo": "Un proyecto paraguayo y uno boliviano se galardonan con el Premio Iberoamericano ‘Bartomeu Melià’ en sus dos categorías Nota de prensa | 11 Dic. 2023",
-   "url": "https://oei.int/oficinas/paraguay/notas-de-prensa/un-proyecto-paraguayo-y-uno-boliviano-se-galardonan-con-el-premio-iberoamericano-bartomeu-melia-en-sus-dos-categorias/",
+   "titulo": "20 Becas al VII Congreso Iberoamericano sobre Liderazgo y Mejora Escolar CILME 2026 (Convocatoria Chile) Beca",
+   "url": "https://oei.int/becas/20-becas-al-vii-congreso-iberoamericano-sobre-liderazgo-y-mejora-escolar-cilme-2026/",
    "afinidad": 0,
    "categorias": [
-    "Concursos"
+    "Becas",
+    "Convocatorias"
    ],
    "disciplinas": []
   },
@@ -6113,41 +5982,6 @@
   {
    "fuente": "Res Artis",
    "grupo": "Internacional",
-   "titulo": "Belgrade Art Studio Residency",
-   "url": "https://resartis.org/open-call/belgrade-art-studio-residency-51/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "Writing Residency, Arraiolos Portugal, 2027",
-   "url": "https://resartis.org/open-call/writing-residency-arraiolos-portugal-2026/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": [
-    "Literatura"
-   ]
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "AEGEAN FUTURES – 2027 Art Residency in Greece",
-   "url": "https://resartis.org/open-call/aegean-futures-2027-art-residency-in-greece/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
    "titulo": "Art Residency Available – JANUARY 2027 – Colombia",
    "url": "https://resartis.org/open-call/art-residency-available-january-2027-colombia/",
    "afinidad": 0,
@@ -6277,6 +6111,58 @@
    ],
    "disciplinas": [
     "Literatura"
+   ]
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "FotoComBA 2027 International Program in Expanded Photography (Asynchronous Format)",
+   "url": "https://resartis.org/open-call/online-residency-expanded-photography/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": [
+    "Fotografía"
+   ]
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "Collective Micro-Residency for Expanded Photography",
+   "url": "https://resartis.org/open-call/collective-micro-residency-for-expanded-photography/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": [
+    "Fotografía"
+   ]
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "EXPANDED PHOTOGRAPHY RESEARCH RESIDENCY Japan | 2027–2028",
+   "url": "https://resartis.org/open-call/expanded-photography-research-residency-japan-2027-2028/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": [
+    "Fotografía"
+   ]
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "INTERNATIONAL PROGRAM IN EXPANDED PHOTOGRAPHY (online) + ART RESIDENCY IN CHINA (on-site)",
+   "url": "https://resartis.org/open-call/international-residency-program-in-expanded-photography/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": [
+    "Fotografía"
    ]
   },
   {
@@ -7185,17 +7071,6 @@
    "disciplinas": [
     "Artes visuales"
    ]
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "Woven Letter Online Residency",
-   "url": "https://resartis.org/open-call/woven-letter-online-residency/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": []
   },
   {
    "fuente": "Screen Ireland (cine)",
@@ -8112,8 +7987,8 @@
   {
    "fuente": "Universidad de Chile – convocatorias",
    "grupo": "Iberoamérica",
-   "titulo": "IV Ciclo de Fortalecimiento e Innovación Docente en Postgrado 2027",
-   "url": "https://uchile.cl/convocatorias/246879/iv-ciclo-de-innovacion-docente",
+   "titulo": "III Escuela de Verano para Estudiantes de Postgrado 2027",
+   "url": "https://uchile.cl/convocatorias/246876/ii-escuela-de-verano-para-estudiantes-de-psotgrado",
    "afinidad": 0,
    "categorias": [
     "Convocatorias"
