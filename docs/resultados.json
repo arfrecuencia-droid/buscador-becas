@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28 21:26",
+ "generado": "2026-12-29 18:41",
  "fuentes": [
   {
    "fuente": "INAMU",
@@ -144,7 +144,7 @@
   {
    "fuente": "Fondos de Cultura (Chile)",
    "ok": true,
-   "encontrados": 23
+   "encontrados": 22
   },
   {
    "fuente": "Ministerio de las Culturas (Chile) – convocatorias",
@@ -479,7 +479,7 @@
   {
    "fuente": "Opportunity Desk (oportunidades para artistas)",
    "ok": true,
-   "encontrados": 23
+   "encontrados": 22
   },
   {
    "fuente": "FestHome (festivales y laboratorios de cine)",
@@ -547,7 +547,7 @@
    "encontrados": 2
   }
  ],
- "total": 684,
+ "total": 682,
  "resultados": [
   {
    "fuente": "Akademie der Künste – residencia de música electroacústica",
@@ -612,7 +612,7 @@
    "fuente": "Ars Electronica (arte digital)",
    "grupo": "Internacional",
    "titulo": "Commissioned Projects",
-   "url": "https://ars.electronica.art/festival/en/commissionedprojects/",
+   "url": "https://ars.electronica.art/festival/de/commissionedprojects/",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": []
@@ -620,8 +620,8 @@
   {
    "fuente": "Ars Electronica (arte digital)",
    "grupo": "Internacional",
-   "titulo": "Festival Archive",
-   "url": "https://ars.electronica.art/festival/en/archive/",
+   "titulo": "Festival-Archiv",
+   "url": "https://ars.electronica.art/festival/de/archive/",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": []
@@ -629,8 +629,8 @@
   {
    "fuente": "Ars Electronica (arte digital)",
    "grupo": "Internacional",
-   "titulo": "8. Sep 2026 Conferences at the Ars Electronica Festival 2026: Who Will Shape the Future?",
-   "url": "https://ars.electronica.art/aeblog/en/2026/09/08/conferences-at-the-ars-electronica-festival-2026-who-will-shape-the-future/",
+   "titulo": "8. Sep. 2026 Konferenzen beim Ars Electronica Festival 2026: Wer gestaltet die Zukunft?",
+   "url": "https://ars.electronica.art/aeblog/de/2026/09/08/konferenzen-beim-ars-electronica-festival-2026-wer-gestaltet-die-zukunft/",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": []
@@ -2580,10 +2580,12 @@
    "fuente": "FestHome (festivales y laboratorios de cine)",
    "grupo": "Internacional",
    "titulo": "Go to festival page",
-   "url": "https://festhome.com/festival/internationales-filmfest-oldenburg",
+   "url": "https://festhome.com/festival/festival-internacional-de-cine-de-almagro",
    "afinidad": 0,
    "categorias": [],
-   "disciplinas": []
+   "disciplinas": [
+    "Cine y audiovisual"
+   ]
   },
   {
    "fuente": "FestHome (festivales y laboratorios de cine)",
@@ -2816,15 +2818,6 @@
    "grupo": "Iberoamérica",
    "titulo": "Procedimientos posteriores a la postulación",
    "url": "https://www.fondosdecultura.cl/ayuda/procedimientos-posteriores-a-la-postulacion-reclamaciones-otros/",
-   "afinidad": 0,
-   "categorias": [],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Fondos de Cultura (Chile)",
-   "grupo": "Iberoamérica",
-   "titulo": "Línea de Apoyo a Teatros Universitarios 2027 Plazo de postulación: 20-11-2026 | 29-12-2026 Fondo de Artes Escénicas",
-   "url": "https://www.fondosdecultura.cl/linea-de-apoyo-a-teatros-universitarios-2027/",
    "afinidad": 0,
    "categorias": [],
    "disciplinas": []
@@ -4678,18 +4671,6 @@
   {
    "fuente": "On the Move",
    "grupo": "Internacional",
-   "titulo": "Narva Art Residency: Artistic Research Fellowship 2027 on ‘Commoning Securities, Green Practices and Livelihoods’ (Estonia)",
-   "url": "https://on-the-move.org/news/narva-art-residency-artistic-research-fellowship-2027-commoning-securities-green-practices-and",
-   "afinidad": 0,
-   "categorias": [
-    "Becas",
-    "Residencias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "On the Move",
-   "grupo": "Internacional",
    "titulo": "Espacio MNWAL: Residency for Palestinian Artists Living in Palestine (Chile)",
    "url": "https://on-the-move.org/news/espacio-mnwal-residency-palestinian-artists-living-palestine-chile",
    "afinidad": 0,
@@ -4829,6 +4810,17 @@
    "grupo": "Internacional",
    "titulo": "Invisible Cartographies: 2027 Residency on Neurodivergence and the Sensory Experience of Space (Serbia)",
    "url": "https://on-the-move.org/news/invisible-cartographies-2027-residency-neurodivergence-and-sensory-experience-space-serbia",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "On the Move",
+   "grupo": "Internacional",
+   "titulo": "Gasworks/Upė Foundation: 2027 Residency for Artists in the Baltics (UK)",
+   "url": "https://on-the-move.org/news/gasworksupe-foundation-2027-residency-artists-baltics-uk",
    "afinidad": 0,
    "categorias": [
     "Residencias"
@@ -4999,6 +4991,35 @@
   {
    "fuente": "Opportunity Desk (oportunidades para artistas)",
    "grupo": "Internacional",
+   "titulo": "Commonwealth Young Leaders Fellowship 2027",
+   "url": "https://opportunitydesk.org/2026/12/29/commonwealth-young-leaders-fellowship-2027/",
+   "afinidad": 0,
+   "categorias": [
+    "Becas"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Opportunity Desk (oportunidades para artistas)",
+   "grupo": "Internacional",
+   "titulo": "Eisenhower Fellowships Innovative Entrepreneurs Program 2027",
+   "url": "https://opportunitydesk.org/2026/12/29/eisenhower-fellowships-innovative-entrepreneurs-program-2027/",
+   "afinidad": 0,
+   "categorias": [],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Opportunity Desk (oportunidades para artistas)",
+   "grupo": "Internacional",
+   "titulo": "Eisenhower Fellowships USA Program 2027",
+   "url": "https://opportunitydesk.org/2026/12/29/eisenhower-fellowships-usa-program-2027/",
+   "afinidad": 0,
+   "categorias": [],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Opportunity Desk (oportunidades para artistas)",
+   "grupo": "Internacional",
    "titulo": "National Media Awards Foundation BIPOC Mentorship Program 2027",
    "url": "https://opportunitydesk.org/2026/12/28/bipoc-mentorship-program-2027/",
    "afinidad": 0,
@@ -5054,50 +5075,6 @@
    "grupo": "Internacional",
    "titulo": "Elevate Africa Fellowship 2027 for African Professionals",
    "url": "https://opportunitydesk.org/2026/12/25/elevate-africa-fellowship-2027/",
-   "afinidad": 0,
-   "categorias": [
-    "Becas"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Opportunity Desk (oportunidades para artistas)",
-   "grupo": "Internacional",
-   "titulo": "Physical AI Fellowship 2027 for Startups",
-   "url": "https://opportunitydesk.org/2026/12/25/physical-ai-fellowship-2027/",
-   "afinidad": 0,
-   "categorias": [
-    "Becas"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Opportunity Desk (oportunidades para artistas)",
-   "grupo": "Internacional",
-   "titulo": "Constellations Fellowship Spring 2027 ($1,000 stipend)",
-   "url": "https://opportunitydesk.org/2026/12/25/constellations-fellowship-spring-2027/",
-   "afinidad": 0,
-   "categorias": [
-    "Becas"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Opportunity Desk (oportunidades para artistas)",
-   "grupo": "Internacional",
-   "titulo": "AIJN Investigative Story Grants & Mentorship Programme 2027 (up to $10,000)",
-   "url": "https://opportunitydesk.org/2026/12/25/aijn-investigative-story-grants-mentorship-programme-2027/",
-   "afinidad": 0,
-   "categorias": [
-    "Becas"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Opportunity Desk (oportunidades para artistas)",
-   "grupo": "Internacional",
-   "titulo": "BlueDot Impact Deep Field Fellowship 2027 (Funded trip to San Francisco + $10,000 stipend)",
-   "url": "https://opportunitydesk.org/2026/12/25/bluedot-impact-deep-field-fellowship-2027/",
    "afinidad": 0,
    "categorias": [
     "Becas"
@@ -5843,19 +5820,6 @@
   {
    "fuente": "Recursos Culturales",
    "grupo": "Argentina",
-   "titulo": "PASTIZAL Residencia de escritura en el campo",
-   "url": "https://www.recursosculturales.com/pastizal-residencia-de-escritura/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": [
-    "Literatura"
-   ]
-  },
-  {
-   "fuente": "Recursos Culturales",
-   "grupo": "Argentina",
    "titulo": "CentroCentro lanza convocatoria de residencias artísticas en Madrid (España)",
    "url": "https://www.recursosculturales.com/centrocentro-residencias-artisticas-en-madrid/",
    "afinidad": 0,
@@ -5870,6 +5834,17 @@
    "grupo": "Argentina",
    "titulo": "Espacio de Arte Nacional 2027 en La Casa del Bicentenario",
    "url": "https://www.recursosculturales.com/casa-del-bicentenario-residencia/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Recursos Culturales",
+   "grupo": "Argentina",
+   "titulo": "La Manchoza. Residencia Artística en las montañas cerca de Tapalpa, Jalisco, México",
+   "url": "https://www.recursosculturales.com/la-manchoza-residencia-artistica/",
    "afinidad": 0,
    "categorias": [
     "Residencias"
@@ -5999,39 +5974,6 @@
    "grupo": "Internacional",
    "titulo": "Arts Residency Manager Exchange",
    "url": "https://resartis.org/arts-residency-manager-exchange/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "Belgrade PETIT Studio Residency WRITERS, CURATORS, THINKER, PHOTOGRAPHERS, ARTISTS/DESIGNERS",
-   "url": "https://resartis.org/open-call/belgrade-petit-studio-residency-writers-curators-thinker-photographers-artists-designers-36/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "ACEA-Marnay Artist Residency",
-   "url": "https://resartis.org/open-call/acea-marnay-artist-residency/",
-   "afinidad": 0,
-   "categorias": [
-    "Residencias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "Nature art residency Thassos island, Greece",
-   "url": "https://resartis.org/open-call/nature-art-residency-thassos-island-greece-4/",
    "afinidad": 0,
    "categorias": [
     "Residencias"
@@ -6192,18 +6134,6 @@
    "afinidad": 0,
    "categorias": [
     "Convocatorias"
-   ],
-   "disciplinas": []
-  },
-  {
-   "fuente": "Res Artis",
-   "grupo": "Internacional",
-   "titulo": "Open Call Residency Spring ’27, LATERA (ITALY)",
-   "url": "https://resartis.org/open-call/open-call-for-summer-residency-italy/",
-   "afinidad": 0,
-   "categorias": [
-    "Convocatorias",
-    "Residencias"
    ],
    "disciplinas": []
   },
@@ -6414,7 +6344,7 @@
   {
    "fuente": "Res Artis",
    "grupo": "Internacional",
-   "titulo": "Last min. New Year partially sponsored residency in the heart of Venice no deadline!",
+   "titulo": "Partially Sponsored Residency in a cool apartment with a public facing gallery in the heart of Venice! no deadline!",
    "url": "https://resartis.org/open-call/site-specific-sponsored-residencies-in-venice-for-artists-writers-and-researchers-create-and-present-in-the-heart-of-the-venetian-ghetto/",
    "afinidad": 0,
    "categorias": [
@@ -6656,7 +6586,7 @@
   {
    "fuente": "Res Artis",
    "grupo": "Internacional",
-   "titulo": "Last Spot Available – Art Residency – FEBRUARY 2027 – Colombia",
+   "titulo": "There’s One Bed Left, and It Has Your Name on It – Colombian Andes, February 2027",
    "url": "https://resartis.org/open-call/art-residency-available-february-2027-colombia/",
    "afinidad": 0,
    "categorias": [
@@ -6667,7 +6597,7 @@
   {
    "fuente": "Res Artis",
    "grupo": "Internacional",
-   "titulo": "Art Residency Available – MARCH 2027 – Colombia",
+   "titulo": "You Make the Art, We’ll Make Dinner – Colombian Andes, March 2027",
    "url": "https://resartis.org/open-call/art-residency-available-march-2027-colombia/",
    "afinidad": 0,
    "categorias": [
@@ -6678,7 +6608,7 @@
   {
    "fuente": "Res Artis",
    "grupo": "Internacional",
-   "titulo": "Art Residency Available – APRIL 2027 – Colombia",
+   "titulo": "Six Kinds of Studio, One Dinner Table – Colombian Andes, April 2027",
    "url": "https://resartis.org/open-call/art-residency-available-april-2027-colombia/",
    "afinidad": 0,
    "categorias": [
@@ -6689,7 +6619,7 @@
   {
    "fuente": "Res Artis",
    "grupo": "Internacional",
-   "titulo": "Art Residency Available – MAY 2027 – Colombia",
+   "titulo": "Bring the Project You Never Have Time For – Colombian Andes, May 2027",
    "url": "https://resartis.org/open-call/art-residency-available-may-2027-colombia/",
    "afinidad": 0,
    "categorias": [
@@ -6795,6 +6725,18 @@
    "afinidad": 0,
    "categorias": [
     "Becas",
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "Open Call Residency Spring ’27, LATERA (ITALY)",
+   "url": "https://resartis.org/open-call/open-call-for-summer-residency-italy/",
+   "afinidad": 0,
+   "categorias": [
+    "Convocatorias",
     "Residencias"
    ],
    "disciplinas": []
@@ -6958,6 +6900,17 @@
   {
    "fuente": "Res Artis",
    "grupo": "Internacional",
+   "titulo": "Art Print Residency -Spring & Summer – Barcelona 2027 / La Maldita Estampa-",
+   "url": "https://resartis.org/open-call/art-print-residency-summer-barcelona-2026-la-maldita-estampa/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
    "titulo": "Summer 2027 Residency – EARLY ACCEPTANCE",
    "url": "https://resartis.org/open-call/summer-2027-residency-early-acceptance/",
    "afinidad": 0,
@@ -7068,6 +7021,17 @@
   {
    "fuente": "Res Artis",
    "grupo": "Internacional",
+   "titulo": "APPLY: ChaNorth International Writers & Artists-in-Residence Program – 2027 Residency Season",
+   "url": "https://resartis.org/open-call/apply-chanorth-international-writers-artists-in-residence-program-2027-residency-season/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
    "titulo": "Belgrade PETIT Studio Residency WRITERS, CURATORS, THINKER, PHOTOGRAPHERS, ARTISTS/DESIGNERS",
    "url": "https://resartis.org/open-call/belgrade-petit-studio-residency-writers-curators-thinker-photographers-artists-designers-37/",
    "afinidad": 0,
@@ -7099,6 +7063,17 @@
    "disciplinas": [
     "Artes visuales"
    ]
+  },
+  {
+   "fuente": "Res Artis",
+   "grupo": "Internacional",
+   "titulo": "Woven Letter Online Residency",
+   "url": "https://resartis.org/open-call/woven-letter-online-residency/",
+   "afinidad": 0,
+   "categorias": [
+    "Residencias"
+   ],
+   "disciplinas": []
   },
   {
    "fuente": "Screen Ireland (cine)",
